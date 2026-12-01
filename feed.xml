@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:17:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:00:00 GMT</lastBuildDate>
+    <item>
+      <title>PS5やPS Portalリモートプレーヤー購入で『モンハンワイルズ』が80％オフに。12月3日よりキャンペーン開催</title>
+      <link>https://www.famitsu.com/article/202612/95678</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95678</guid>
+      <pubDate>Tue, 01 Dec 2026 04:00:00 GMT</pubDate>
+      <description>2026年12月3日より、PS5やPS Portalを購入するとPS5版『モンハンワイルズ』が80％オフになるクーポンキャンペーンが開催。</description>
+    </item>
     <item>
       <title>Steam Nextフェス“2027年2月エディション”が開催中止。ゲームや体験版の申請急増で審査に遅れ、イベントの仕組みを見直しへ</title>
       <link>https://www.famitsu.com/article/202612/95680</link>
@@ -21,18 +28,18 @@
       <description>『カタルシス～最後のアトリエ～』PC（Steam）向けに発売。ゴッホやモネなど有名絵画をモチーフにした10の世界を旅し、作品の中から美術鑑賞ができるウォーキングシミュレーター。</description>
     </item>
     <item>
-      <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
-      <link>https://www.famitsu.com/article/202612/95630</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
-      <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
-    </item>
-    <item>
       <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
       <link>https://www.famitsu.com/article/202612/95625</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
       <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
       <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
+    </item>
+    <item>
+      <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
+      <link>https://www.famitsu.com/article/202612/95630</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
     </item>
     <item>
       <title>『シノビNEXUS -閃乱カグラ-』ストア審査が通らず、サービス開始が延期。定期的な進捗報告は終了し、サービス開始の目処が立ち次第改めて報告</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95131</guid>
       <pubDate>Thu, 26 Nov 2026 06:30:00 GMT</pubDate>
       <description>PC向け新作ステルスゲーム『死体さえなければ問題なし！』が、2026年11月26日にSteamにて配信される。</description>
-    </item>
-    <item>
-      <title>『ドラクエモンスターズ4』ファイナルトレーラー公開。ボイス付きのストーリーハイライト、ゾーマやバラモスの姿も確認できるバトルの映像を収録</title>
-      <link>https://www.famitsu.com/article/202611/95159</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95159</guid>
-      <pubDate>Thu, 26 Nov 2026 06:25:00 GMT</pubDate>
-      <description>2026年12月3日発売予定となっている『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』のファイナルトレーラーが公開。ビアンカたちがモンスターと戦う場面や配合シーンのほか、オリジナルキャラクターたちのボイスも確認できる。</description>
     </item>
   </channel>
 </rss>
