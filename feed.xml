@@ -5,14 +5,7 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:00:00 GMT</lastBuildDate>
-    <item>
-      <title>PS5やPS Portalリモートプレーヤー購入で『モンハンワイルズ』が80％オフに。12月3日よりキャンペーン開催</title>
-      <link>https://www.famitsu.com/article/202612/95678</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95678</guid>
-      <pubDate>Tue, 01 Dec 2026 04:00:00 GMT</pubDate>
-      <description>2026年12月3日より、PS5やPS Portalを購入するとPS5版『モンハンワイルズ』が80％オフになるクーポンキャンペーンが開催。</description>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 03:17:00 GMT</lastBuildDate>
     <item>
       <title>Steam Nextフェス“2027年2月エディション”が開催中止。ゲームや体験版の申請急増で審査に遅れ、イベントの仕組みを見直しへ</title>
       <link>https://www.famitsu.com/article/202612/95680</link>
@@ -705,6 +698,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95131</guid>
       <pubDate>Thu, 26 Nov 2026 06:30:00 GMT</pubDate>
       <description>PC向け新作ステルスゲーム『死体さえなければ問題なし！』が、2026年11月26日にSteamにて配信される。</description>
+    </item>
+    <item>
+      <title>『ドラクエモンスターズ4』ファイナルトレーラー公開。ボイス付きのストーリーハイライト、ゾーマやバラモスの姿も確認できるバトルの映像を収録</title>
+      <link>https://www.famitsu.com/article/202611/95159</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95159</guid>
+      <pubDate>Thu, 26 Nov 2026 06:25:00 GMT</pubDate>
+      <description>2026年12月3日発売予定となっている『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』のファイナルトレーラーが公開。ビアンカたちがモンスターと戦う場面や配合シーンのほか、オリジナルキャラクターたちのボイスも確認できる。</description>
     </item>
   </channel>
 </rss>
