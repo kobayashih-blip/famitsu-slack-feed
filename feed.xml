@@ -21,18 +21,18 @@
       <description>『カタルシス～最後のアトリエ～』PC（Steam）向けに発売。ゴッホやモネなど有名絵画をモチーフにした10の世界を旅し、作品の中から美術鑑賞ができるウォーキングシミュレーター。</description>
     </item>
     <item>
-      <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
-      <link>https://www.famitsu.com/article/202612/95625</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
-      <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
-    </item>
-    <item>
       <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
       <link>https://www.famitsu.com/article/202612/95630</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
       <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
       <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
+    </item>
+    <item>
+      <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
+      <link>https://www.famitsu.com/article/202612/95625</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
     </item>
     <item>
       <title>『シノビNEXUS -閃乱カグラ-』ストア審査が通らず、サービス開始が延期。定期的な進捗報告は終了し、サービス開始の目処が立ち次第改めて報告</title>
@@ -355,6 +355,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95351</guid>
       <pubDate>Fri, 27 Nov 2026 10:52:00 GMT</pubDate>
       <description>『ドルフィンウェーブ』で『GANTZ』とのコラボイベントが2026年11月30日のメンテナンス後より開催される。</description>
+    </item>
+    <item>
+      <title>アニメ『ポケモン』ワンダーボヤージュの続編となる新シーズンが2027年10月より放送。アニポケ30周年記念番組の放送も決定</title>
+      <link>https://www.famitsu.com/article/202611/95342</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95342</guid>
+      <pubDate>Fri, 27 Nov 2026 10:30:00 GMT</pubDate>
+      <description>アニメ『ポケットモンスター』ワンダーボヤージュの続編となる新シーズンが2027年10月より放送決定した。アニポケ30周年記念番組は2027年1月に放送。</description>
     </item>
     <item>
       <title>『魔法使いの夜』青子＆有珠と新幹線の旅へ。JR東海“推し旅”コラボが明日（11/28）スタート。時間帯で変わる限定ボイスや冬服姿の描き下ろしグッズも登場</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95159</guid>
       <pubDate>Thu, 26 Nov 2026 06:25:00 GMT</pubDate>
       <description>2026年12月3日発売予定となっている『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』のファイナルトレーラーが公開。ビアンカたちがモンスターと戦う場面や配合シーンのほか、オリジナルキャラクターたちのボイスも確認できる。</description>
-    </item>
-    <item>
-      <title>『Put It Away Please』冷蔵庫を整理するホラーパズルゲームがSteamにて配信。背後から迫る“なにか”に気を付けながら、メモ通りに食品をしまおう</title>
-      <link>https://www.famitsu.com/article/202611/95143</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95143</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
-      <description>背後から迫る“なにか”に気を付けながらメモどおりに冷蔵庫を整理するホラーパズル『Put It Away Please』が本日（11/26）PC（Steam）にて発売。</description>
     </item>
   </channel>
 </rss>
