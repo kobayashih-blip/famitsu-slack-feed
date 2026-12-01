@@ -42,13 +42,6 @@
       <description>協力ステルスアクション『Little Cheese Works』が2027年にSteamで発売。ネズミ社員となり、ネコに気づかれないようにチーズを運び出せるのか。</description>
     </item>
     <item>
-      <title>『ニディガ』nyalraの新作『Holy_Denpa_Girl.cult』発表。「18歳になると死ぬ少女」とのカルト運営ゲーム【2028年発売】</title>
-      <link>https://www.famitsu.com/article/202612/95740</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95740</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
-      <description>nyalra氏が開発する新作ゲーム『Holy_Denpa_Girl.cult』が発表。グッドスマイルカンパニー公式YouTubeチャンネルにてティザーPVが公開。18歳になると死んでしまう教祖の少女と教団を広げていくカルトコミュニティ運営アドベンチャー。</description>
-    </item>
-    <item>
       <title>【アナデン】『サガ』コラボ続報。クエスト進行でアセルス、ギュスターヴ、ポルカが仲間に。ストーリークリア後に七英雄たちとのバトルが解禁</title>
       <link>https://www.famitsu.com/article/202612/95756</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95756</guid>
@@ -68,6 +61,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95739</guid>
       <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
       <description>フリューの新作ソウルライクアクションゲーム『アスターコード／ASTERCORD』が発表された。PC（Steam）で2027年に発売予定。</description>
+    </item>
+    <item>
+      <title>『ニディガ』nyalraの新作『Holy_Denpa_Girl.cult』発表。「18歳になると死ぬ少女」とのカルト運営ゲーム【2028年発売】</title>
+      <link>https://www.famitsu.com/article/202612/95740</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95740</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
+      <description>nyalra氏が開発する新作ゲーム『Holy_Denpa_Girl.cult』が発表。グッドスマイルカンパニー公式YouTubeチャンネルにてティザーPVが公開。18歳になると死んでしまう教祖の少女と教団を広げていくカルトコミュニティ運営アドベンチャー。</description>
     </item>
     <item>
       <title>『D1AL+ogue : Hardwire』アンドロイドたちの心と体を修理するパズル・アドベンチャー。『D1AL-ogue』と世界観を共有する新作【2027年発売】</title>
@@ -210,18 +210,18 @@
       <description>『カタルシス～最後のアトリエ～』PC（Steam）向けに発売。ゴッホやモネなど有名絵画をモチーフにした10の世界を旅し、作品の中から美術鑑賞ができるウォーキングシミュレーター。</description>
     </item>
     <item>
-      <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
-      <link>https://www.famitsu.com/article/202612/95625</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
-      <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
-    </item>
-    <item>
       <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
       <link>https://www.famitsu.com/article/202612/95630</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
       <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
       <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
+    </item>
+    <item>
+      <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
+      <link>https://www.famitsu.com/article/202612/95625</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
     </item>
     <item>
       <title>『シノビNEXUS -閃乱カグラ-』ストア審査通過を報告、本日（12/1）夕方にサービス開始予定。延期のお詫びも用意される</title>
@@ -355,13 +355,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95571</guid>
       <pubDate>Mon, 30 Nov 2026 05:03:00 GMT</pubDate>
       <description>スクウェア・エニックスは“クロノ・トリガーくじ”を2027年3月に発売予定であることを発表。クロノや魔王のフィギュアなどがラインアップされる。発売決定にあわせて、フィギュアの原型画像も公開された。</description>
-    </item>
-    <item>
-      <title>『まどドラ』“クリスマス大感謝祭”で合計200連無料ガチャ＆マギカストーン合計16960個配布。限定★5百江なぎさ（クリスマス）が登場</title>
-      <link>https://www.famitsu.com/article/202611/95546</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95546</guid>
-      <pubDate>Mon, 30 Nov 2026 04:20:00 GMT</pubDate>
-      <description>『まどドラ』で“まどドラ クリスマス大感謝祭”が開始。新限定★5キオク“百江なぎさ（クリスマス）”のピックアップガチャ（初回10連無料）のほか、合計200連の無料ガチャやマギカストーン合計16960個の配布が実施される。</description>
     </item>
     <item>
       <title>『本と鍵の季節』米澤穂信の小説が原作のミステリーアドベンチャーが2027年1月28日に発売決定。書き下ろしエピソードのあらすじが明らかに</title>
@@ -705,6 +698,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95262</guid>
       <pubDate>Fri, 27 Nov 2026 03:30:00 GMT</pubDate>
       <description>『シャーク・マート』がPC（Steam）で配信開始。表向きはスーパーを運営しながら、裏では客をランチにしてしまうブラックユーモアあふれる経営シミュレーション。</description>
+    </item>
+    <item>
+      <title>『フォートナイト』に『ドキドキ文芸部！』コラボスキンが登場。アイテムショップにモニカ、サヨリ、ナツキ、ユリがラインアップ【DDLC】</title>
+      <link>https://www.famitsu.com/article/202611/95261</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95261</guid>
+      <pubDate>Fri, 27 Nov 2026 03:07:00 GMT</pubDate>
+      <description>『フォートナイト』のアイテムショップに『ドキドキ文芸部！』とのコラボスキンが登場。28日9時ごろより、モニカ、サヨリ、ナツキ、ユリのスキンが実装予定。</description>
     </item>
   </channel>
 </rss>
