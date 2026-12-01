@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:09:00 GMT</lastBuildDate>
+    <item>
+      <title>『エストポリス伝記 I&amp;II』2027年4月22日発売と海外発表。いつでもセーブ＆ロードが可能となるほか、物語に集中するためのモードを搭載</title>
+      <link>https://www.famitsu.com/article/202612/95783</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95783</guid>
+      <pubDate>Tue, 01 Dec 2026 17:09:00 GMT</pubDate>
+      <description>『エストポリス伝記 I&amp;II』の開発を手掛けるClear River Gamesは本作の発売日が2027年4月22日であると発表した。</description>
+    </item>
     <item>
       <title>『星のカービィ ワールドビヨンド』2027年3月4日に発売決定。Joy-Con 2 (L)/(R) 星のカービィ エディションも同日に登場</title>
       <link>https://www.famitsu.com/article/202612/95777</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95262</guid>
       <pubDate>Fri, 27 Nov 2026 03:30:00 GMT</pubDate>
       <description>『シャーク・マート』がPC（Steam）で配信開始。表向きはスーパーを運営しながら、裏では客をランチにしてしまうブラックユーモアあふれる経営シミュレーション。</description>
-    </item>
-    <item>
-      <title>『フォートナイト』に『ドキドキ文芸部！』コラボスキンが登場。アイテムショップにモニカ、サヨリ、ナツキ、ユリがラインアップ【DDLC】</title>
-      <link>https://www.famitsu.com/article/202611/95261</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95261</guid>
-      <pubDate>Fri, 27 Nov 2026 03:07:00 GMT</pubDate>
-      <description>『フォートナイト』のアイテムショップに『ドキドキ文芸部！』とのコラボスキンが登場。28日9時ごろより、モニカ、サヨリ、ナツキ、ユリのスキンが実装予定。</description>
     </item>
   </channel>
 </rss>
