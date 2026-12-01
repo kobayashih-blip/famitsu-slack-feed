@@ -126,18 +126,18 @@
       <description>『カタルシス～最後のアトリエ～』PC（Steam）向けに発売。ゴッホやモネなど有名絵画をモチーフにした10の世界を旅し、作品の中から美術鑑賞ができるウォーキングシミュレーター。</description>
     </item>
     <item>
-      <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
-      <link>https://www.famitsu.com/article/202612/95630</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
-      <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
-    </item>
-    <item>
       <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
       <link>https://www.famitsu.com/article/202612/95625</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
       <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
       <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
+    </item>
+    <item>
+      <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
+      <link>https://www.famitsu.com/article/202612/95630</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
     </item>
     <item>
       <title>『シノビNEXUS -閃乱カグラ-』ストア審査通過を報告、本日（12/1）夕方にサービス開始予定。延期のお詫びも用意される</title>
@@ -355,6 +355,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95465</guid>
       <pubDate>Sun, 29 Nov 2026 03:00:00 GMT</pubDate>
       <description>ビーワークスは、新作アプリ『冒険宿 なめこ亭』の事前登録をApp StoreおよびGoogle Playにて開始した。</description>
+    </item>
+    <item>
+      <title>『陰の実力者になりたくて！Phantom Echoes』2027年5月14日に発売決定。アルファやデルタたちを操作するローグライトアクション</title>
+      <link>https://www.famitsu.com/article/202611/95445</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95445</guid>
+      <pubDate>Sat, 28 Nov 2026 12:44:00 GMT</pubDate>
+      <description>『陰実』のローグライクアクション『陰の実力者になりたくて！Phantom Echoes』の発売日が2027年5月14日に決定した。</description>
     </item>
     <item>
       <title>『高校のダーティーシークレット』呪われた校舎からの脱出を目指す、アニメ調の3Dサイコホラーアドベンチャー。PS5版が発売</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95217</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
       <description>『クトゥルフ神話TRPG ルールブックPLUS』4周年を記念して、“クトゥルフ狂気行動タイプ診断”の公開、プレミアムプランの割引セールといった取り組みが実施されている。</description>
-    </item>
-    <item>
-      <title>『シュタゲ』あの“ゲルバナ”が入浴剤になって登場。別に入ってもゲル状にはならない。11月27日より開催の東京銭湯コラボで購入可能</title>
-      <link>https://www.famitsu.com/article/202611/95216</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95216</guid>
-      <pubDate>Thu, 26 Nov 2026 10:37:00 GMT</pubDate>
-      <description>『STEINS;GATE』（シュタインズ・ゲート）と東京銭湯のコラボイベントが、2026年11月27日〜12月27日の期間で東京都内の15店舗の銭湯で開催。オリジナルグッズの販売、スタンプラリー、コラボ限定の替わり湯などが楽しめる。</description>
     </item>
   </channel>
 </rss>
