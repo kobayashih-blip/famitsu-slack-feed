@@ -5,21 +5,7 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:45:00 GMT</lastBuildDate>
-    <item>
-      <title>『RPGツクールU2U』がLive2Dに対応。制作済みモデルを取り込んで動きや表示を設定できる</title>
-      <link>https://www.famitsu.com/article/202612/95674</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95674</guid>
-      <pubDate>Tue, 01 Dec 2026 05:45:00 GMT</pubDate>
-      <description>『RPGツクールU2U（ユーツーユー）』のLive2D対応が決定。公式素材収録のチャンスもあるにじコンコラボコンテストも開催。</description>
-    </item>
-    <item>
-      <title>『Phantom Blade Zero』新コンテンツが開発中、公式SNSより発表。流麗かつ爽快なカンフー剣戟が魅力の暗黒武侠アクションアドベンチャー</title>
-      <link>https://www.famitsu.com/article/202612/95701</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95701</guid>
-      <pubDate>Tue, 01 Dec 2026 05:28:00 GMT</pubDate>
-      <description>武侠アクションアドベンチャー『Phantom Blade Zero』の新たなゲームプレイコンテンツが開発中であると公式より発表された。</description>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 04:00:00 GMT</lastBuildDate>
     <item>
       <title>PS5やPS Portalリモートプレーヤー購入で『モンハンワイルズ』が80％オフに。12月3日よりキャンペーン開催</title>
       <link>https://www.famitsu.com/article/202612/95678</link>
@@ -56,11 +42,11 @@
       <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
     </item>
     <item>
-      <title>『シノビNEXUS -閃乱カグラ-』ストア審査通過を報告、本日（12/1）夕方にサービス開始予定。延期のお詫びも用意される</title>
+      <title>『シノビNEXUS -閃乱カグラ-』ストア審査が通らず、サービス開始が延期。定期的な進捗報告は終了し、サービス開始の目処が立ち次第改めて報告</title>
       <link>https://www.famitsu.com/article/202612/95679</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95679</guid>
       <pubDate>Tue, 01 Dec 2026 02:57:00 GMT</pubDate>
-      <description>『シノビNEXUS -閃乱カグラ-』（シノネク）のストア審査通過が報告された。本日2026年12月1日夕方のサービス開始を予定している。</description>
+      <description>『シノビNEXUS -閃乱カグラ-』（シノネク）のサービス開始の延期がアナウンスされた。</description>
     </item>
     <item>
       <title>『進撃の巨人3』体験版が配信開始。無垢の巨人や獣の巨人を相手に立体機動アクションをプレイでき、製品版へと引き継げるキャラクターエディットも体験可能</title>
@@ -355,6 +341,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95369</guid>
       <pubDate>Fri, 27 Nov 2026 13:09:00 GMT</pubDate>
       <description>ノベルRPG『配信少女ノ裏垢迷宮』のPC（Steam）版を2027年1月29日に配信決定。『魔法少女ノ魔女裁判』のAcaciaが原作、梅まろ氏がキャラクターデザインを手掛ける。ダンジョン探索やバトルなどのスクリーンショット4点も初公開。</description>
+    </item>
+    <item>
+      <title>『けいおん！』あずにゃんも『Don’t say “lazy”』衣装に。堀口悠紀子氏描き下ろしの額装アートが登場。唯・澪・律・紬と5人で集合</title>
+      <link>https://www.famitsu.com/article/202611/95350</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95350</guid>
+      <pubDate>Fri, 27 Nov 2026 11:20:00 GMT</pubDate>
+      <description>京アニショップ！にて、アニメ『けいおん！』の描き下ろしイラストを使用した“額装アート 【Don’t say “lazy”】”の予約受付が開始された。第1期エンディングテーマの衣装をまとった唯・澪・律・紬に加え、梓も登場する。</description>
     </item>
     <item>
       <title>『Rain98』インディーゲームバー“UKIYO GAME BAR ＆ CAFE”とのコラボがスタート。オリジナルカクテルを注文すると、海外イベント限定グッズも当たるガチャが引ける</title>
@@ -700,11 +693,18 @@
       <description>『モンハンワイルズ』ぷっくり箔 木樽ジョッキが愛鷹製作所公式ECサイトにて発売。アルシュベルド、調査隊エンブレムなど5デザインが、200mlと1000mlの2サイズで展開される。</description>
     </item>
     <item>
-      <title>『ペルソナ5X』伊織順平の実装を記念したグッズが予約開始。順平とヘルメスを描いたアクスタ、キーホルダー、缶バッジが登場</title>
-      <link>https://www.famitsu.com/article/202611/95066</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95066</guid>
-      <pubDate>Thu, 26 Nov 2026 07:00:00 GMT</pubDate>
-      <description>『ペルソナ５: The Phantom X』で伊織順平が実装されることを記念したグッズが登場した。</description>
+      <title>『ドラクエモンスターズ4』ファイナルトレーラー公開。ボイス付きのストーリーハイライト、ゾーマやバラモスの姿も確認できるバトルの映像を収録</title>
+      <link>https://www.famitsu.com/article/202611/95159</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95159</guid>
+      <pubDate>Thu, 26 Nov 2026 06:25:00 GMT</pubDate>
+      <description>2026年12月3日発売予定となっている『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』のファイナルトレーラーが公開。ビアンカたちがモンスターと戦う場面や配合シーンのほか、オリジナルキャラクターたちのボイスも確認できる。</description>
+    </item>
+    <item>
+      <title>『Put It Away Please』冷蔵庫を整理するホラーパズルゲームがSteamにて配信。背後から迫る“なにか”に気を付けながら、メモ通りに食品をしまおう</title>
+      <link>https://www.famitsu.com/article/202611/95143</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95143</guid>
+      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
+      <description>背後から迫る“なにか”に気を付けながらメモどおりに冷蔵庫を整理するホラーパズル『Put It Away Please』が本日（11/26）PC（Steam）にて発売。</description>
     </item>
   </channel>
 </rss>
