@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>『ALL ADRIFT』世界の定義を書き換える“宇宙手術RPG”の体験版が配信。選んだその瞬間が聖書の一節となり、宇宙を支配する規則となる</title>
+      <link>https://www.famitsu.com/article/202612/95716</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95716</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+      <description>“宇宙手術RPG”『ALL ADRIFT』の体験版がSteamにて配信。プレイヤーは宇宙のかたちを定義する“宣言書”に入り込み、その内容を切り取り、書き足し、繋ぎ合わせていく。</description>
+    </item>
     <item>
       <title>新作『レイトン教授と月詠の輝夜姫』がサプライズ発表。シリーズで初めて日本が舞台となり、日本文化が作品の謎に取り入れられる</title>
       <link>https://www.famitsu.com/article/202612/95738</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95175</guid>
       <pubDate>Thu, 26 Nov 2026 09:20:00 GMT</pubDate>
       <description>東映アニメーションは、2026年11月26日に『楽園追放 -The Stellar Angel-』を発売。2014年に公開された劇場アニメ『楽園追放 -Expelled from Paradise-』の後日譚を描く完全新作ビジュアルノベル。</description>
-    </item>
-    <item>
-      <title>『センチメンタルグラフティリメイク』発売日が2027年3月25日に決定。ドラマCD4枚、各キャラ版のテーマソングCD12枚が付属する限定版も登場</title>
-      <link>https://www.famitsu.com/article/202611/95169</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95169</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 GMT</pubDate>
-      <description>『センチメンタルグラフティリメイク』の発売日が2027年3月25日に決定。限定版には大倉らいた氏の書き下ろしドラマを収録したCD4枚、各キャラクターバージョンのドラマCDテーマソングを収録したCD12枚、ビジュアルファンブックなどが付属する。</description>
     </item>
   </channel>
 </rss>
