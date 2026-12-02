@@ -245,18 +245,18 @@
       <description>『カタルシス～最後のアトリエ～』PC（Steam）向けに発売。ゴッホやモネなど有名絵画をモチーフにした10の世界を旅し、作品の中から美術鑑賞ができるウォーキングシミュレーター。</description>
     </item>
     <item>
-      <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
-      <link>https://www.famitsu.com/article/202612/95630</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
-      <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
-    </item>
-    <item>
       <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
       <link>https://www.famitsu.com/article/202612/95625</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
       <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
       <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
+    </item>
+    <item>
+      <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
+      <link>https://www.famitsu.com/article/202612/95630</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
     </item>
     <item>
       <title>『シノビNEXUS -閃乱カグラ-』ストア審査通過を報告、本日（12/1）夕方にサービス開始予定。延期のお詫びも用意される</title>
@@ -294,18 +294,18 @@
       <description>『最後の食事を』死刑囚の専属シェフになって働く物語重視の料理ゲーム。Steamウィッシュリスト5万件突破の注目作。</description>
     </item>
     <item>
-      <title>『エヴァ』新劇場版の序・破・Q・シンエヴァが12月18日より見放題独占配信。TVシリーズから劇場版までNetflixで一気見できる</title>
-      <link>https://www.famitsu.com/article/202611/95622</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95622</guid>
-      <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
-      <description>『ヱヴァンゲリヲン新劇場版』シリーズ全4作品が12月18日よりNetflixで世界配信される。配信中のTVシリーズと劇場版2作品とあわせ、『エヴァンゲリオン』のアニメ作品すべてが視聴可能に。国内では見放題独占配信。</description>
-    </item>
-    <item>
       <title>フリュー完全新作ゲームタイトルのティザー映像が公開。白銀の髪の少女と儚く美しいピアノの旋律が示すものは</title>
       <link>https://www.famitsu.com/article/202611/95495</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95495</guid>
       <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
       <description>フリューは、完全新作ゲームタイトルの公式X（Twitter）アカウントを開設し、最初の投稿を開始した。本作の情報は2026年12月1日19時より配信される“INDIE Live Expo 2026.12.1”にて公開される。</description>
+    </item>
+    <item>
+      <title>『エヴァ』新劇場版の序・破・Q・シンエヴァが12月18日より見放題独占配信。TVシリーズから劇場版までNetflixで一気見できる</title>
+      <link>https://www.famitsu.com/article/202611/95622</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95622</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
+      <description>『ヱヴァンゲリヲン新劇場版』シリーズ全4作品が12月18日よりNetflixで世界配信される。配信中のTVシリーズと劇場版2作品とあわせ、『エヴァンゲリオン』のアニメ作品すべてが視聴可能に。国内では見放題独占配信。</description>
     </item>
     <item>
       <title>『Kusan: オオカミの街』PS5/Switchパッケージ版が3月4日発売。ネオンが輝くサイバーパンク都市を舞台にしたハードボイルド・トップダウンシューター</title>
@@ -355,6 +355,27 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95591</guid>
       <pubDate>Mon, 30 Nov 2026 06:56:00 GMT</pubDate>
       <description>オンラインゲームコミュニティサイト・ハンゲ（旧ハンゲーム）で提供されていたMMORPG『チョコットランド』および同作のスマートフォン版『チョコットランドSP』が、不正アクセスの影響で予定を前倒ししてサービス終了となった。</description>
+    </item>
+    <item>
+      <title>『鬼滅の刃』×丸亀製麺コラボが12月8日より開催。炭治郎たちをモチーフにした天ぷらを提供。うどんとともに注文すると麺職人姿の限定グッズがもらえる</title>
+      <link>https://www.famitsu.com/article/202611/95553</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95553</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 GMT</pubDate>
+      <description>アニメ『鬼滅の刃』と丸亀製麺のコラボキャンペーンが2026年12月8日より開催。キャラクターをイメージしたコラボ商品の提供や麺職人姿の竈門炭治郎たちのイラストを使用したグッズの販売などが実施される。</description>
+    </item>
+    <item>
+      <title>『ドラクエモンスターズ4』クッションやグラスセットが当たる。サントリーとのコラボキャンペーンが12月7日より開催</title>
+      <link>https://www.famitsu.com/article/202611/95439</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95439</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
+      <description>サントリーと『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』のコラボキャンペーンが2026年12月7日より開催される。</description>
+    </item>
+    <item>
+      <title>『キングダム ハーツ』キーブレード“約束のお守り”と“過ぎ去りし思い出”がライトに。2027年2月5日発売予定で予約受付中</title>
+      <link>https://www.famitsu.com/article/202611/95568</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95568</guid>
+      <pubDate>Mon, 30 Nov 2026 05:50:00 GMT</pubDate>
+      <description>『キングダム ハーツ』シリーズのキーブレード“約束のお守り”と“過ぎ去りし思い出”が、ボタンで光る手持ちサイズのライトになって登場。価格は各7700円[税込]で、2027年2月5日発売予定。e-STOREで予約受付中。</description>
     </item>
     <item>
       <title>『続ポートピア連続殺人事件:忘却の埋葬』新ムービーが公開。柏木宗介役はてらそままさきさん、塚本吾郎役は坂巻学さん、島田役は宮村優子さんが担当</title>
@@ -684,27 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95267</guid>
       <pubDate>Fri, 27 Nov 2026 05:10:00 GMT</pubDate>
       <description>『Appulse』ピンボールとシューティングが融合したローグライトアクションが2026年11月26日に発売。12月11日まで20％オフの1200円で購入可能に。</description>
-    </item>
-    <item>
-      <title>『學園文豪ストレイドッグス』2027年1月25日をもってサービス終了へ。2025年12月の配信開始から約1年1ヵ月で幕を閉じる</title>
-      <link>https://www.famitsu.com/article/202611/95286</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95286</guid>
-      <pubDate>Fri, 27 Nov 2026 05:08:00 GMT</pubDate>
-      <description>スマートフォン向けゲーム『學園文豪ストレイドッグス』（學スト）が2027年1月25日13時をもってサービス終了へ。2025年12月の配信開始から約1年1ヵ月で幕を閉じる。</description>
-    </item>
-    <item>
-      <title>『強制残業』売り上げ集計や請求書の処理など本当にオフィスワークをしながら怪奇現象にも対処。ブラック企業が舞台の心理的ホラーゲームが12/4にSteamで発売</title>
-      <link>https://www.famitsu.com/article/202611/95275</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95275</guid>
-      <pubDate>Fri, 27 Nov 2026 04:50:00 GMT</pubDate>
-      <description>ブラック企業をテーマにしたホラゲ『強制残業』が2026年12月4日にPC（Steam）でリリース。実際に表計算ソフトやデザインソフトを操作する仕事シミュレーションパートも。</description>
-    </item>
-    <item>
-      <title>『サイレントヒルf』『サイレントヒル2』Steam版で最安値の各2402円に。コナミのサイコロジカルホラー2作品が72％オフのセール</title>
-      <link>https://www.famitsu.com/article/202611/95278</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95278</guid>
-      <pubDate>Fri, 27 Nov 2026 04:33:00 GMT</pubDate>
-      <description>『SILENT HILL f』、リメイク版『SILENT HILL 2』がSteamにて過去最大割引率の72％オフとなる2402円［税込］でセール中。期間は12月10日まで。</description>
     </item>
   </channel>
 </rss>
