@@ -5,7 +5,28 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <item>
+      <title>『魔法少女ノ因習村』新たな発売日は2027年4月27日。『まのさば』のAcaciaによる因習村の魔法少女生贄サスペンスノベル</title>
+      <link>https://www.famitsu.com/article/202612/95769</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95769</guid>
+      <pubDate>Wed, 02 Dec 2026 03:00:00 GMT</pubDate>
+      <description>『魔法少女ノ因習村（まのむら）』Steam版の発売日が2027年4月27日に決定。最新OP映像も公開。</description>
+    </item>
+    <item>
+      <title>『ラタタン』開発元TVTがMIXIから2億円を資金調達。継続的なアップデートやグローバル展開、IP事業の拡大を目指す</title>
+      <link>https://www.famitsu.com/article/202612/95803</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95803</guid>
+      <pubDate>Wed, 02 Dec 2026 03:00:00 GMT</pubDate>
+      <description>TVTは、MIXIを引受先とする第三者割当増資により、2億円を調達したと発表した。調達資金は『Ratatan（ラタタン）』のアップデートや海外展開、IP展開の推進に活用する。また、MIXIとの新たな事業提携も検討していくという。</description>
+    </item>
+    <item>
+      <title>『ぎゃる☆がん すいっちこれくしょん』が2027年4月8日にSwitchで発売決定。3作とDLC全部入り</title>
+      <link>https://www.famitsu.com/article/202612/95805</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95805</guid>
+      <pubDate>Wed, 02 Dec 2026 03:00:00 GMT</pubDate>
+      <description>『ぎゃる☆がん』シリーズ3作品をワンパッケージに収録した『ぎゃる☆がん すいっちこれくしょん』が2027年4月8日に発売決定。アートブックなどが付随する限定版も登場する。本日（2026年12月2日）より予約受付も開始。</description>
+    </item>
     <item>
       <title>ダッシュや急降下攻撃が最大の防御となる弾幕アクション『ドリーム・オブ・リンボ』の無料体験版が配信。発売は2027年3月。素早い動きでボスに立ち向かえ</title>
       <link>https://www.famitsu.com/article/202612/95804</link>
@@ -56,13 +77,6 @@
       <description>協力ステルスアクション『Little Cheese Works』が2027年にSteamで発売。ネズミ社員となり、ネコに気づかれないようにチーズを運び出せるのか。</description>
     </item>
     <item>
-      <title>『ニディガ』nyalraの新作『Holy_Denpa_Girl.cult』発表。「18歳になると死ぬ少女」とのカルト運営ゲーム【2028年発売】</title>
-      <link>https://www.famitsu.com/article/202612/95740</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95740</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
-      <description>nyalra氏が開発する新作ゲーム『Holy_Denpa_Girl.cult』が発表。グッドスマイルカンパニー公式YouTubeチャンネルにてティザーPVが公開。18歳になると死んでしまう教祖の少女と教団を広げていくカルトコミュニティ運営アドベンチャー。</description>
-    </item>
-    <item>
       <title>【アナデン】『サガ』コラボ続報。クエスト進行でアセルス、ギュスターヴ、ポルカが仲間に。ストーリークリア後に七英雄たちとのバトルが解禁</title>
       <link>https://www.famitsu.com/article/202612/95756</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95756</guid>
@@ -82,6 +96,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95739</guid>
       <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
       <description>フリューの新作ソウルライクアクションゲーム『アスターコード／ASTERCORD』が発表された。PC（Steam）で2027年に発売予定。</description>
+    </item>
+    <item>
+      <title>『ニディガ』nyalraの新作『Holy_Denpa_Girl.cult』発表。「18歳になると死ぬ少女」とのカルト運営ゲーム【2028年発売】</title>
+      <link>https://www.famitsu.com/article/202612/95740</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95740</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
+      <description>nyalra氏が開発する新作ゲーム『Holy_Denpa_Girl.cult』が発表。グッドスマイルカンパニー公式YouTubeチャンネルにてティザーPVが公開。18歳になると死んでしまう教祖の少女と教団を広げていくカルトコミュニティ運営アドベンチャー。</description>
     </item>
     <item>
       <title>『D1AL+ogue : Hardwire』アンドロイドたちの心と体を修理するパズル・アドベンチャー。『D1AL-ogue』と世界観を共有する新作【2027年発売】</title>
@@ -224,18 +245,18 @@
       <description>『カタルシス～最後のアトリエ～』PC（Steam）向けに発売。ゴッホやモネなど有名絵画をモチーフにした10の世界を旅し、作品の中から美術鑑賞ができるウォーキングシミュレーター。</description>
     </item>
     <item>
-      <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
-      <link>https://www.famitsu.com/article/202612/95625</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
-      <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
-    </item>
-    <item>
       <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
       <link>https://www.famitsu.com/article/202612/95630</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
       <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
       <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
+    </item>
+    <item>
+      <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
+      <link>https://www.famitsu.com/article/202612/95625</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
     </item>
     <item>
       <title>『シノビNEXUS -閃乱カグラ-』ストア審査通過を報告、本日（12/1）夕方にサービス開始予定。延期のお詫びも用意される</title>
@@ -334,41 +355,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95591</guid>
       <pubDate>Mon, 30 Nov 2026 06:56:00 GMT</pubDate>
       <description>オンラインゲームコミュニティサイト・ハンゲ（旧ハンゲーム）で提供されていたMMORPG『チョコットランド』および同作のスマートフォン版『チョコットランドSP』が、不正アクセスの影響で予定を前倒ししてサービス終了となった。</description>
-    </item>
-    <item>
-      <title>『鬼滅の刃』×丸亀製麺コラボが12月8日より開催。炭治郎たちをモチーフにした天ぷらを提供。うどんとともに注文すると麺職人姿の限定グッズがもらえる</title>
-      <link>https://www.famitsu.com/article/202611/95553</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95553</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 GMT</pubDate>
-      <description>アニメ『鬼滅の刃』と丸亀製麺のコラボキャンペーンが2026年12月8日より開催。キャラクターをイメージしたコラボ商品の提供や麺職人姿の竈門炭治郎たちのイラストを使用したグッズの販売などが実施される。</description>
-    </item>
-    <item>
-      <title>『ドラクエモンスターズ4』クッションやグラスセットが当たる。サントリーとのコラボキャンペーンが12月7日より開催</title>
-      <link>https://www.famitsu.com/article/202611/95439</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95439</guid>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
-      <description>サントリーと『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』のコラボキャンペーンが2026年12月7日より開催される。</description>
-    </item>
-    <item>
-      <title>『キングダム ハーツ』キーブレード“約束のお守り”と“過ぎ去りし思い出”がライトに。2027年2月5日発売予定で予約受付中</title>
-      <link>https://www.famitsu.com/article/202611/95568</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95568</guid>
-      <pubDate>Mon, 30 Nov 2026 05:50:00 GMT</pubDate>
-      <description>『キングダム ハーツ』シリーズのキーブレード“約束のお守り”と“過ぎ去りし思い出”が、ボタンで光る手持ちサイズのライトになって登場。価格は各7700円[税込]で、2027年2月5日発売予定。e-STOREで予約受付中。</description>
-    </item>
-    <item>
-      <title>『続ポートピア連続殺人事件:忘却の埋葬』新ムービーが公開。柏木宗介役はてらそままさきさん、塚本吾郎役は坂巻学さん、島田役は宮村優子さんが担当</title>
-      <link>https://www.famitsu.com/article/202611/95560</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95560</guid>
-      <pubDate>Mon, 30 Nov 2026 05:20:00 GMT</pubDate>
-      <description>『続ポートピア連続殺人事件:忘却の埋葬』の第五弾キャストが発表。“捜査ファイル：柏木宗介”の柏木宗介役はてらそままさきさん、塚本吾郎役は坂巻学さん、島田役は宮村優子さん。フルボイスの新ムービーも公開された。</description>
-    </item>
-    <item>
-      <title>『クロノ・トリガー』のくじが2027年3月に発売決定。クロノや魔王のフィギュアなどがラインアップ</title>
-      <link>https://www.famitsu.com/article/202611/95571</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95571</guid>
-      <pubDate>Mon, 30 Nov 2026 05:03:00 GMT</pubDate>
-      <description>スクウェア・エニックスは“クロノ・トリガーくじ”を2027年3月に発売予定であることを発表。クロノや魔王のフィギュアなどがラインアップされる。発売決定にあわせて、フィギュアの原型画像も公開された。</description>
     </item>
     <item>
       <title>『まどドラ』“クリスマス大感謝祭”で合計200連無料ガチャ＆マギカストーン合計16960個配布。限定★5百江なぎさ（クリスマス）が登場</title>
@@ -705,6 +691,20 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95278</guid>
       <pubDate>Fri, 27 Nov 2026 04:33:00 GMT</pubDate>
       <description>『SILENT HILL f』、リメイク版『SILENT HILL 2』がSteamにて過去最大割引率の72％オフとなる2402円［税込］でセール中。期間は12月10日まで。</description>
+    </item>
+    <item>
+      <title>『遊戯王』“ミレニアム・アイ”を約1/1スケールで再現したグッズが登場。ペガサスのセリフに合わせて光って鳴るマインド・スキャンモードを搭載</title>
+      <link>https://www.famitsu.com/article/202611/95266</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95266</guid>
+      <pubDate>Fri, 27 Nov 2026 03:32:00 GMT</pubDate>
+      <description>『遊☆戯☆王デュエルモンスターズ』の千年アイテム“ミレニアム・アイ”を約1/1スケールで再現したグッズが登場した。</description>
+    </item>
+    <item>
+      <title>『シャーク・マート』サメがイルカに変装してスーパー経営。気に入ったお客さんは地下で調理して食べちゃう悪徳経営シミュレーターが本日（11/27）Steamでリリース</title>
+      <link>https://www.famitsu.com/article/202611/95262</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95262</guid>
+      <pubDate>Fri, 27 Nov 2026 03:30:00 GMT</pubDate>
+      <description>『シャーク・マート』がPC（Steam）で配信開始。表向きはスーパーを運営しながら、裏では客をランチにしてしまうブラックユーモアあふれる経営シミュレーション。</description>
     </item>
   </channel>
 </rss>
