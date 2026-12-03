@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <item>
+      <title>マンガ『餓狼伝説』『餓狼伝説2』『餓狼伝説3』新装版が復刊ドットコムに登場！ 各巻カバーは細井雄二描き下ろし！ なにィ!? それは真実（まこと）だろうな</title>
+      <link>https://www.famitsu.com/article/202612/96112</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96112</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+      <description>絶版や品切れとなった本の復刊させる“復刊ドットコム”にて、細井雄二氏が描くマンガ版『餓狼伝説』が新装版となって復刊されることが決定した。</description>
+    </item>
     <item>
       <title>『マーベル アイアンマン』正式発表、2027年リリースへ。トニー・スタークの完全新作オリジナルストーリーをシングルプレイで体験。現地時間1月20日にはアイアンマンダイレクトも</title>
       <link>https://www.famitsu.com/article/202612/96057</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95495</guid>
       <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
       <description>フリューは、完全新作ゲームタイトルの公式X（Twitter）アカウントを開設し、最初の投稿を開始した。本作の情報は2026年12月1日19時より配信される“INDIE Live Expo 2026.12.1”にて公開される。</description>
-    </item>
-    <item>
-      <title>『エヴァ』新劇場版の序・破・Q・シンエヴァが12月18日より見放題独占配信。TVシリーズから劇場版までNetflixで一気見できる</title>
-      <link>https://www.famitsu.com/article/202611/95622</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95622</guid>
-      <pubDate>Mon, 30 Nov 2026 11:00:00 GMT</pubDate>
-      <description>『ヱヴァンゲリヲン新劇場版』シリーズ全4作品が12月18日よりNetflixで世界配信される。配信中のTVシリーズと劇場版2作品とあわせ、『エヴァンゲリオン』のアニメ作品すべてが視聴可能に。国内では見放題独占配信。</description>
     </item>
   </channel>
 </rss>
