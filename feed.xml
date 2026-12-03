@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:25:00 GMT</lastBuildDate>
+    <item>
+      <title>『ワルツとジャム』無垢な魂と子犬が力を合わせて進むアクションアドベンチャー。Switch2、PS5、Steamで本日（12/3）発売</title>
+      <link>https://www.famitsu.com/article/202612/95997</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95997</guid>
+      <pubDate>Thu, 03 Dec 2026 07:25:00 GMT</pubDate>
+      <description>主人公ワルツと相棒ジャムの能力を組み合わせて進むアクションアドベンチャー『ワルツとジャム』がNintendo Switch、プレイステーション5、PC（Steam）向けに発売された。</description>
+    </item>
     <item>
       <title>『美少女戦士セーラームーン』大規模展覧会が2027年3月に開催決定、ミュージカル3期の配信とBD販売、明治とのタイアップも発表</title>
       <link>https://www.famitsu.com/article/202612/96025</link>
@@ -350,13 +357,6 @@
       <description>『エストポリス伝記 I&amp;II』の開発を手掛けるClear River Gamesは本作の発売日が2027年4月22日であると発表した。</description>
     </item>
     <item>
-      <title>『星のカービィ ワールドビヨンド』2027年3月4日に発売決定。Joy-Con 2 (L)/(R) 星のカービィ エディションも同日に登場</title>
-      <link>https://www.famitsu.com/article/202612/95777</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95777</guid>
-      <pubDate>Tue, 01 Dec 2026 14:03:00 GMT</pubDate>
-      <description>『星のカービィ ワールドビヨンド』の発売日が2027年3月4日であると発表された。2ndトレーラーも公開され、数々の変身能力や冒険の様子を確認できる。</description>
-    </item>
-    <item>
       <title>【INDIE Live Expo】『チタニウムコート』が2026年インディーゲーム大賞を受賞。『魔法少女ノ因習村』『妹に運転を教える』など150作以上の最新情報が公開</title>
       <link>https://www.famitsu.com/article/202612/95747</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95747</guid>
@@ -378,6 +378,13 @@
       <description>協力ステルスアクション『Little Cheese Works』が2027年にSteamで発売。ネズミ社員となり、ネコに気づかれないようにチーズを運び出せるのか。</description>
     </item>
     <item>
+      <title>『ニディガ』nyalraの新作『Holy_Denpa_Girl.cult』発表。「18歳になると死ぬ少女」とのカルト運営ゲーム【2028年発売】</title>
+      <link>https://www.famitsu.com/article/202612/95740</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95740</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
+      <description>nyalra氏が開発する新作ゲーム『Holy_Denpa_Girl.cult』が発表。グッドスマイルカンパニー公式YouTubeチャンネルにてティザーPVが公開。18歳になると死んでしまう教祖の少女と教団を広げていくカルトコミュニティ運営アドベンチャー。</description>
+    </item>
+    <item>
       <title>【アナデン】『サガ』コラボ続報。クエスト進行でアセルス、ギュスターヴ、ポルカが仲間に。ストーリークリア後に七英雄たちとのバトルが解禁</title>
       <link>https://www.famitsu.com/article/202612/95756</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95756</guid>
@@ -397,13 +404,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95739</guid>
       <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
       <description>フリューの新作ソウルライクアクションゲーム『アスターコード／ASTERCORD』が発表された。PC（Steam）で2027年に発売予定。</description>
-    </item>
-    <item>
-      <title>『ニディガ』nyalraの新作『Holy_Denpa_Girl.cult』発表。「18歳になると死ぬ少女」とのカルト運営ゲーム【2028年発売】</title>
-      <link>https://www.famitsu.com/article/202612/95740</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95740</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
-      <description>nyalra氏が開発する新作ゲーム『Holy_Denpa_Girl.cult』が発表。グッドスマイルカンパニー公式YouTubeチャンネルにてティザーPVが公開。18歳になると死んでしまう教祖の少女と教団を広げていくカルトコミュニティ運営アドベンチャー。</description>
     </item>
     <item>
       <title>『D1AL+ogue : Hardwire』アンドロイドたちの心と体を修理するパズル・アドベンチャー。『D1AL-ogue』と世界観を共有する新作【2027年発売】</title>
@@ -546,18 +546,18 @@
       <description>『カタルシス～最後のアトリエ～』PC（Steam）向けに発売。ゴッホやモネなど有名絵画をモチーフにした10の世界を旅し、作品の中から美術鑑賞ができるウォーキングシミュレーター。</description>
     </item>
     <item>
-      <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
-      <link>https://www.famitsu.com/article/202612/95630</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
-      <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
-    </item>
-    <item>
       <title>【薬屋のひとりごと】初の公式アプリゲーム『まおまじ』2027年春配信決定。猫猫の夢の茶楼を舞台にしたマージパズル＆箱庭ゲーム</title>
       <link>https://www.famitsu.com/article/202612/95625</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95625</guid>
       <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
       <description>TVアニメ“薬屋のひとりごと”初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』が2027年春に配信決定。キービジュアルとティザー映像が公開された。事前登録は12月9日より開始予定。</description>
+    </item>
+    <item>
+      <title>『ホロデスロワイヤル』12月1日より1か月限定でブラウザ無料公開。ホロメン同士のバトルの勝敗を推理する、オブラディンライクのパズルアドベンチャー</title>
+      <link>https://www.famitsu.com/article/202612/95630</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95630</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description>ホロライブの二次創作推理パズルアドベンチャー『ホロデスロワイヤル』が12月1日よりunityroomで1か月限定公開。ホロメン同士のバトルの勝敗を推理する。ブラウザで無料プレイでき、公開は12月31日まで。</description>
     </item>
     <item>
       <title>『シノビNEXUS -閃乱カグラ-』ストア審査通過を報告、本日（12/1）夕方にサービス開始予定。延期のお詫びも用意される</title>
