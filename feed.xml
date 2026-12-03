@@ -5,14 +5,7 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:06:00 GMT</lastBuildDate>
-    <item>
-      <title>【バーン・ノア・ブレイズ】『鳴潮』KURO GAMESの新作マルチプレイアクションが発表。機械と魔法が交錯するファンタジー世界が舞台</title>
-      <link>https://www.famitsu.com/article/202612/95957</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95957</guid>
-      <pubDate>Thu, 03 Dec 2026 02:06:00 GMT</pubDate>
-      <description>『鳴潮』や『パニシング：グレイレイヴン』を手掛けるKURO GAMESの新作ゲーム『バーン・ノア・ブレイズ』が発表。KURO GAMESが開発する初のマルチプレイアクションに。</description>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 16:40:00 GMT</lastBuildDate>
     <item>
       <title>『アイアンマン』新作ゲーム、突然の続報。予告映像が12月4日に公開</title>
       <link>https://www.famitsu.com/article/202612/95945</link>
@@ -705,6 +698,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202611/95417</guid>
       <pubDate>Sat, 28 Nov 2026 08:30:00 GMT</pubDate>
       <description>2027年1月15日に公開予定の映画『機動戦士ガンダムSEED FREEDOM ZERO』のメインビジュアルや本予告映像などが解禁された。</description>
+    </item>
+    <item>
+      <title>【Amazon予約数ランキング】『レイトン教授と蒸気の新世界』が首位。『ドラクエモンスターズ4』は2～4位独占【11/15～11/21】</title>
+      <link>https://www.famitsu.com/article/202611/95392</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202611/95392</guid>
+      <pubDate>Sat, 28 Nov 2026 05:44:00 GMT</pubDate>
+      <description>Amazon.co.jpのテレビゲームストアの週間予約数ランキング。2026年11月15日～11月21日の期間、『レイトン教授と蒸気の新世界』が首位を獲得。2～4位に『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』がランクインしている。</description>
     </item>
   </channel>
 </rss>
