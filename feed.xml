@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>人気穴掘りゲームの続編『A Game About Digging A Hole Together』12月4日23時より配信開始。最大4人で協力し、さらに多彩な穴掘り体験が楽しめる</title>
+      <link>https://www.famitsu.com/article/202612/96168</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96168</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+      <description>累計販売本数100万本を突破した穴掘りアドベンチャーの続編『A Game About Digging A Hole Together』が、2026年12月4日23時より配信開始される。</description>
+    </item>
     <item>
       <title>『鬼武者 Way of the Sword』が初のセールで20％オフに。カプコンのウィンターセール第1弾が12月18日まで開催中</title>
       <link>https://www.famitsu.com/article/202612/96171</link>
@@ -112,18 +119,18 @@
       <description>アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』とJRA有馬記念のコラボが2026年12月4日より開催。</description>
     </item>
     <item>
-      <title>『フェイト エクストラ レコード』体験版が12月18日に配信決定。冒頭から1回戦の終わりまでをプレイでき、製品版へのセーブデータ引き継ぎも可能</title>
-      <link>https://www.famitsu.com/article/202612/96026</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96026</guid>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
-      <description>『Fate/EXTRA Record』体験版が12月18日に配信決定。Nintendo Switch 2、Nintendo Switch、PC（Steam）で予約開始。</description>
-    </item>
-    <item>
       <title>チラズアートの『閉店事件』が映画化決定。不穏な出来事に巻き込まれていくカフェのアルバイト店員を主人公にした心理ホラー【2027年初夏公開予定】</title>
       <link>https://www.famitsu.com/article/202612/96048</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96048</guid>
       <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
       <description>チラズアートの『閉店事件』が映画化決定。映画『夜勤事件』と同じく、永江⼆朗氏が監督を務める。公開は2027年初夏を予定。ゲーム『閉店事件』は、カフェのアルバイト店員となって仕事をこなす中で不穏な出来事に巻き込まれていくホラーゲーム。</description>
+    </item>
+    <item>
+      <title>『フェイト エクストラ レコード』体験版が12月18日に配信決定。冒頭から1回戦の終わりまでをプレイでき、製品版へのセーブデータ引き継ぎも可能</title>
+      <link>https://www.famitsu.com/article/202612/96026</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96026</guid>
+      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+      <description>『Fate/EXTRA Record』体験版が12月18日に配信決定。Nintendo Switch 2、Nintendo Switch、PC（Steam）で予約開始。</description>
     </item>
     <item>
       <title>『アコルニア：ミラーワールド』作ったお菓子が回復アイテムにも武器にもなる経営アクションアドベンチャー【2027年3月4日発売】</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95716</guid>
       <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
       <description>“宇宙手術RPG”『ALL ADRIFT』の体験版がSteamにて配信。プレイヤーは宇宙のかたちを定義する“宣言書”に入り込み、その内容を切り取り、書き足し、繋ぎ合わせていく。</description>
-    </item>
-    <item>
-      <title>新作『レイトン教授と月詠の輝夜姫』がサプライズ発表。シリーズで初めて日本が舞台となり、日本文化が作品の謎に取り入れられる</title>
-      <link>https://www.famitsu.com/article/202612/95738</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95738</guid>
-      <pubDate>Tue, 01 Dec 2026 08:10:00 GMT</pubDate>
-      <description>2026年12月1日、『レイトン教授』シリーズ最新作『レイトン教授と月詠の輝夜姫』（つきよみのかぐやひめ）が発表された。</description>
     </item>
   </channel>
 </rss>
