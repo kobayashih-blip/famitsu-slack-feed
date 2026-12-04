@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:20:00 GMT</lastBuildDate>
+    <item>
+      <title>『GTA6』が“史上最も批評家に高く評価されたゲーム”としてギネス世界記録に認定。『時のオカリナ』以来28年ぶりのメタスコア99点を記録</title>
+      <link>https://www.famitsu.com/article/202612/96184</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96184</guid>
+      <pubDate>Fri, 04 Dec 2026 09:20:00 GMT</pubDate>
+      <description>『グランド・セフト・オートVI』（GTA6）が、“史上最も批評家に高く評価されたビデオゲーム”としてギネス世界記録に認定。『ゼルダの伝説 時のオカリナ』以来28年ぶりの快挙となる。</description>
+    </item>
     <item>
       <title>【シーフ】『Thief: The Dark Project』名作ステルスゲームのリマスター版が本日（12/4）発売。4ミッション構成の完全新規ストーリーも収録</title>
       <link>https://www.famitsu.com/article/202612/96176</link>
@@ -357,6 +364,13 @@
       <description>プライムビデオにて、アニメ映画『ザ・スーパーマリオギャラクシー・ムービー』の見放題配信が2027年1月2日より開始される。</description>
     </item>
     <item>
+      <title>『ドラゴンレイド：アナザーワールド』でクリスマスイベントが2027年1月1日まで開催中。光る鼻やしっぽなどの限定コスチュームアイテムが登場</title>
+      <link>https://www.famitsu.com/article/202612/95869</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95869</guid>
+      <pubDate>Thu, 03 Dec 2026 03:00:00 GMT</pubDate>
+      <description>モバイル位置情報RPG『ドラゴンレイド：アナザーワールド』の新イベント“クリスマス - ふわふわ満ちる異世界”が2027年1月1日まで開催。イベントでは、ルドルフの限定コスチュームアイテム3種や冒険に役立つアイテムなどを獲得できる。</description>
+    </item>
+    <item>
       <title>【デスクトップメイト】『スト6』ザンギエフ＆ジュリのDLCが本日（12/3）配信。ダブルラリアットや天穿輪でPC上のウィンドウを吹き飛ばす</title>
       <link>https://www.famitsu.com/article/202612/95891</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95891</guid>
@@ -691,20 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95733</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <description>『さとり中二病相談室 -第二現実の翻訳者-』Switch版が2026年度中の発売を目指して開発中。現在配信されているSteamアーリーアクセス版は、追加チャプター等を収録して2026年12月15日に正式リリース。</description>
-    </item>
-    <item>
-      <title>『STARIO：バベルの塔』空へと伸びる巨大な塔が舞台の建築シミュレーション。正式版が2027年春にリリース。サンドボックスモードなど新要素いろいろ追加</title>
-      <link>https://www.famitsu.com/article/202612/95727</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95727</guid>
-      <pubDate>Tue, 01 Dec 2026 11:30:00 GMT</pubDate>
-      <description>空へと伸びる巨大な塔を舞台としたタワー建設シミュレーションゲーム『STARIO：バベルの塔』の正式版（Ver1.0）が2027年春にリリース決定した。</description>
-    </item>
-    <item>
-      <title>『NowLoadingが終わらない』12月11日発売決定、『利用規約に同意したい』作者の新作。今回はゲームを始めるため“ローディング”を攻略</title>
-      <link>https://www.famitsu.com/article/202612/95768</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95768</guid>
-      <pubDate>Tue, 01 Dec 2026 11:23:00 GMT</pubDate>
-      <description>『利用規約に同意したい』の作者“べすとまん”氏が手掛ける新作『NowLoadingが終わらない』が2026年12月11日に発売決定した。</description>
     </item>
   </channel>
 </rss>
