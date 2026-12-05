@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:00:00 GMT</lastBuildDate>
+    <item>
+      <title>『フォートナイト』新システム“インフィニティ”が登場。マッチ勝者が勝利時の装備のまま別マッチへ飛び込める。ゼロビルド一人称視点プレイも発表</title>
+      <link>https://www.famitsu.com/article/202612/96300</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96300</guid>
+      <pubDate>Sat, 05 Dec 2026 20:00:00 GMT</pubDate>
+      <description>『フォートナイト』にて、マッチ勝利後に装備を引き継ぎ、進行中の別マッチへ飛び込める新システム“インフィニティ”ほか、最新映像が公開。</description>
+    </item>
     <item>
       <title>『白銀の城』リリース特典など最新情報公開。ヴィクトリア朝時代モチーフの探偵アクションRPGが12月14日リリース</title>
       <link>https://www.famitsu.com/article/202612/96282</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95818</guid>
       <pubDate>Wed, 02 Dec 2026 05:05:00 GMT</pubDate>
       <description>カプコンは、映画『ストリートファイター／ザ・ムービー』のデジタル配信を2026年12月2日より開始した。Apple TVやPrime Video、U-NEXTなどで視聴できる。</description>
-    </item>
-    <item>
-      <title>かぐや姫ダークSF『ムーンハック』が2027年夏に発売。ストーリーとリズムアクションが融合したサイバーノワール・アドベンチャー</title>
-      <link>https://www.famitsu.com/article/202612/95817</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95817</guid>
-      <pubDate>Wed, 02 Dec 2026 04:45:00 GMT</pubDate>
-      <description>かぐや姫とダークSFが融合したアドベンチャーゲーム『ムーンハック』が2027年夏に発売。対応機種は、PC（Steam）。ゲーム内のステージ楽曲として使用される新曲や新ステージ、不穏なイラストが収録されたティザーPV第2弾が公開。</description>
     </item>
   </channel>
 </rss>
