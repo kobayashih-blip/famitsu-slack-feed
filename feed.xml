@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:11:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:14:00 GMT</lastBuildDate>
+    <item>
+      <title>『パズドラ』シリーズ最新作『タスクバー＆ドラゴンズ』発表。ガチャドラたちがPC画面で大暴れするデスクトップ放置ゲーム。基本プレイ無料</title>
+      <link>https://www.famitsu.com/article/202612/96470</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96470</guid>
+      <pubDate>Mon, 07 Dec 2026 09:14:00 GMT</pubDate>
+      <description>『パズル＆ドラゴンズ』シリーズ最新作『タスクバー＆ドラゴンズ』が2026年12月23日（水）よりSteamで早期アクセス配信。価格は基本プレイ無料（別途ゲーム内課金あり）。</description>
+    </item>
     <item>
       <title>【BOOTH】PayPay決済に本日（12/7）より対応、多くの要望を受けて導入。残高＆ポイント支払いでゲームや書籍、音声作品などが購入できる</title>
       <link>https://www.famitsu.com/article/202612/96462</link>
@@ -350,13 +357,6 @@
       <description>『GUILTY GEAR -STRIVE-』に新操作タイプ“ネクサス”が12月11日に導入。SPボタンと方向入力で必殺技、同じ攻撃ボタンを続けて押すと連続攻撃が出せる。The Game Awardsでは新ゲストキャラクターも発表予定。</description>
     </item>
     <item>
-      <title>最大4人で家を荒らしまくるアライグマ大暴れゲーム『Dumpster Gang』が配信開始。ゴミ漁り、泥棒、イタズラとやりたい放題</title>
-      <link>https://www.famitsu.com/article/202612/96145</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96145</guid>
-      <pubDate>Fri, 04 Dec 2026 06:07:00 GMT</pubDate>
-      <description>PC向け新作『Dumpster Gang』が2026年12月4日（日本時間）にSteamで配信開始。いたずら好きなアライグマとして、駆除業者に気をつけながら人間の家を荒らしまくろう。</description>
-    </item>
-    <item>
       <title>【アニポケ】謎の少女“ユメコ”登場回は本日（12/4）放送。吹雪で洞窟に避難したロイが出会ったのはユキメノコそっくりな女の子</title>
       <link>https://www.famitsu.com/article/202612/96147</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96147</guid>
@@ -434,18 +434,18 @@
       <description>アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』とJRA有馬記念のコラボが2026年12月4日より開催。</description>
     </item>
     <item>
-      <title>チラズアートの『閉店事件』が映画化決定。不穏な出来事に巻き込まれていくカフェのアルバイト店員を主人公にした心理ホラー【2027年初夏公開予定】</title>
-      <link>https://www.famitsu.com/article/202612/96048</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96048</guid>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
-      <description>チラズアートの『閉店事件』が映画化決定。映画『夜勤事件』と同じく、永江⼆朗氏が監督を務める。公開は2027年初夏を予定。ゲーム『閉店事件』は、カフェのアルバイト店員となって仕事をこなす中で不穏な出来事に巻き込まれていくホラーゲーム。</description>
-    </item>
-    <item>
       <title>『フェイト エクストラ レコード』体験版が12月18日に配信決定。冒頭から1回戦の終わりまでをプレイでき、製品版へのセーブデータ引き継ぎも可能</title>
       <link>https://www.famitsu.com/article/202612/96026</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96026</guid>
       <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
       <description>『Fate/EXTRA Record』体験版が12月18日に配信決定。Nintendo Switch 2、Nintendo Switch、PC（Steam）で予約開始。</description>
+    </item>
+    <item>
+      <title>チラズアートの『閉店事件』が映画化決定。不穏な出来事に巻き込まれていくカフェのアルバイト店員を主人公にした心理ホラー【2027年初夏公開予定】</title>
+      <link>https://www.famitsu.com/article/202612/96048</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96048</guid>
+      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+      <description>チラズアートの『閉店事件』が映画化決定。映画『夜勤事件』と同じく、永江⼆朗氏が監督を務める。公開は2027年初夏を予定。ゲーム『閉店事件』は、カフェのアルバイト店員となって仕事をこなす中で不穏な出来事に巻き込まれていくホラーゲーム。</description>
     </item>
     <item>
       <title>『アコルニア：ミラーワールド』作ったお菓子が回復アイテムにも武器にもなる経営アクションアドベンチャー【2027年3月4日発売】</title>
