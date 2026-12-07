@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:30:00 GMT</lastBuildDate>
+    <item>
+      <title>ほのぼの経営シミュレーション『いらっしゃい！私の寿司キッチンカー』がSteamに登場。おばあちゃんから受け継いだ寿司キッチンカーに乗って、伊豆半島モチーフの世界を旅する</title>
+      <link>https://www.famitsu.com/article/202612/96478</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96478</guid>
+      <pubDate>Mon, 07 Dec 2026 10:30:00 GMT</pubDate>
+      <description>ほのぼの経営シミュレーション『いらっしゃい！私の寿司キッチンカー』が2026年12月7日よりSteamで正式リリース。伊豆半島をモチーフにした世界で、祖母が残した寿司キッチンカーを経営しながら、自分だけの寿司屋を作り上げていく。</description>
+    </item>
     <item>
       <title>『イナズマイレブン 英雄たちのヴィクトリーロード』ストーリー第3章まで遊べる体験版が12月14日配信。クロニクルモードやCPU対戦もプレイ可能</title>
       <link>https://www.famitsu.com/article/202612/96479</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/95945</guid>
       <pubDate>Wed, 02 Dec 2026 16:40:00 GMT</pubDate>
       <description>2022年に発表された『アイアンマン』新作ゲームに続報。予告映像が2026年12月4日1時（日本時間）に公開決定した。</description>
-    </item>
-    <item>
-      <title>『ぽこ あ ポケモン』にマホイップ（めちゃもり）が登場。“マホぽよ”と呼ばれており、オシャレのコツを教えてくれる。写真撮影がより楽しくなる無料アップデート（Ver.3.0.0）も配信</title>
-      <link>https://www.famitsu.com/article/202612/95936</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/95936</guid>
-      <pubDate>Wed, 02 Dec 2026 14:51:00 GMT</pubDate>
-      <description>『ぽこ あ ポケモン』エキスパンションパス第2弾“どきどきデコレーション”では、新たにちょっぴりかわったすがたのマホイップ（めちゃもり）が登場。また、カメラ機能や“アイテムそうさく”機能などを追加する無料アップデート（Ver.3.0.0）も配信。</description>
     </item>
   </channel>
 </rss>
