@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:00 GMT</lastBuildDate>
+    <item>
+      <title>プレイステーションで遊んで1年間を総まとめ。“あなたのPlayStation 2026”が本日公開。2026年にプレイしたゲームやトロフィーの記録が丸わかり</title>
+      <link>https://www.famitsu.com/article/202612/96638</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96638</guid>
+      <pubDate>Wed, 09 Dec 2026 02:31:00 GMT</pubDate>
+      <description>プレイステーション公式サイトにて、毎年恒例となっているその年にプレイステーションハードでプレイした記録を振り返る“あなたのPlayStation 2026”が公開された。期間は、2027年1月8日（金）まで。</description>
+    </item>
     <item>
       <title>小説『星のカービィ 封印図書館のナゾを追え！の巻』本日（12/9）発売。ものしりワドルディの失踪と記憶喪失事件の謎を追ってカービィたちが封印された書庫に挑む</title>
       <link>https://www.famitsu.com/article/202612/96445</link>
@@ -651,18 +658,18 @@
       <description>アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』とJRA有馬記念のコラボが2026年12月4日より開催。</description>
     </item>
     <item>
-      <title>『フェイト エクストラ レコード』体験版が12月18日に配信決定。冒頭から1回戦の終わりまでをプレイでき、製品版へのセーブデータ引き継ぎも可能</title>
-      <link>https://www.famitsu.com/article/202612/96026</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96026</guid>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
-      <description>『Fate/EXTRA Record』体験版が12月18日に配信決定。Nintendo Switch 2、Nintendo Switch、PC（Steam）で予約開始。</description>
-    </item>
-    <item>
       <title>チラズアートの『閉店事件』が映画化決定。不穏な出来事に巻き込まれていくカフェのアルバイト店員を主人公にした心理ホラー【2027年初夏公開予定】</title>
       <link>https://www.famitsu.com/article/202612/96048</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96048</guid>
       <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
       <description>チラズアートの『閉店事件』が映画化決定。映画『夜勤事件』と同じく、永江⼆朗氏が監督を務める。公開は2027年初夏を予定。ゲーム『閉店事件』は、カフェのアルバイト店員となって仕事をこなす中で不穏な出来事に巻き込まれていくホラーゲーム。</description>
+    </item>
+    <item>
+      <title>『フェイト エクストラ レコード』体験版が12月18日に配信決定。冒頭から1回戦の終わりまでをプレイでき、製品版へのセーブデータ引き継ぎも可能</title>
+      <link>https://www.famitsu.com/article/202612/96026</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96026</guid>
+      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+      <description>『Fate/EXTRA Record』体験版が12月18日に配信決定。Nintendo Switch 2、Nintendo Switch、PC（Steam）で予約開始。</description>
     </item>
     <item>
       <title>『アコルニア：ミラーワールド』作ったお菓子が回復アイテムにも武器にもなる経営アクションアドベンチャー【2027年3月4日発売】</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96060</guid>
       <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
       <description>『龍が如く』シリーズのRGGスタジオ最新作『STRANGER THAN HEAVEN』（ストレンジャー・ザン・ヘヴン）の新映像“大阪・ミナミ ストーリートレーラー”が公開された。</description>
-    </item>
-    <item>
-      <title>【ソフト＆ハード週間販売数】『GTA6』が2週連続で首位獲得！ 劇場アニメの後日譚を描くビジュアルノベル『楽園追放 -The Stellar Angel-』もランクイン【11/23～11/29】</title>
-      <link>https://www.famitsu.com/article/202612/96006</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96006</guid>
-      <pubDate>Thu, 03 Dec 2026 13:05:00 GMT</pubDate>
-      <description>ファミ通発表の売上ランキング。今回は2026年11月23日～11月29日のゲームソフト＆ハード週間推定販売数まとめをお届け。</description>
     </item>
   </channel>
 </rss>
