@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:29:00 GMT</lastBuildDate>
+    <item>
+      <title>『チンザゲーム』ムダ毛になって部屋の変なところに鎮座するアクションが12月9日発売。ムダ毛ならではのふんわりアクションで宿主と彼女を破局させよう</title>
+      <link>https://www.famitsu.com/article/202612/96646</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96646</guid>
+      <pubDate>Wed, 09 Dec 2026 03:29:00 GMT</pubDate>
+      <description>ゲーム制作Vtuberの園児ニア氏が開発する『チンザゲーム』が2026年12月9日にリリースされた。価格は444円［税込］で、12月23日まではセール価格の333円［税込］で購入可能。</description>
+    </item>
     <item>
       <title>プレイステーションで遊んで1年間を総まとめ。“あなたのPlayStation 2026”が本日公開。2026年にプレイしたゲームやトロフィーの記録が丸わかり</title>
       <link>https://www.famitsu.com/article/202612/96638</link>
@@ -350,13 +357,6 @@
       <description>インディゲームサークルのヨクニク（YOKUNIKU）が開発中の『天使機構 執行部魂救済課』のリリース日が、2027年2月22日に決定した。価格は、1200円［税込］。現在は体験版も配信中。</description>
     </item>
     <item>
-      <title>『キングダムハーツ』限定ショップが全国のロフト164店舗で開催。対象商品購入でホログラムステッカーがもらえる</title>
-      <link>https://www.famitsu.com/article/202612/96357</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96357</guid>
-      <pubDate>Sun, 06 Dec 2026 07:10:00 GMT</pubDate>
-      <description>『キングダムハーツ』のアイテムを販売する企画“KINGDOM HEARTS GOODS COLLECTION”が、全国のロフト164店舗にて開催される。</description>
-    </item>
-    <item>
       <title>『モンハンワイルズ』『モンハンライズ』『モンハンワールド』をセット（3510円）で買うと『モンハンワイルズ』だけ（3742円）を買うより安くなるSteamセールが開催中。過去2作が無料より安く買える</title>
       <link>https://www.famitsu.com/article/202612/96337</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96337</guid>
@@ -658,18 +658,18 @@
       <description>アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』とJRA有馬記念のコラボが2026年12月4日より開催。</description>
     </item>
     <item>
-      <title>チラズアートの『閉店事件』が映画化決定。不穏な出来事に巻き込まれていくカフェのアルバイト店員を主人公にした心理ホラー【2027年初夏公開予定】</title>
-      <link>https://www.famitsu.com/article/202612/96048</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96048</guid>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
-      <description>チラズアートの『閉店事件』が映画化決定。映画『夜勤事件』と同じく、永江⼆朗氏が監督を務める。公開は2027年初夏を予定。ゲーム『閉店事件』は、カフェのアルバイト店員となって仕事をこなす中で不穏な出来事に巻き込まれていくホラーゲーム。</description>
-    </item>
-    <item>
       <title>『フェイト エクストラ レコード』体験版が12月18日に配信決定。冒頭から1回戦の終わりまでをプレイでき、製品版へのセーブデータ引き継ぎも可能</title>
       <link>https://www.famitsu.com/article/202612/96026</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96026</guid>
       <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
       <description>『Fate/EXTRA Record』体験版が12月18日に配信決定。Nintendo Switch 2、Nintendo Switch、PC（Steam）で予約開始。</description>
+    </item>
+    <item>
+      <title>チラズアートの『閉店事件』が映画化決定。不穏な出来事に巻き込まれていくカフェのアルバイト店員を主人公にした心理ホラー【2027年初夏公開予定】</title>
+      <link>https://www.famitsu.com/article/202612/96048</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96048</guid>
+      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+      <description>チラズアートの『閉店事件』が映画化決定。映画『夜勤事件』と同じく、永江⼆朗氏が監督を務める。公開は2027年初夏を予定。ゲーム『閉店事件』は、カフェのアルバイト店員となって仕事をこなす中で不穏な出来事に巻き込まれていくホラーゲーム。</description>
     </item>
     <item>
       <title>『アコルニア：ミラーワールド』作ったお菓子が回復アイテムにも武器にもなる経営アクションアドベンチャー【2027年3月4日発売】</title>
