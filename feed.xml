@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:40:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>アニメ『ザ・ファブル』第2期“山岡編”が1月10日よりディズニープラスで独占配信決定。予告編も公開</title>
+      <link>https://www.famitsu.com/article/202612/96731</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96731</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description>南 勝久氏が手掛けるマンガ『ザ・ファブル』のアニメ版第2期が、ディズニープラスにて2026年1月10日から独占配信されることが発表された。</description>
+    </item>
     <item>
       <title>映画『ソニック vs メタルソニック／超！時空決戦！』2027年4月2日公開決定。エミーが参戦し、時空を超えてメタルソニックと戦うシリーズ最新作</title>
       <link>https://www.famitsu.com/article/202612/96702</link>
@@ -350,11 +357,11 @@
       <description>テレビアニメ『ガチアクタ』第2期が2027年に放送・配信決定。あわせて、第2期の新規カットとキャラクターボイスを収録した始動PVが解禁された。</description>
     </item>
     <item>
-      <title>『星辰已遠』誰もいない謎の建造物を旅する一人称視点アクションが公開。目的も世界観も何もかもが不明な不思議な雰囲気のゲーム</title>
-      <link>https://www.famitsu.com/article/202612/96368</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96368</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <description>台湾の個人開発者illusorys氏が手掛ける『星辰已遠（Long After the Stars）』が発表された。あわせて、Steamストアページとトレーラーが公開。</description>
+      <title>【CEDEC2027】講演者公募の受付が12月14日より開始。テーマは“Keep Creating!”、テーマカラーは“ロイヤルブルー”に</title>
+      <link>https://www.famitsu.com/article/202612/96484</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96484</guid>
+      <pubDate>Mon, 07 Dec 2026 11:10:00 GMT</pubDate>
+      <description>コンピュータエンターテインメント開発者向けカンファレンス“CEDEC2027”について、講演者の公募受付が2026年12月14日より開始される。</description>
     </item>
     <item>
       <title>【FF14】『白銀のワンダラー』ベンチマークが本日（12/7）配信。より細かなカスタマイズが可能となったキャラメイクを体験できる</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96151</guid>
       <pubDate>Fri, 04 Dec 2026 08:30:00 GMT</pubDate>
       <description>『ファンタジスタ明日翔』限定版のファミ通DXパックがエビテンで予約受付中。B3タペストリー、ユニフォーム交換シーンの2層クリアカード5種セット、チームロゴ缶バッジが付属する。価格は25278円[税込]。</description>
-    </item>
-    <item>
-      <title>最大4人で高さ27メートルの巨大ロボを動かす協力ゲーム『タイタン・クルー』がSteamで早期アクセス開始。112ページの機内マニュアルも日本語に対応</title>
-      <link>https://www.famitsu.com/article/202612/96163</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96163</guid>
-      <pubDate>Fri, 04 Dec 2026 08:16:00 GMT</pubDate>
-      <description>最大4人で高さ27メートルの二足歩行機械を動かす協力ゲーム『Titan Crew』の早期アクセス版がSteamで配信開始。インターフェースと字幕に加え、112ページの機内マニュアルも日本語に対応している。</description>
     </item>
   </channel>
 </rss>
