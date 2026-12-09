@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:10:00 GMT</lastBuildDate>
+    <item>
+      <title>『HOOT』フクロウになって村を気ままに飛びつつ、動物仲間のヘンな注文をお手伝い。チルくてカオスな3Dフライトアクションゲーム</title>
+      <link>https://www.famitsu.com/article/202612/96760</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96760</guid>
+      <pubDate>Wed, 09 Dec 2026 17:10:00 GMT</pubDate>
+      <description>フクロウになって村を飛び回ったり動物仲間を助けたりする3Dフライトアクション『HOOT』を紹介。</description>
+    </item>
     <item>
       <title>『Keycap Story: Tidy Up Together』キーボードに正しいキーをはめていくアクションゲームの体験版が配信開始。世界中のキーボード配列でプレイが楽しめる</title>
       <link>https://www.famitsu.com/article/202612/96718</link>
@@ -56,18 +63,18 @@
       <description>『コンソールアーカイブス フロントライン』が2026年12月10日に配信。1985年にタイトーから発売された作品で、ピストルや手榴弾、戦車を使って敵陣を目指す。価格は800円[税込]。</description>
     </item>
     <item>
-      <title>『ポケモン』新作ユニクロTシャツが4月下旬発売。ピカチュウ、ゲンガーたちの生態や魅力を調査するコレクション</title>
-      <link>https://www.famitsu.com/article/202612/96708</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96708</guid>
-      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-      <description>『ポケットモンスター』（ポケモン）のユニクロTシャツが2027年4月下旬発売。探究心をくすぐる、ポケモンたちの生態や魅力を調査するコレクション。メンズとキッズサイズを展開。</description>
-    </item>
-    <item>
       <title>『リリコレ』DMM GAMESの新作王道ファンタジーRPGが発表。『ふるーつふるきゅーと！』の開発スタッフが手掛ける2.5D作品</title>
       <link>https://www.famitsu.com/article/202612/96689</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96689</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <description>DMM GAMES最新作『リリコレ - Release of Recollection - ～ 失われた女神の力を求めて ～』のティザーPVが公開。本作は『Lord of Walkure』や『ふるーつふるきゅーと！ ～創生の大樹と果実の乙女～』の開発スタッフが手掛ける、2.5Dの王道ファンタジーRPG。</description>
+    </item>
+    <item>
+      <title>『ポケモン』新作ユニクロTシャツが4月下旬発売。ピカチュウ、ゲンガーたちの生態や魅力を調査するコレクション</title>
+      <link>https://www.famitsu.com/article/202612/96708</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96708</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+      <description>『ポケットモンスター』（ポケモン）のユニクロTシャツが2027年4月下旬発売。探究心をくすぐる、ポケモンたちの生態や魅力を調査するコレクション。メンズとキッズサイズを展開。</description>
     </item>
     <item>
       <title>『ドラクエウォーク』リアルおみやげ“ゴーレムおこし”が12月26日に発売。浅草の常盤堂雷おこし本舗とのコラボで、同店初の辛い雷おこし“甘辛みそ味”も</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96184</guid>
       <pubDate>Fri, 04 Dec 2026 09:20:00 GMT</pubDate>
       <description>『グランド・セフト・オートVI』（GTA6）が、“史上最も批評家に高く評価されたビデオゲーム”としてギネス世界記録に認定。『ゼルダの伝説 時のオカリナ』以来28年ぶりの快挙となる。</description>
-    </item>
-    <item>
-      <title>【シーフ】『Thief: The Dark Project』名作ステルスゲームのリマスター版が本日（12/4）発売。4ミッション構成の完全新規ストーリーも収録</title>
-      <link>https://www.famitsu.com/article/202612/96176</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96176</guid>
-      <pubDate>Fri, 04 Dec 2026 09:15:00 GMT</pubDate>
-      <description>3Dステルスゲーム『Thief: The Dark Project Remastered』が2026年12月4日に発売。グラフィックが進化し、完全新規のストーリーも追加収録されている。</description>
     </item>
   </channel>
 </rss>
