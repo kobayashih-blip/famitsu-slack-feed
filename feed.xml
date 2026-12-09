@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:20:00 GMT</lastBuildDate>
+    <item>
+      <title>『ツイン・ピークス』の公式ゲームが発表！　デイル・クーパー捜査官がブラックロッジをさまようレトロ風探偵アドベンチャー</title>
+      <link>https://www.famitsu.com/article/202612/96628</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96628</guid>
+      <pubDate>Wed, 09 Dec 2026 17:20:00 GMT</pubDate>
+      <description>伝説的海外ドラマ『ツイン・ピークス』の公式ゲーム『Twin Peaks The Game』が発表！　プレイステーション5/Xbox Series X|S/Nintendo Switch 2/PCに対応予定。</description>
+    </item>
     <item>
       <title>『HOOT』フクロウになって村を気ままに飛びつつ、動物仲間のヘンな注文をお手伝い。チルくてカオスな3Dフライトアクションゲーム</title>
       <link>https://www.famitsu.com/article/202612/96760</link>
@@ -63,18 +70,18 @@
       <description>『コンソールアーカイブス フロントライン』が2026年12月10日に配信。1985年にタイトーから発売された作品で、ピストルや手榴弾、戦車を使って敵陣を目指す。価格は800円[税込]。</description>
     </item>
     <item>
-      <title>『リリコレ』DMM GAMESの新作王道ファンタジーRPGが発表。『ふるーつふるきゅーと！』の開発スタッフが手掛ける2.5D作品</title>
-      <link>https://www.famitsu.com/article/202612/96689</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96689</guid>
-      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-      <description>DMM GAMES最新作『リリコレ - Release of Recollection - ～ 失われた女神の力を求めて ～』のティザーPVが公開。本作は『Lord of Walkure』や『ふるーつふるきゅーと！ ～創生の大樹と果実の乙女～』の開発スタッフが手掛ける、2.5Dの王道ファンタジーRPG。</description>
-    </item>
-    <item>
       <title>『ポケモン』新作ユニクロTシャツが4月下旬発売。ピカチュウ、ゲンガーたちの生態や魅力を調査するコレクション</title>
       <link>https://www.famitsu.com/article/202612/96708</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96708</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <description>『ポケットモンスター』（ポケモン）のユニクロTシャツが2027年4月下旬発売。探究心をくすぐる、ポケモンたちの生態や魅力を調査するコレクション。メンズとキッズサイズを展開。</description>
+    </item>
+    <item>
+      <title>『リリコレ』DMM GAMESの新作王道ファンタジーRPGが発表。『ふるーつふるきゅーと！』の開発スタッフが手掛ける2.5D作品</title>
+      <link>https://www.famitsu.com/article/202612/96689</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96689</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+      <description>DMM GAMES最新作『リリコレ - Release of Recollection - ～ 失われた女神の力を求めて ～』のティザーPVが公開。本作は『Lord of Walkure』や『ふるーつふるきゅーと！ ～創生の大樹と果実の乙女～』の開発スタッフが手掛ける、2.5Dの王道ファンタジーRPG。</description>
     </item>
     <item>
       <title>『ドラクエウォーク』リアルおみやげ“ゴーレムおこし”が12月26日に発売。浅草の常盤堂雷おこし本舗とのコラボで、同店初の辛い雷おこし“甘辛みそ味”も</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96173</guid>
       <pubDate>Fri, 04 Dec 2026 09:30:00 GMT</pubDate>
       <description>ABEMAで2026年12月31日に無料生放送される『第10回 ももいろ歌合戦』の第1弾出場者が発表。ラブライブ！蓮ノ空、セーラームーン シャイニングシアター、ポムポムプリン、ジョー・力一さんら32組が初出場する。</description>
-    </item>
-    <item>
-      <title>『GTA6』が“史上最も批評家に高く評価されたゲーム”としてギネス世界記録に認定。『時のオカリナ』以来28年ぶりのメタスコア99点を記録</title>
-      <link>https://www.famitsu.com/article/202612/96184</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96184</guid>
-      <pubDate>Fri, 04 Dec 2026 09:20:00 GMT</pubDate>
-      <description>『グランド・セフト・オートVI』（GTA6）が、“史上最も批評家に高く評価されたビデオゲーム”としてギネス世界記録に認定。『ゼルダの伝説 時のオカリナ』以来28年ぶりの快挙となる。</description>
     </item>
   </channel>
 </rss>
