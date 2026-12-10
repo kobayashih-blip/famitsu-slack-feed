@@ -5,7 +5,21 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:47:00 GMT</lastBuildDate>
+    <item>
+      <title>【Cygames】『ウマ娘』『グラブル』など、緊急メンテ中の5タイトルの運用環境がAWSへ移行。不正アクセスによるデータ漏えいへの対応のため</title>
+      <link>https://www.famitsu.com/article/202612/96840</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96840</guid>
+      <pubDate>Thu, 10 Dec 2026 07:47:00 GMT</pubDate>
+      <description>サーバーへの不正アクセスの影響を受け、2026年12月7日より緊急メンテナンスが実施されているCygamesの全5タイトルについて、AWSへの移行が発表された。</description>
+    </item>
+    <item>
+      <title>死者の記憶を調査し罪を立証するサイコホラー『レテの河』体験版配信開始。真実を知ることが必ずしも“正しい判断”への道になるとは限らない</title>
+      <link>https://www.famitsu.com/article/202612/96814</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96814</guid>
+      <pubDate>Thu, 10 Dec 2026 07:40:00 GMT</pubDate>
+      <description>『レテの河』2027年1月19日にPC（Steam）にて配信。現在無料体験版が配信中。プレイヤーは死者の記憶を調査し、事件に誰が関わったのか、どのように進んだのかなどをパズルを通じて解き明かしていく。</description>
+    </item>
     <item>
       <title>『星のカービィ』お正月グッズが発売。鏡餅カービィ＆橙ワドルディがかわいいあみあみクッション、シールつき年賀はがきセットなど</title>
       <link>https://www.famitsu.com/article/202612/96833</link>
@@ -341,13 +355,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96666</guid>
       <pubDate>Wed, 09 Dec 2026 06:25:00 GMT</pubDate>
       <description>『ちいかわ』をテーマにした体験型施設“ちいかわパーク”にて、2026年12月26日より期間限定で特別なグリーティングが開催。期間中は常時2キャラクターが入れ替わりで来場者を迎えてくれる。</description>
-    </item>
-    <item>
-      <title>アニメ『SHIROBAKO』が実写映画化。脚本は原作アニメに続き横手美智子が担当。P.A.WORKSが監修</title>
-      <link>https://www.famitsu.com/article/202612/96579</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96579</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate>
-      <description>アニメ業界舞台のお仕事アニメ『SHIROBAKO』が2027年春に実写映画化。スタッフ情報も公開。</description>
     </item>
     <item>
       <title>『ドラゴンスレイヤー』約50万円の18金コイン登場。日本ファルコム創立45周年記念、初代ゲーム画面風ケース付きで予約開始</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96334</guid>
       <pubDate>Mon, 07 Dec 2026 03:00:00 GMT</pubDate>
       <description>ジー・モードが2027年3月4日に発売する『続ポートピア連続殺人事件:忘却の埋葬』のパッケージ版に同梱される、ファミリーコンピュータ版『ポートピア連続殺人事件』のプレイ動画が公開された。</description>
-    </item>
-    <item>
-      <title>『ファイアーエムブレム 万紫千紅』DLC第2弾は12月16日に配信、アウロラ/ジュラ/スミルノスが参戦。無料アプデでは象に乗って戦う“アンナ”も登場</title>
-      <link>https://www.famitsu.com/article/202612/96421</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96421</guid>
-      <pubDate>Mon, 07 Dec 2026 01:58:00 GMT</pubDate>
-      <description>Nintendo Switch 2『ファイアーエムブレム 万紫千紅』のエキスパンション・パス第2弾が、2026年12月16日の午前中に配信。また、同日にはコラボアクセサリーや新機能の追加を含む無料アップデートVer1.2.0も配信される。</description>
     </item>
   </channel>
 </rss>
