@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>新作FPS『Warrants: A Ready or Not Story』が2027年に発売。『Ready or Not』と同じ街を舞台に孤独な警官がやがて大きな捜査になる事件に挑む</title>
+      <link>https://www.famitsu.com/article/202612/97093</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97093</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+      <description>VOID Interactiveが新たなパブリッシングレーベル“VOID Publishing”の設立と第1弾タイトル『Warrants: A Ready or Not Story』を2027年に発売することを発表。対応機種はプレイステーション5（PS5）、XBOX Series X|S、PC（Steam）。</description>
+    </item>
     <item>
       <title>⾻ずいバンクがコミケ109に初出展。ブースでドナー登録の説明を聞いた方に限定缶バッジがプレゼント。若い世代に登録の輪を広げることを目指す</title>
       <link>https://www.famitsu.com/article/202612/97082</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96792</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
       <description>『グランツーリスモ７』大型アップデート“Spec IV”の第2弾が本日（12/10）より配信。“BMW 2002 Turbo &apos;74”などが新規収録車種として追加される。</description>
-    </item>
-    <item>
-      <title>2026年11月ソフト・ハード売上ランキング公開。『ゼルダの伝説 時のオカリナ』が68.8万本で1位を獲得。『GTA6』は24.9万本で2位に</title>
-      <link>https://www.famitsu.com/article/202612/96787</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96787</guid>
-      <pubDate>Thu, 10 Dec 2026 03:25:00 GMT</pubDate>
-      <description>2026年11月のゲームソフト、ハードの売上データが公開。68.8万本で『ゼルダの伝説 時のオカリナ』が1位、24.9万本で『グランド・セフト・オートVI』が2位、7.4万本で『Nintendo Switch Sports Resort』が3位にランクインした。</description>
     </item>
   </channel>
 </rss>
