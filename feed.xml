@@ -5,7 +5,28 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:30:00 GMT</lastBuildDate>
+    <item>
+      <title>『超かぐや姫！』ツクヨミの世界を再現したワールドがVRChatで12月12日公開。感謝祭ライブ映像が2027年1月1日より劇場で上映</title>
+      <link>https://www.famitsu.com/article/202612/97059</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97059</guid>
+      <pubDate>Fri, 11 Dec 2026 12:30:00 GMT</pubDate>
+      <description>アニメ映画『超かぐや姫！』の仮想空間・ツクヨミを再現した“VR ツクヨミワールド”が12月12日0時よりVRChatで正式公開される。</description>
+    </item>
+    <item>
+      <title>TGA2026で新作が発表された『逆転裁判』シリーズ、『デッドライジング』リマスター版がお買い得に。カプコンWinterセールが開催</title>
+      <link>https://www.famitsu.com/article/202612/97113</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97113</guid>
+      <pubDate>Fri, 11 Dec 2026 11:30:00 GMT</pubDate>
+      <description>各デジタルストアにて、“CAPCOM WINTER SALE”が開催。2026年12月11日に開催された“The Game Awards 2026”（ゲームアワード2026）にて新作が発表された『逆転裁判』シリーズの『逆転裁判123 成歩堂セレクション』や『デッドライジング デラックスリマスター』などが対象となっている。</description>
+    </item>
+    <item>
+      <title>『ドットアビス』最大200連無料のハーフアニバーサリーキャンペーン開催中。新SSRアイドル・フレア＆アクアのWピックアップガチャも実施</title>
+      <link>https://www.famitsu.com/article/202612/97109</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97109</guid>
+      <pubDate>Fri, 11 Dec 2026 10:30:00 GMT</pubDate>
+      <description>放置×深淵探索RPG『ドットアビス』のハーフアニバーサリーが2026年12月10日より開催中。無料10連ガチャが最大200連に増量され、新SSR［恒星アイドル］フレアと［水星アイドル］アクアのWピックアップガチャなども実施している。</description>
+    </item>
     <item>
       <title>『アームドファンタジア』に続報。新たなパブリッシャーや開発パートナーとの提携を含め、可能性を模索中</title>
       <link>https://www.famitsu.com/article/202612/97111</link>
@@ -684,27 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96806</guid>
       <pubDate>Thu, 10 Dec 2026 07:56:00 GMT</pubDate>
       <description>Amazon.co.jpのテレビゲームストアの週間予約数ランキング。2026年11月29日～12月5日の期間、『レイトン教授と蒸気の新世界』が首位を獲得。3位に『星のカービィ ワールドビヨンド』がランクインしている。</description>
-    </item>
-    <item>
-      <title>【Cygames】『ウマ娘』『グラブル』など、緊急メンテ中の5タイトルの運用環境がAWSへ移行。不正アクセスによるデータ漏えいへの対応のため</title>
-      <link>https://www.famitsu.com/article/202612/96840</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96840</guid>
-      <pubDate>Thu, 10 Dec 2026 07:47:00 GMT</pubDate>
-      <description>サーバーへの不正アクセスの影響を受け、2026年12月7日より緊急メンテナンスが実施されているCygamesの全5タイトルについて、AWSへの移行が発表された。</description>
-    </item>
-    <item>
-      <title>死者の記憶を調査し罪を立証するサイコホラー『レテの河』体験版配信開始。真実を知ることが必ずしも“正しい判断”への道になるとは限らない</title>
-      <link>https://www.famitsu.com/article/202612/96814</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96814</guid>
-      <pubDate>Thu, 10 Dec 2026 07:40:00 GMT</pubDate>
-      <description>『レテの河』2027年1月19日にPC（Steam）にて配信。現在無料体験版が配信中。プレイヤーは死者の記憶を調査し、事件に誰が関わったのか、どのように進んだのかなどをパズルを通じて解き明かしていく。</description>
-    </item>
-    <item>
-      <title>『星のカービィ』お正月グッズが発売。鏡餅カービィ＆橙ワドルディがかわいいあみあみクッション、シールつき年賀はがきセットなど</title>
-      <link>https://www.famitsu.com/article/202612/96833</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96833</guid>
-      <pubDate>Thu, 10 Dec 2026 07:15:00 GMT</pubDate>
-      <description>“星のカービィ カービィグッズコレクション 2026”と“星のカービィ 年賀はがきセット2027 おまけシールつき”が、エンスカイショップ、対象の郵便局店頭にて販売されている。</description>
     </item>
   </channel>
 </rss>
