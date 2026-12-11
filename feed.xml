@@ -5,7 +5,21 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:30:00 GMT</lastBuildDate>
+    <item>
+      <title>『超かぐや姫！』ツクヨミの世界を再現したワールドがVRChatで12月12日公開。感謝祭ライブ映像が2027年1月1日より劇場で上映</title>
+      <link>https://www.famitsu.com/article/202612/97059</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97059</guid>
+      <pubDate>Fri, 11 Dec 2026 12:30:00 GMT</pubDate>
+      <description>アニメ映画『超かぐや姫！』の仮想空間・ツクヨミを再現した“VR ツクヨミワールド”が12月12日0時よりVRChatで正式公開される。</description>
+    </item>
+    <item>
+      <title>TGA2026で新作が発表された『逆転裁判』シリーズ、『デッドライジング』リマスター版がお買い得に。カプコンWinterセールが開催</title>
+      <link>https://www.famitsu.com/article/202612/97113</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97113</guid>
+      <pubDate>Fri, 11 Dec 2026 11:30:00 GMT</pubDate>
+      <description>各デジタルストアにて、“CAPCOM WINTER SALE”が開催。2026年12月11日に開催された“The Game Awards 2026”（ゲームアワード2026）にて新作が発表された『逆転裁判』シリーズの『逆転裁判123 成歩堂セレクション』や『デッドライジング デラックスリマスター』などが対象となっている。</description>
+    </item>
     <item>
       <title>『ドットアビス』最大200連無料のハーフアニバーサリーキャンペーン開催中。新SSRアイドル・フレア＆アクアのWピックアップガチャも実施</title>
       <link>https://www.famitsu.com/article/202612/97109</link>
@@ -341,13 +355,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96902</guid>
       <pubDate>Fri, 11 Dec 2026 02:48:00 GMT</pubDate>
       <description>2021年に発売された『It Takes Two』の続編『It Takes Another Two』が発表。本作は、コーディと娘のローズが家の外で予想外の試練に立ち向かう内容で、公開された映像には、前作に登場した“あの象”に追われるシーンも。</description>
-    </item>
-    <item>
-      <title>『バイオハザード』アニメ作品「RESIDENT EVIL Fragments」発表。MAPPAやWIT STUDIOなど、さまざまなスタジオが制作【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96928</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96928</guid>
-      <pubDate>Fri, 11 Dec 2026 02:48:00 GMT</pubDate>
-      <description>『バイオハザード』のアニメ作品「RESIDENT EVIL Fragments」が発表された。ナンバリングタイトルの物語を、さまざまなアニメスタジオが制作する。</description>
     </item>
     <item>
       <title>『Vindictus: Defying Fate』ベータテストが2027年1月7日から開催。ボス戦や協力プレイを収めた新トレーラー公開【The Game Awards 2026】</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96840</guid>
       <pubDate>Thu, 10 Dec 2026 07:47:00 GMT</pubDate>
       <description>サーバーへの不正アクセスの影響を受け、2026年12月7日より緊急メンテナンスが実施されているCygamesの全5タイトルについて、AWSへの移行が発表された。</description>
-    </item>
-    <item>
-      <title>死者の記憶を調査し罪を立証するサイコホラー『レテの河』体験版配信開始。真実を知ることが必ずしも“正しい判断”への道になるとは限らない</title>
-      <link>https://www.famitsu.com/article/202612/96814</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96814</guid>
-      <pubDate>Thu, 10 Dec 2026 07:40:00 GMT</pubDate>
-      <description>『レテの河』2027年1月19日にPC（Steam）にて配信。現在無料体験版が配信中。プレイヤーは死者の記憶を調査し、事件に誰が関わったのか、どのように進んだのかなどをパズルを通じて解き明かしていく。</description>
     </item>
   </channel>
 </rss>
