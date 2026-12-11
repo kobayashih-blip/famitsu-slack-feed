@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:58:00 GMT</lastBuildDate>
+    <item>
+      <title>⾻ずいバンクがコミケ109に初出展。ブースでドナー登録の説明を聞いた方に限定缶バッジがプレゼント。若い世代に登録の輪を広げることを目指す</title>
+      <link>https://www.famitsu.com/article/202612/97082</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97082</guid>
+      <pubDate>Fri, 11 Dec 2026 06:58:00 GMT</pubDate>
+      <description>2026年12月29日から12月31日にかけて、東京ビッグサイトで開催される“コミックマーケット109”の企業ブースに日本骨髄バンクが初出展することを発表。会場では、イラストレーター・MATSUDA98氏による描き下ろしビジュアルの掲示、限定ノベルティの配布などが実施される。</description>
+    </item>
     <item>
       <title>『バイオショック コレクション』収集品や実績を追加するアップデートを配信。新作＆リメイクの発表にあわせて。3作品が900円以下で遊べるセールも実施</title>
       <link>https://www.famitsu.com/article/202612/97032</link>
@@ -357,6 +364,13 @@
       <description>ファミ通を含む世界のメディアやゲームファンの投票によって選ばれたすぐれたゲームを表彰する“The Game Awards 2026（ゲームアワード）”。本放送内で公開された最新情報を速報形式でお届けしていく。</description>
     </item>
     <item>
+      <title>『VALORANT』フェイド主人公でアニメ化。24分の短編アニメーションとして1月25日にYouTubeで公開【The Game Awards 2026】</title>
+      <link>https://www.famitsu.com/article/202612/96864</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96864</guid>
+      <pubDate>Fri, 11 Dec 2026 02:17:00 GMT</pubDate>
+      <description>『VALORANT』の新作短編アニメーション“OPERATION NIGHTFALL”が発表された。作品は1月25日にYouTubeで公開予定。</description>
+    </item>
+    <item>
       <title>『アトミックハート』スピンオフ作品『Atomic Heart: The CUBE』最新映像公開。回転する巨大なキューブを探索し、銃撃戦をくり広げる【The Game Awards 2026】</title>
       <link>https://www.famitsu.com/article/202612/96956</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96956</guid>
@@ -691,20 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96800</guid>
       <pubDate>Thu, 10 Dec 2026 05:50:00 GMT</pubDate>
       <description>仲間とウシの群れを送り届ける最大4人協力アクション『Moove』の早期アクセス版が2026年12月10日より配信開始。リリース記念セールも12月24日まで実施中。</description>
-    </item>
-    <item>
-      <title>『スーパーダンガンロンパ２×２』ダウンロード版の予約受付スタート。デジタルデラックスの内容をお届けする紹介映像も公開</title>
-      <link>https://www.famitsu.com/article/202612/96801</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96801</guid>
-      <pubDate>Thu, 10 Dec 2026 05:30:00 GMT</pubDate>
-      <description>ハイスピード推理アクション『スーパーダンガンロンパ２×２』ダウンロード版の予約受付が、各プラットフォームにて開始されている。</description>
-    </item>
-    <item>
-      <title>『東方』二次創作『東方紅魔大迷宮』が無料公開。2010年頒布のアクションパズルにアンドゥ機能などを追加、前作のステージも含め350以上のパズルを収録</title>
-      <link>https://www.famitsu.com/article/202612/96793</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96793</guid>
-      <pubDate>Thu, 10 Dec 2026 05:10:00 GMT</pubDate>
-      <description>BOOTHにて『東方Project』を原作とした二次創作作品『東方紅魔大迷宮 - Adventures of Reimu 2』が無料公開。本作は2010年に頒布された作品だが、今回公開されたものは早送りや巻き戻し、アンドゥ機能などが追加されている。</description>
     </item>
   </channel>
 </rss>
