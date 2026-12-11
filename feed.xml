@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:25:00 GMT</lastBuildDate>
+    <item>
+      <title>『永遠のアセリア：Re』Steamページ公開。第1弾体験版は12月中、本編は2027年に登場予定。2003年発売のSRPGを再構築する新解釈版</title>
+      <link>https://www.famitsu.com/article/202612/97131</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97131</guid>
+      <pubDate>Fri, 11 Dec 2026 15:25:00 GMT</pubDate>
+      <description>PC（Steam）向けシミュレーションRPG『永遠のアセリア：Re』のストアページが公開。第1弾体験版は2026年12月中に公開予定で、新システムや追加シナリオも盛り込まれる。2027年には第2弾体験版を経て本編を発売予定。</description>
+    </item>
     <item>
       <title>『超かぐや姫！』ツクヨミの世界を再現したワールドがVRChatで12月12日公開。感謝祭ライブ映像が2027年1月1日より劇場で上映</title>
       <link>https://www.famitsu.com/article/202612/97059</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96849</guid>
       <pubDate>Thu, 10 Dec 2026 08:55:00 GMT</pubDate>
       <description>2026年12月8日にSteamで発売された『PUKEY GODDESS SHOT TRICK』の販売本数が100万本を突破したと発表された。ウィッシュリスト登録数に対する販売本数の比率は10％前後と言われる中で、異例のヒットを記録。</description>
-    </item>
-    <item>
-      <title>【Amazon予約数ランキング】『レイトン教授と蒸気の新世界』首位フィニッシュ。『星のカービィ ワールドビヨンド』初登場3位【11/29～12/5】</title>
-      <link>https://www.famitsu.com/article/202612/96806</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96806</guid>
-      <pubDate>Thu, 10 Dec 2026 07:56:00 GMT</pubDate>
-      <description>Amazon.co.jpのテレビゲームストアの週間予約数ランキング。2026年11月29日～12月5日の期間、『レイトン教授と蒸気の新世界』が首位を獲得。3位に『星のカービィ ワールドビヨンド』がランクインしている。</description>
     </item>
   </channel>
 </rss>
