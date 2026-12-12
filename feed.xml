@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>『またね、と言わないままでいて』帰省するたびに昔の同級生と語り合う。最後かもしれない男女の友情物語を描く縦書きビジュアルノベル。12月17日に無料公開</title>
+      <link>https://www.famitsu.com/article/202612/97153</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97153</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+      <description>縦書きビジュアルノベル『またね、と言わないままでいて』2026年12月17日（木）にリリース決定。『ghostpia シーズンワン』、『short HOPE long Peace』などを手がけるビジュアルノベル制作チーム“超水道”による、帰省を題材にした男女の友情物語。</description>
+    </item>
     <item>
       <title>絵本のような宇宙でハートを見つけるADV『ハートレジャー ステラージャーニー』Switch、Switch2版が12月17日に配信決定。予約受付も開始</title>
       <link>https://www.famitsu.com/article/202612/97108</link>
@@ -308,18 +315,18 @@
       <description>ファミ通を含む世界のメディアやゲームファンの投票によって選ばれたすぐれたゲームを表彰する“The Game Awards 2026（ゲームアワード）”。本放送内で『アーマード・コア プリズナーズヴィジル』が発表された。</description>
     </item>
     <item>
-      <title>『サイバーパンク』の新作アニメ『Night City Stories』発表。Netflixで2027年配信に。キアヌ・リーブスも会場に登場【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96907</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96907</guid>
-      <pubDate>Fri, 11 Dec 2026 03:20:00 GMT</pubDate>
-      <description>“The Game Awards 2026（ゲームアワード）”にて、『サイバーパンク』の新アニメ『Night City Stories』が発表。Netflixで2027年に配信されることが明らかにされた。</description>
-    </item>
-    <item>
       <title>『アンティル ドーン2』最新映像が公開。日本時間12月12日13時より、プレイステーション公式チャンネルにて特別番組が配信【The Game Awards 2026】</title>
       <link>https://www.famitsu.com/article/202612/96854</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96854</guid>
       <pubDate>Fri, 11 Dec 2026 03:20:00 GMT</pubDate>
       <description>“The Game Awards 2026”（TGA2026）にて、ホラーアドベンチャー『アンティル ドーン2』の最新映像が公開された。前作から登場人物や舞台を一新し、プレイヤーの選択によって物語が変化するシステムがさらに進化。日本時間2026年12月12日13時より、プレイステーション公式チャンネルにて特別番組が配信される</description>
+    </item>
+    <item>
+      <title>『サイバーパンク』の新作アニメ『Night City Stories』発表。Netflixで2027年配信に。キアヌ・リーブスも会場に登場【The Game Awards 2026】</title>
+      <link>https://www.famitsu.com/article/202612/96907</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96907</guid>
+      <pubDate>Fri, 11 Dec 2026 03:20:00 GMT</pubDate>
+      <description>“The Game Awards 2026（ゲームアワード）”にて、『サイバーパンク』の新アニメ『Night City Stories』が発表。Netflixで2027年に配信されることが明らかにされた。</description>
     </item>
     <item>
       <title>『NAKWON: LAST PARADISE』3月10日ベータテスト開始。韓国を舞台にしたマルチプレイゾンビサバイバル【The Game Awards 2026】</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96817</guid>
       <pubDate>Thu, 10 Dec 2026 10:10:00 GMT</pubDate>
       <description>PC向け新作ホラー『履歴死ョ』が、2026年12月10日にSteamにて発売。深夜のオフィスで履歴書を見極めつつ採用、不採用の判断を下す異変探しゲームだ。</description>
-    </item>
-    <item>
-      <title>DMM GAMESがあなたのプレイスタイルを16タイプで診断。グッズやDMMポイントが当たるキャンペーンなど、15周年を記念した豪華イベントが開催</title>
-      <link>https://www.famitsu.com/article/202612/96862</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96862</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <description>DMM GAMES15周年を記念した“DMM GAMES 15th Anniversary Festival”が開催中。対象タイトルを遊ぶと限定イラスト色紙やグッズが抽選で当たるキャンペーンやゲームプレイスタイルを16タイプで診断するコンテンツなどが公開。</description>
     </item>
   </channel>
 </rss>
