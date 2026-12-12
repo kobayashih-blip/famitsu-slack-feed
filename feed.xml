@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <item>
+      <title>絵本のような宇宙でハートを見つけるADV『ハートレジャー ステラージャーニー』Switch、Switch2版が12月17日に配信決定。予約受付も開始</title>
+      <link>https://www.famitsu.com/article/202612/97108</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97108</guid>
+      <pubDate>Sat, 12 Dec 2026 03:00:00 GMT</pubDate>
+      <description>ハート探しポイント＆クリックアドベンチャーゲーム『ハートレジャー ステラージャーニー』が2026年12月17日に発売。12月12日より予約受付が開始。対応機種は、Nintendo Switch、Nintendo Switch 2。</description>
+    </item>
     <item>
       <title>実写版『ゴールデンカムイ 樺太追跡編』岩息役は髙田延彦！ 土井新蔵は本田博太郎、ヴァシリはマツノ トニ、稲妻強盗は深水元基＆さとうほなみが演じる</title>
       <link>https://www.famitsu.com/article/202612/97102</link>
@@ -350,20 +357,6 @@
       <description>アークシステムワークスの対戦格闘ゲーム『ギルティギア ストライヴ』に『ブレイブルー』（BLAZBLUE）より“ラグナ＝ザ＝ブラッドエッジ”が参戦。シーズン5の3人目の追加キャラクターとして、本日（2026年12月11日）より配信開始予定。</description>
     </item>
     <item>
-      <title>『Back 4 Blood 2』が2027年5月27日に発売決定。『Left 4 Dead』を手掛けたTurtle Rock Studiosによる4人協力型サバイバルFPSの続編【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96894</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96894</guid>
-      <pubDate>Fri, 11 Dec 2026 02:50:00 GMT</pubDate>
-      <description>ファミ通を含む世界のメディアやゲームファンの投票によって選ばれたすぐれたゲームを表彰する“The Game Awards 2026（ゲームアワード）”。本放送内で公開された最新情報を速報形式でお届けしていく。</description>
-    </item>
-    <item>
-      <title>『ロストオーダー』松野泰己氏、吉田明彦氏らが手掛けるサイゲームスのRPGが2027年リリース。2016年の発表から10年の時を経てついに！【TGA2026】</title>
-      <link>https://www.famitsu.com/article/202612/96881</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96881</guid>
-      <pubDate>Fri, 11 Dec 2026 02:50:00 GMT</pubDate>
-      <description>“The Game Awards 2026”（TGA2026）にて、松野泰己氏、吉田明彦氏らが手掛けるサイゲームスのRPG『LOST ORDER（ロストオーダー）』が2027年にリリースされることが発表された。対応機種はiOS、Android、PC（Steam）。2016年の初披露から10年の時を経て、ついに再始動する。</description>
-    </item>
-    <item>
       <title>『It Takes Another Two』が発表。コーディと娘のローズが家の外で予想外の試練に立ち向かう【The Game Awards 2026】</title>
       <link>https://www.famitsu.com/article/202612/96902</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96902</guid>
@@ -705,6 +698,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96827</guid>
       <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
       <description>『竜とアリス』体験版がPC（Steam）にて配信。見習い魔法使い・アリスとなって行方不明となった師匠を探す冒険の旅に出るアドベンチャーRPG。製品版では8種類のエンディングが用意される。</description>
+    </item>
+    <item>
+      <title>『PUKEY GODDESS SHOT TRICK』の販売数が100万本を突破。わずか2日でウィッシュリスト登録数の“ほぼ100％”を売り上げる</title>
+      <link>https://www.famitsu.com/article/202612/96849</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96849</guid>
+      <pubDate>Thu, 10 Dec 2026 08:55:00 GMT</pubDate>
+      <description>2026年12月8日にSteamで発売された『PUKEY GODDESS SHOT TRICK』の販売本数が100万本を突破したと発表された。ウィッシュリスト登録数に対する販売本数の比率は10％前後と言われる中で、異例のヒットを記録。</description>
     </item>
   </channel>
 </rss>
