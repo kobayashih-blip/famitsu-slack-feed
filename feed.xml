@@ -5,21 +5,7 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:47:00 GMT</lastBuildDate>
-    <item>
-      <title>『忍たま乱太郎 ドクタケ忍者隊最強の軍師』NHK総合で12月30日朝8:30より地上波初放送。土井先生の失踪からはじまる、アクション満載の感動映画</title>
-      <link>https://www.famitsu.com/article/202612/97218</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97218</guid>
-      <pubDate>Sun, 13 Dec 2026 03:47:00 GMT</pubDate>
-      <description>『劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師』が、2026年12月30日（水）午前8時35分より、NHK総合にて地上波初放送される。</description>
-    </item>
-    <item>
-      <title>英語版『ウーマンコミュニケーション』が完成。日常会話に紛れた“センシティブワード”を見つけ出す楽しさ、言語の壁を突破する</title>
-      <link>https://www.famitsu.com/article/202612/97214</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97214</guid>
-      <pubDate>Sun, 13 Dec 2026 02:50:00 GMT</pubDate>
-      <description>インディーゲーム開発者のヤマダ氏が、2024年に存在が明かされていた英語版『ウーマンコミュニケーション』が完成したことを発表</description>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 01:00:00 GMT</lastBuildDate>
     <item>
       <title>『ポケモン』かわいいポケモンがクッションでリラックスしているとなおさらかわいいというガチャ。ピカチュウ、ニンフィア、エモンガ、チコリータが登場</title>
       <link>https://www.famitsu.com/article/202612/91341</link>
@@ -357,11 +343,11 @@
       <description>『崩壊：スターレイル』×『FF7 リメイク』コラボにて、ティファの参戦決定した。コラボは2027年夏頃に開催される。</description>
     </item>
     <item>
-      <title>『サイバーパンク』の新作アニメ『Night City Stories』発表。Netflixで2027年配信に。キアヌ・リーブスも会場に登場【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96907</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96907</guid>
-      <pubDate>Fri, 11 Dec 2026 03:20:00 GMT</pubDate>
-      <description>“The Game Awards 2026（ゲームアワード）”にて、『サイバーパンク』の新アニメ『Night City Stories』が発表。Netflixで2027年に配信されることが明らかにされた。</description>
+      <title>『アーマード・コア』シリーズ最新作『ARMORED CORE PRISONER’S VIGIL』発表。生身の人間が描かれる!? PS5、XBOX、Steam向け、初のクロスプレイ対応【The Game Awards 2026】</title>
+      <link>https://www.famitsu.com/article/202612/96961</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96961</guid>
+      <pubDate>Fri, 11 Dec 2026 03:24:00 GMT</pubDate>
+      <description>ファミ通を含む世界のメディアやゲームファンの投票によって選ばれたすぐれたゲームを表彰する“The Game Awards 2026（ゲームアワード）”。本放送内で『アーマード・コア プリズナーズヴィジル』が発表された。</description>
     </item>
     <item>
       <title>『アンティル ドーン2』最新映像が公開。日本時間12月12日13時より、プレイステーション公式チャンネルにて特別番組が配信【The Game Awards 2026】</title>
@@ -705,6 +691,20 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96818</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <description>アクションRPG『CONTROL Resonant』の体験版が、Steamにて配信開始。あわせてフォトモード、新衣装などを追加する製品版アップデート1.5も配信された。</description>
+    </item>
+    <item>
+      <title>実写版『ゴールデンカムイ 樺太追跡編』公式Xが匂わせシルエット画像を投稿、新キャストが12月12日9時解禁か。髪型が特徴的な2人組など</title>
+      <link>https://www.famitsu.com/article/202612/96909</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96909</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>『連続ドラマＷ ゴールデンカムイ ―樺太追跡編―』の新情報が2026年12月12日9時に解禁される。</description>
+    </item>
+    <item>
+      <title>『THE FIRST ZOMBIE』水ダウ“藤井健太郎”プロデュースのゾンビパニック拡大ACTが12/17発売。音楽は”おかんP”こと藤田晴美が担当</title>
+      <link>https://www.famitsu.com/article/202612/96882</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96882</guid>
+      <pubDate>Thu, 10 Dec 2026 11:30:00 GMT</pubDate>
+      <description>『水ダウ』藤井健太郎氏がプロデュースする『THE FIRST ZOMBIE』が2026年12月17日に発売。対応機種はNintendo Switch、PC（Steam）。ゾンビとなった主人公を操り、東京中の人間をゾンビ化していくアクションゲーム。</description>
     </item>
   </channel>
 </rss>
