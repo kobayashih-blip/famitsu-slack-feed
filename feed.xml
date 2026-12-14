@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:30:00 GMT</lastBuildDate>
+    <item>
+      <title>ASUSのRTX5070Ti搭載ゲーミングノート“ROG Strix G16”を実機レビュー。『モンハンワイルズ』は4K設定で平均116fps。300Hzの画面でゲームも動画編集もサクサク</title>
+      <link>https://www.famitsu.com/article/202612/97264</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97264</guid>
+      <pubDate>Mon, 14 Dec 2026 10:30:00 GMT</pubDate>
+      <description>ファミ通.comのゲーミングPC特設サイトに、ASUSの16インチゲーミングノートPC“ROG Strix G16 G614PR”を追加した。評価対象の『モンスターハンターワイルズ』と『アークナイツ：エンドフィールド』で★5、『Battlefield 6』で★4、『Forza Horizon 6』で★3を獲得した。</description>
+    </item>
     <item>
       <title>『ネタバレが激しすぎるRPG』シリーズ2作品がひとつに。Switchで2027年上期に発売。ネタバレされても笑って感動できるRPGシリーズ</title>
       <link>https://www.famitsu.com/article/202612/97297</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96901</guid>
       <pubDate>Fri, 11 Dec 2026 02:01:00 GMT</pubDate>
       <description>2027年2月配信予定の『007 ファーストライト』新DLC“Crown of Aleph”の映像が公開され、グラミー賞受賞アーティストのドージャ・キャットが出演することが明らかに。また、パーマデスや新モードなどを追加する無料DLC”You Only Live Once”の配信も開始された。</description>
-    </item>
-    <item>
-      <title>『キングダム ハーツ4』新トレーラー公開。『ズートピア』や『ホーンテッドマンション』の世界が登場。『FFVII』のヴィンセント参戦も【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96947</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96947</guid>
-      <pubDate>Fri, 11 Dec 2026 02:01:00 GMT</pubDate>
-      <description>『キングダム ハーツ4』の新トレーラーが“The Game Awards 2026”で公開。『ホーンテッドマンション』の屋敷を探索するソラや、ヴィンセントが戦闘に加わる場面が映っている。</description>
     </item>
   </channel>
 </rss>
