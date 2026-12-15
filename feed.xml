@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:21:00 GMT</lastBuildDate>
+    <item>
+      <title>スクエニ主催賞金総額10億円のゲームコンテストのエントリーが本日（12/15）開始。国内のクリエイターなら法人でも参加可能。最優秀賞には賞金3億とスクエニのパブリッシング事業協力つき</title>
+      <link>https://www.famitsu.com/article/202612/97434</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97434</guid>
+      <pubDate>Tue, 15 Dec 2026 08:21:00 GMT</pubDate>
+      <description>スクウェア・エニックスが主催するゲームコンテスト“SQUARE ENIX GAME CONTEST 2026”のエントリーが2026年12月15日から開始した。締め切りは2027年3月15日23時59分まで。</description>
+    </item>
     <item>
       <title>『空の軌跡 the 2nd』ファルコム電撃ストアのオンラインくじが12月22日に発売。レンとエステルをイメージしたお洒落なカップ＆ソーサーが当たる</title>
       <link>https://www.famitsu.com/article/202612/97357</link>
@@ -47,13 +54,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97413</guid>
       <pubDate>Tue, 15 Dec 2026 04:28:00 GMT</pubDate>
       <description>『STRANGER THAN HEAVEN』（ストレンジャー ザン ヘヴン）出演キャスト陣のインタビュー映像が公開。城田優さん、穂志もえかさん、大塚明夫さん、宇梶剛士さんの4名が出演。</description>
-    </item>
-    <item>
-      <title>『CESAゲーム産業レポート2026』発刊。世界市場は前年比3.5%増の32.1兆円に。巻頭第1特集は「AI技術とゲーム開発」</title>
-      <link>https://www.famitsu.com/article/202612/97405</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97405</guid>
-      <pubDate>Tue, 15 Dec 2026 03:15:00 GMT</pubDate>
-      <description>国内外のゲーム産業に関する年次報告書『CESAゲーム産業レポート2026』が12月15日発売。ブラジル・メキシコ市場の独自調査や生成AI活用実態などを収録する。</description>
     </item>
     <item>
       <title>『Fenestra: my focus, her future』少女フェネストラ（声：長谷川育美）を育成する作業集中ゲーム。2027年1月7日に発売決定</title>
@@ -567,18 +567,18 @@
       <description>2026年12月14日に全世界同時リリースされる『白銀の城』の新トレーラーが公開。各プラットフォームにて事前ダウンロードが開始された。</description>
     </item>
     <item>
-      <title>『シンダーシティ』崩壊した近未来ソウルのオープンワールドTPSがグローバルβテストが2027年3月27日実施、ロボやヘリに乗って大暴れ【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96929</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96929</guid>
-      <pubDate>Fri, 11 Dec 2026 03:57:00 GMT</pubDate>
-      <description>崩壊した近未来ソウルのオープンワールドTPS『シンダーシティ』のグローバルβテストが2027年3月27日に実施されることが発表された。</description>
-    </item>
-    <item>
       <title>DCヒーロー格ゲー10年ぶりの新作『インジャスティス3』発表。2027年4月27日発売。予約特典はハーレイ・クインとベータテスト参加権【The Game Awards 2026】</title>
       <link>https://www.famitsu.com/article/202612/97036</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97036</guid>
       <pubDate>Fri, 11 Dec 2026 03:57:00 GMT</pubDate>
       <description>ファミ通を含む世界のメディアやゲームファンの投票によって選ばれたすぐれたゲームを表彰する“The Game Awards 2026（ゲームアワード）”。本放送内で公開された最新情報を速報形式でお届けしていく。</description>
+    </item>
+    <item>
+      <title>『シンダーシティ』崩壊した近未来ソウルのオープンワールドTPSがグローバルβテストが2027年3月27日実施、ロボやヘリに乗って大暴れ【The Game Awards 2026】</title>
+      <link>https://www.famitsu.com/article/202612/96929</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96929</guid>
+      <pubDate>Fri, 11 Dec 2026 03:57:00 GMT</pubDate>
+      <description>崩壊した近未来ソウルのオープンワールドTPS『シンダーシティ』のグローバルβテストが2027年3月27日に実施されることが発表された。</description>
     </item>
     <item>
       <title>ソロでも協力プレイでも楽しめるファンタジーRPG『ドーンファイア』が発表。『Halo』『Destiny』を手掛けたBungieの元CEOが設立したゲーム会社の新作【The Game Awards 2026】</title>
@@ -693,18 +693,18 @@
       <description>“The Game Awards 2026”（TGA2026）にて、松野泰己氏、吉田明彦氏らが手掛けるサイゲームスのRPG『LOST ORDER（ロストオーダー）』が2027年にリリースされることが発表された。対応機種はiOS、Android、PC（Steam）。2016年の初披露から10年の時を経て、ついに再始動する。</description>
     </item>
     <item>
-      <title>『It Takes Another Two』が発表。コーディと娘のローズが家の外で予想外の試練に立ち向かう【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96902</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96902</guid>
-      <pubDate>Fri, 11 Dec 2026 02:48:00 GMT</pubDate>
-      <description>2021年に発売された『It Takes Two』の続編『It Takes Another Two』が発表。本作は、コーディと娘のローズが家の外で予想外の試練に立ち向かう内容で、公開された映像には、前作に登場した“あの象”に追われるシーンも。</description>
-    </item>
-    <item>
       <title>『バイオハザード』アニメ作品「RESIDENT EVIL Fragments」発表。MAPPAやWIT STUDIOなど、さまざまなスタジオが制作【The Game Awards 2026】</title>
       <link>https://www.famitsu.com/article/202612/96928</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96928</guid>
       <pubDate>Fri, 11 Dec 2026 02:48:00 GMT</pubDate>
       <description>『バイオハザード』のアニメ作品「RESIDENT EVIL Fragments」が発表された。ナンバリングタイトルの物語を、さまざまなアニメスタジオが制作する。</description>
+    </item>
+    <item>
+      <title>『It Takes Another Two』が発表。コーディと娘のローズが家の外で予想外の試練に立ち向かう【The Game Awards 2026】</title>
+      <link>https://www.famitsu.com/article/202612/96902</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96902</guid>
+      <pubDate>Fri, 11 Dec 2026 02:48:00 GMT</pubDate>
+      <description>2021年に発売された『It Takes Two』の続編『It Takes Another Two』が発表。本作は、コーディと娘のローズが家の外で予想外の試練に立ち向かう内容で、公開された映像には、前作に登場した“あの象”に追われるシーンも。</description>
     </item>
   </channel>
 </rss>
