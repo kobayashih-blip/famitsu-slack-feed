@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:16:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:26:00 GMT</lastBuildDate>
+    <item>
+      <title>【月読■■■■学園】Xアカウントで謎の足画像が投稿される。東映アニメーションの新作アニメ。全貌は12月15日18時公開</title>
+      <link>https://www.famitsu.com/article/202612/97399</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97399</guid>
+      <pubDate>Tue, 15 Dec 2026 02:26:00 GMT</pubDate>
+      <description>月読■■■■学園の公式Xアカウントが謎のキャラクターの足が映るスクリーンショットが公開。東映アニメーションの新作アニメプロジェクト。</description>
+    </item>
     <item>
       <title>『平成 新・鬼ヶ島』前編・後編、『スーパードラッケン』、『ミスターナッツ』がNintendo Classicsに本日（12/15）追加</title>
       <link>https://www.famitsu.com/article/202612/97398</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/96913</guid>
       <pubDate>Fri, 11 Dec 2026 02:21:00 GMT</pubDate>
       <description>約4万年後の宇宙を舞台にしたシングルプレイ用アクションRPG『EXODUS』の無料体験版が配信開始。</description>
-    </item>
-    <item>
-      <title>『CLUTCH』が2027年3月8日発売。『Forza Horizon』シリーズの開発者によるコート・ダジュールを舞台にしたオープンワールド・ドライビングアクションゲーム【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96906</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96906</guid>
-      <pubDate>Fri, 11 Dec 2026 02:20:00 GMT</pubDate>
-      <description>ファミ通を含む世界のメディアやゲームファンの投票によって選ばれたすぐれたゲームを表彰する“The Game Awards 2026（ゲームアワード）”。本放送内で公開された最新情報を速報形式でお届けしていく。</description>
     </item>
   </channel>
 </rss>
