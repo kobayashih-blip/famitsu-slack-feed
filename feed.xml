@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:40:00 GMT</lastBuildDate>
+    <item>
+      <title>『ちょっと失礼。』がふたりプレイに対応決定。世界征服をたくらむペンギンになり、人間にちょっかいをかけまくるドタバタコメディゲーム</title>
+      <link>https://www.famitsu.com/article/202612/97528</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97528</guid>
+      <pubDate>Wed, 16 Dec 2026 02:40:00 GMT</pubDate>
+      <description>ゲーム開発者のRenka氏は、Steamにてリリース予定の『ちょっと失礼。』が2人プレイに対応することが決定したと発表した。本作はペンギンになって人間で遊ぶドタバタコメディゲーム。2027年第1四半期に発売予定。</description>
+    </item>
     <item>
       <title>『ストレンジャー ザン ヘヴン』Adoによる劇中歌『Love of our life』の楽曲映像が公開。Ado、ディーン・フジオカ、西岡德馬、本宮泰風のインタビュー映像も解禁</title>
       <link>https://www.famitsu.com/article/202612/97529</link>
@@ -182,13 +189,6 @@
       <description>『STRANGER THAN HEAVEN』（ストレンジャー ザン ヘヴン）出演キャスト陣のインタビュー映像が公開。城田優さん、穂志もえかさん、大塚明夫さん、宇梶剛士さんの4名が出演。</description>
     </item>
     <item>
-      <title>『CESAゲーム産業レポート2026』発刊。世界市場は前年比3.5%増の32.1兆円に。巻頭第1特集は「AI技術とゲーム開発」</title>
-      <link>https://www.famitsu.com/article/202612/97405</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97405</guid>
-      <pubDate>Tue, 15 Dec 2026 03:15:00 GMT</pubDate>
-      <description>国内外のゲーム産業に関する年次報告書『CESAゲーム産業レポート2026』が12月15日発売。ブラジル・メキシコ市場の独自調査や生成AI活用実態などを収録する。</description>
-    </item>
-    <item>
       <title>『Fenestra: my focus, her future』少女フェネストラ（声：長谷川育美）を育成する作業集中ゲーム。2027年1月7日に発売決定</title>
       <link>https://www.famitsu.com/article/202612/97351</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97351</guid>
@@ -355,6 +355,20 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97263</guid>
       <pubDate>Mon, 14 Dec 2026 03:00:00 GMT</pubDate>
       <description>Elementaは、ミステリーアクションRPG『白銀の城』を、2026年12月14日11時にプレイステーション5、PC、Android、iOSにて全世界同時リリースした。</description>
+    </item>
+    <item>
+      <title>ジャンプ漫画『悪祓士のキヨシくん』TVアニメ化決定。臼井彰一氏の痛快エクソシストアクション。原作1～3巻無料公開キャンペーンも年内実施</title>
+      <link>https://www.famitsu.com/article/202612/97256</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97256</guid>
+      <pubDate>Sun, 13 Dec 2026 15:10:00 GMT</pubDate>
+      <description>『週刊少年ジャンプ』にて臼井彰一氏が連載中のマンガ『悪祓士のキヨシくん』のテレビアニメ化が決定した。</description>
+    </item>
+    <item>
+      <title>『Fate/EXTRA Record』リメイク元には未登場の新サブキャラ解禁。髙橋ミナミ、松岡禎丞らが演じる。セイバー役・丹下桜、主人公役・阿部敦によるラジオ番組の復活も明らかに</title>
+      <link>https://www.famitsu.com/article/202612/97223</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97223</guid>
+      <pubDate>Sun, 13 Dec 2026 12:05:00 GMT</pubDate>
+      <description>『Fate/EXTRA Record』（フェイト エクストラ レコード）に関して、一夜限りとなるラジオ番組の復活や、発売記念イベントの開催、セイバー・アーチャー・キャスターの使いかたが学べるPV、新キャラ、ムーンキャンサー衣装の実装などが解禁された。</description>
     </item>
     <item>
       <title>【微ホラー】美青年型ヒューマノイド育成ゲーム『Cyber Paranoia』2027年1月8日に発売。交流の仕方で運命が変わる。軽度の性的・暴力的表現も</title>
@@ -691,20 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97014</guid>
       <pubDate>Fri, 11 Dec 2026 04:00:00 GMT</pubDate>
       <description>2026年12月14日に全世界同時リリースされる『白銀の城』の新トレーラーが公開。各プラットフォームにて事前ダウンロードが開始された。</description>
-    </item>
-    <item>
-      <title>『シンダーシティ』崩壊した近未来ソウルのオープンワールドTPSがグローバルβテストが2027年3月27日実施、ロボやヘリに乗って大暴れ【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/96929</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/96929</guid>
-      <pubDate>Fri, 11 Dec 2026 03:57:00 GMT</pubDate>
-      <description>崩壊した近未来ソウルのオープンワールドTPS『シンダーシティ』のグローバルβテストが2027年3月27日に実施されることが発表された。</description>
-    </item>
-    <item>
-      <title>DCヒーロー格ゲー10年ぶりの新作『インジャスティス3』発表。2027年4月27日発売。予約特典はハーレイ・クインとベータテスト参加権【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/97036</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97036</guid>
-      <pubDate>Fri, 11 Dec 2026 03:57:00 GMT</pubDate>
-      <description>ファミ通を含む世界のメディアやゲームファンの投票によって選ばれたすぐれたゲームを表彰する“The Game Awards 2026（ゲームアワード）”。本放送内で公開された最新情報を速報形式でお届けしていく。</description>
     </item>
   </channel>
 </rss>
