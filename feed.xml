@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:30:00 GMT</lastBuildDate>
+    <item>
+      <title>『REANIMAL』追加ストーリー第2章“Red Flags”配信開始。囚人と兵士が廃墟のオフィスビルで新たな恐怖に挑む。Steam版の30%オフセールも実施中</title>
+      <link>https://www.famitsu.com/article/202612/97601</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97601</guid>
+      <pubDate>Wed, 16 Dec 2026 11:30:00 GMT</pubDate>
+      <description>『REANIMAL』の追加ストーリー“Expanded World”第2章“Red Flags”が配信開始。前章“The Prisoner”の囚人と兵士が、廃墟のオフィスビルで新たな脅威に立ち向かう。Steam版は30%オフセールを開催中。</description>
+    </item>
     <item>
       <title>ディズニーによるプロパガンダアニメ『総統の顔』も流れる『映像の世紀バタフライエフェクト』“アニメーションの130年”特集回が12/21放送</title>
       <link>https://www.famitsu.com/article/202612/97515</link>
@@ -327,13 +334,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97413</guid>
       <pubDate>Tue, 15 Dec 2026 04:28:00 GMT</pubDate>
       <description>『STRANGER THAN HEAVEN』（ストレンジャー ザン ヘヴン）出演キャスト陣のインタビュー映像が公開。城田優さん、穂志もえかさん、大塚明夫さん、宇梶剛士さんの4名が出演。</description>
-    </item>
-    <item>
-      <title>『CESAゲーム産業レポート2026』発刊。世界市場は前年比3.5%増の32.1兆円に。巻頭第1特集は「AI技術とゲーム開発」</title>
-      <link>https://www.famitsu.com/article/202612/97405</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97405</guid>
-      <pubDate>Tue, 15 Dec 2026 03:15:00 GMT</pubDate>
-      <description>国内外のゲーム産業に関する年次報告書『CESAゲーム産業レポート2026』が12月15日発売。ブラジル・メキシコ市場の独自調査や生成AI活用実態などを収録する。</description>
     </item>
     <item>
       <title>『Fenestra: my focus, her future』少女フェネストラ（声：長谷川育美）を育成する作業集中ゲーム。2027年1月7日に発売決定</title>
@@ -700,11 +700,11 @@
       <description>2026年12月29日から12月31日にかけて、東京ビッグサイトで開催される“コミックマーケット109”の企業ブースに日本骨髄バンクが初出展することを発表。会場では、イラストレーター・MATSUDA98氏による描き下ろしビジュアルの掲示、限定ノベルティの配布などが実施される。</description>
     </item>
     <item>
-      <title>『バイオショック コレクション』収集品や実績を追加するアップデートを配信。新作＆リメイクの発表にあわせて。3作品が900円以下で遊べるセールも実施</title>
-      <link>https://www.famitsu.com/article/202612/97032</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97032</guid>
-      <pubDate>Fri, 11 Dec 2026 06:55:00 GMT</pubDate>
-      <description>『バイオショック コレクション』の名称が『バイオショック：レガシー・コレクション』に変更。あわせてアップデートが実施された。</description>
+      <title>『ロード オブ ザ フォールン2』2027年4月30日に発売決定。新メカニクス“アンブラル・グラップル”など戦闘アクションを紹介</title>
+      <link>https://www.famitsu.com/article/202612/97074</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97074</guid>
+      <pubDate>Fri, 11 Dec 2026 06:47:00 GMT</pubDate>
+      <description>ダークファンタジー・アクションRPG『Lords of the Fallen II』（ロード オブ ザ フォールン II）が2027年4月30日に発売決定。対応機種はNintendo Switch 2、プレイステーション5（PS5）、Xbox Series X|S、PC（Steam、Epic Games Store）。</description>
     </item>
   </channel>
 </rss>
