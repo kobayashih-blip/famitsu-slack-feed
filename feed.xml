@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:34:00 GMT</lastBuildDate>
+    <item>
+      <title>春麗が 『名探偵プリキュア！』エンディング曲を踊る。キュアアンサーといっしょに『なぜ？謎？！ANSWER』のダンスを披露</title>
+      <link>https://www.famitsu.com/article/202612/97527</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97527</guid>
+      <pubDate>Wed, 16 Dec 2026 01:34:00 GMT</pubDate>
+      <description>キュアアンサーと春麗が『なぜ？謎？！ANSWER』のダンスを一緒に踊る動画が公開された。</description>
+    </item>
     <item>
       <title>『Long Cat』体がやたら伸びるネコを操作してステージを上るアクションのSteamストアページが公開。着地に失敗してもネコだから安心</title>
       <link>https://www.famitsu.com/article/202612/97450</link>
@@ -166,6 +173,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97413</guid>
       <pubDate>Tue, 15 Dec 2026 04:28:00 GMT</pubDate>
       <description>『STRANGER THAN HEAVEN』（ストレンジャー ザン ヘヴン）出演キャスト陣のインタビュー映像が公開。城田優さん、穂志もえかさん、大塚明夫さん、宇梶剛士さんの4名が出演。</description>
+    </item>
+    <item>
+      <title>『CESAゲーム産業レポート2026』発刊。世界市場は前年比3.5%増の32.1兆円に。巻頭第1特集は「AI技術とゲーム開発」</title>
+      <link>https://www.famitsu.com/article/202612/97405</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97405</guid>
+      <pubDate>Tue, 15 Dec 2026 03:15:00 GMT</pubDate>
+      <description>国内外のゲーム産業に関する年次報告書『CESAゲーム産業レポート2026』が12月15日発売。ブラジル・メキシコ市場の独自調査や生成AI活用実態などを収録する。</description>
     </item>
     <item>
       <title>『Fenestra: my focus, her future』少女フェネストラ（声：長谷川育美）を育成する作業集中ゲーム。2027年1月7日に発売決定</title>
@@ -341,13 +355,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97256</guid>
       <pubDate>Sun, 13 Dec 2026 15:10:00 GMT</pubDate>
       <description>『週刊少年ジャンプ』にて臼井彰一氏が連載中のマンガ『悪祓士のキヨシくん』のテレビアニメ化が決定した。</description>
-    </item>
-    <item>
-      <title>『Fate/EXTRA Record』リメイク元には未登場の新サブキャラ解禁。髙橋ミナミ、松岡禎丞らが演じる。セイバー役・丹下桜、主人公役・阿部敦によるラジオ番組の復活も明らかに</title>
-      <link>https://www.famitsu.com/article/202612/97223</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97223</guid>
-      <pubDate>Sun, 13 Dec 2026 12:05:00 GMT</pubDate>
-      <description>『Fate/EXTRA Record』（フェイト エクストラ レコード）に関して、一夜限りとなるラジオ番組の復活や、発売記念イベントの開催、セイバー・アーチャー・キャスターの使いかたが学べるPV、新キャラ、ムーンキャンサー衣装の実装などが解禁された。</description>
     </item>
     <item>
       <title>【微ホラー】美青年型ヒューマノイド育成ゲーム『Cyber Paranoia』2027年1月8日に発売。交流の仕方で運命が変わる。軽度の性的・暴力的表現も</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97036</guid>
       <pubDate>Fri, 11 Dec 2026 03:57:00 GMT</pubDate>
       <description>ファミ通を含む世界のメディアやゲームファンの投票によって選ばれたすぐれたゲームを表彰する“The Game Awards 2026（ゲームアワード）”。本放送内で公開された最新情報を速報形式でお届けしていく。</description>
-    </item>
-    <item>
-      <title>新作TPS『クロスファイア』2027年発売決定。状況に応じて適切なカバーアクションが行われるシングルプレイアクション【The Game Awards 2026】</title>
-      <link>https://www.famitsu.com/article/202612/97023</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97023</guid>
-      <pubDate>Fri, 11 Dec 2026 03:48:00 GMT</pubDate>
-      <description>The Game Awards 2026にて、新作TPS『クロスファイア』の最新映像が公開。敵対するふたりの兵士が未知の脅威に立ち向かう、ストーリー重視のシングルプレイ専用タイトルだ。</description>
     </item>
   </channel>
 </rss>
