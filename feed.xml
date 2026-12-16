@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:50:00 GMT</lastBuildDate>
+    <item>
+      <title>『プラグマタ』全世界累計300万セールス突破。世界中で高い評価を獲得し、堅調に販売本数を増やす。アクション×パズルのSFアクションアドベンチャー</title>
+      <link>https://www.famitsu.com/article/202612/97537</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97537</guid>
+      <pubDate>Wed, 16 Dec 2026 03:50:00 GMT</pubDate>
+      <description>『プラグマタ』の全世界販売本数が300万本を突破。カプコンの完全新規IPで、発売2日で100万本を達成したのち、“ロックマン”コラボの無料DLC配信などを経て堅調に推移した。国内外のゲームアワードでも評価を得ている。</description>
+    </item>
     <item>
       <title>『ペルソナ4 リバイバル』コスチューム紹介動画が公開。メイド服、ベルベットルームの住人など気分で変更。稲羽市で出会うキャラ情報も</title>
       <link>https://www.famitsu.com/article/202612/97536</link>
@@ -215,6 +222,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97413</guid>
       <pubDate>Tue, 15 Dec 2026 04:28:00 GMT</pubDate>
       <description>『STRANGER THAN HEAVEN』（ストレンジャー ザン ヘヴン）出演キャスト陣のインタビュー映像が公開。城田優さん、穂志もえかさん、大塚明夫さん、宇梶剛士さんの4名が出演。</description>
+    </item>
+    <item>
+      <title>『CESAゲーム産業レポート2026』発刊。世界市場は前年比3.5%増の32.1兆円に。巻頭第1特集は「AI技術とゲーム開発」</title>
+      <link>https://www.famitsu.com/article/202612/97405</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97405</guid>
+      <pubDate>Tue, 15 Dec 2026 03:15:00 GMT</pubDate>
+      <description>国内外のゲーム産業に関する年次報告書『CESAゲーム産業レポート2026』が12月15日発売。ブラジル・メキシコ市場の独自調査や生成AI活用実態などを収録する。</description>
     </item>
     <item>
       <title>『Fenestra: my focus, her future』少女フェネストラ（声：長谷川育美）を育成する作業集中ゲーム。2027年1月7日に発売決定</title>
@@ -691,20 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97029</guid>
       <pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
       <description>ローグライトアクション『Windblown』正式版が2027年3月4日に発売。最終ボスやバイオームを映した新トレーラーが公開。対応機種はPC（Steam）。</description>
-    </item>
-    <item>
-      <title>『マイクラ』ファミマコラボが12月15日開始。ファミペイでクリーパーのミニライトが当たる。対象商品購入でオーナメントやブロックシールも配布</title>
-      <link>https://www.famitsu.com/article/202612/97006</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97006</guid>
-      <pubDate>Fri, 11 Dec 2026 04:40:00 GMT</pubDate>
-      <description>『Minecraft（マインクラフト）』初のファミリーマートコラボキャンペーンが2026年12月15日より開催決定した。対象商品を2個購入するごとに、アクリルオーナメントやブロックシールをプレゼント。</description>
-    </item>
-    <item>
-      <title>『スカル アンド ボーンズ』オープンワールド海賊アクションRPG、PC版が期間限定で無料配布中。豪華特典が付属するデラックスエディションがタダで手に入る</title>
-      <link>https://www.famitsu.com/article/202612/97002</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97002</guid>
-      <pubDate>Fri, 11 Dec 2026 04:20:00 GMT</pubDate>
-      <description>広大な海を舞台にしたオープンワールド海賊アクションRPG『Skull and Bones Deluxe Edition』のPC版無料配布が、Epic Gamesストアにて実施中。</description>
     </item>
   </channel>
 </rss>
