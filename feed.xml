@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>『歌マクロス』復活プロジェクトがクラファンアワード年間大賞を受賞。支援総額が2億5407万円（達成率846％）の買い切りオフライン版</title>
+      <link>https://www.famitsu.com/article/202612/97542</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97542</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>『歌マクロス』を買い切りのオフライン版として復活させるクラウドファンディングが、“クラウドファンディングアワード 2026 by CAMPFIRE”ポップカルチャー部門の年間大賞を受賞。支援総額は2億5407万円に達した。</description>
+    </item>
     <item>
       <title>一番くじ『デスノート』で夜神月のコミックス6巻表紙イメージのフィギュアがA賞に登場。「新世界の神となる」が脳内再生されるクオリティー</title>
       <link>https://www.famitsu.com/article/202612/97627</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97093</guid>
       <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
       <description>VOID Interactiveが新たなパブリッシングレーベル“VOID Publishing”の設立と第1弾タイトル『Warrants: A Ready or Not Story』を2027年に発売することを発表。対応機種はプレイステーション5（PS5）、XBOX Series X|S、PC（Steam）。</description>
-    </item>
-    <item>
-      <title>『ロード オブ ザ フォールン2』2027年4月30日に発売決定。新メカニクス“アンブラル・グラップル”など戦闘アクションを紹介</title>
-      <link>https://www.famitsu.com/article/202612/97074</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97074</guid>
-      <pubDate>Fri, 11 Dec 2026 06:47:00 GMT</pubDate>
-      <description>ダークファンタジー・アクションRPG『Lords of the Fallen II』（ロード オブ ザ フォールン II）が2027年4月30日に発売決定。対応機種はNintendo Switch 2、プレイステーション5（PS5）、Xbox Series X|S、PC（Steam、Epic Games Store）。</description>
     </item>
   </channel>
 </rss>
