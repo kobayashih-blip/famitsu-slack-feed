@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <item>
+      <title>『水ダウ』藤井健太郎プロデュースの“逆ゾンビゲー”『THE FIRST ZOMBIE』発売。ゾンビになって渋谷や新宿の人間を仲間に</title>
+      <link>https://www.famitsu.com/article/202612/97755</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97755</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
+      <description>『THE FIRST ZOMBIE』がSwitch／Steamで発売。『水曜日のダウンタウン』藤井健太郎氏がプロデュースする、人間をゾンビにして仲間を増やす“逆ゾンビゲー”。12月31日まで20％オフ。</description>
+    </item>
     <item>
       <title>生高橋氏の傑作パズル2本がパッケージに。『Öoo ElecHead Double Pack』本日発売、初回特典は“爆弾いもむし”ラバーキーホルダー</title>
       <link>https://www.famitsu.com/article/202612/97730</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97353</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <description>2026年12月12日に実施された、『パックマン』を活用した“PAC-MAN PLAY！for the Future”第一弾アクションの公式レポートが公開。誕生の地である東京・渋谷にてゴミ拾い活動が実施されたほか、体験型ゴミ箱“PAC-MAN CLEANUP BOX”が設置された。</description>
-    </item>
-    <item>
-      <title>難問漢字クイズゲーム『日本一周漢字の旅』がSteamで発売。都道府県に関係した地域問題や熟語の問題など全1000問以上が収録</title>
-      <link>https://www.famitsu.com/article/202612/97339</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97339</guid>
-      <pubDate>Mon, 14 Dec 2026 11:00:00 GMT</pubDate>
-      <description>Nintendo Switchでも配信中の『日本一周漢字の旅』のSteam版が2026年12月14日に発売開始。各都道府県にまつわる地域の問題や熟語の問題など全1000問以上が収録されている難問漢字クイズゲーム。</description>
     </item>
   </channel>
 </rss>
