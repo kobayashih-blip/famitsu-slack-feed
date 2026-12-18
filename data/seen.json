@@ -1,6 +1,7 @@
 {
   "initialized": true,
   "seen": {
+    "https://www.famitsu.com/article/202612/97909": "2026-12-18T23:53:00+09:00",
     "https://www.famitsu.com/article/202612/97907": "2026-12-18T23:06:00+09:00",
     "https://www.famitsu.com/article/202612/97902": "2026-12-18T22:19:00+09:00",
     "https://www.famitsu.com/article/202612/97899": "2026-12-18T21:10:00+09:00",
@@ -1880,6 +1881,6 @@
     "https://www.famitsu.com/article/202608/83741": "2026-08-06T18:40:00+09:00",
     "https://www.famitsu.com/article/202608/83711": "2026-08-06T18:30:00+09:00"
   },
-  "maxArticleId": 97907,
-  "lastCheckedAt": "2026-12-18T14:50:33.371Z"
+  "maxArticleId": 97909,
+  "lastCheckedAt": "2026-12-18T15:01:00.657Z"
 }
