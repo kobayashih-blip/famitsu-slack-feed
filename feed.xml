@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:16:00 GMT</lastBuildDate>
+    <item>
+      <title>『封神演義 逆命承天』主人公・桃辰役は戸谷菊之介、相棒・朱雀童子役は伊瀬結陸に決定。藤崎竜氏描き下ろしの新ボス“龍王”や最新トレーラーも公開</title>
+      <link>https://www.famitsu.com/article/202612/97976</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97976</guid>
+      <pubDate>Sat, 19 Dec 2026 09:16:00 GMT</pubDate>
+      <description>集英社ゲームズが『封神演義 逆命承天』のキャスト情報と、新たなトレーラームービーを公開した。ローグライトアクションとして、2027年発売予定。</description>
+    </item>
     <item>
       <title>『超かぐや姫！』書き下ろしボイスドラマ第1回『明るい幽霊^^の願い事』が配信開始。山下清悟監督らが新規に制作した全6回の特別企画</title>
       <link>https://www.famitsu.com/article/202612/97949</link>
@@ -350,20 +357,6 @@
       <description>Steamウィンターセールにてデスクトップマスコットプラットフォーム『Desktop Mate』（デスクトップメイト）のDLC40本、および姉妹アプリ『電卓 - Desktop Mate Widgets』のDLC10本が20％オフ。セール期間は2027年1月5日3時まで。</description>
     </item>
     <item>
-      <title>『バウンティシスターズ』の続編制作が決定。Shuzilow.HA氏、TECHNOuchi氏が前作に続き参加。1周年記念トレーラーも公開</title>
-      <link>https://www.famitsu.com/article/202612/97808</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97808</guid>
-      <pubDate>Fri, 18 Dec 2026 03:00:00 GMT</pubDate>
-      <description>『バウンティシスターズ』の続編制作が決定＆1周年記念トレーラーが公開。続編ではShuzilow.HA氏とTECHNOuchi氏が引き続き参加。</description>
-    </item>
-    <item>
-      <title>『バニーガーデン』麻雀ゲーム『てつまん ばにーがーでん』発表、Switch、Steam向けに2027年発売。キャストたちと欲望全開の4人打ち麻雀。イカサマもできる</title>
-      <link>https://www.famitsu.com/article/202612/97768</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97768</guid>
-      <pubDate>Thu, 17 Dec 2026 11:54:00 GMT</pubDate>
-      <description>『バニーガーデン』の新作ゲーム『てつまん ばにーがーでん』が発表された。Nintendo Switch、PC（Steam）向けに2027年に発売予定。</description>
-    </item>
-    <item>
       <title>『ほの暮しの庭』有料DLC“外来種”が2027年春配信。都会から来た観光客（？）のハルチカが公開</title>
       <link>https://www.famitsu.com/article/202612/97773</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97773</guid>
@@ -705,6 +698,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97601</guid>
       <pubDate>Wed, 16 Dec 2026 11:30:00 GMT</pubDate>
       <description>『REANIMAL』の追加ストーリー“Expanded World”第2章“Red Flags”が配信開始。前章“The Prisoner”の囚人と兵士が、廃墟のオフィスビルで新たな脅威に立ち向かう。Steam版は30%オフセールを開催中。</description>
+    </item>
+    <item>
+      <title>ディズニーによるプロパガンダアニメ『総統の顔』も流れる『映像の世紀バタフライエフェクト』“アニメーションの130年”特集回が12/21放送</title>
+      <link>https://www.famitsu.com/article/202612/97515</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97515</guid>
+      <pubDate>Wed, 16 Dec 2026 10:10:00 GMT</pubDate>
+      <description>NHK総合で放送中のドキュメンタリー番組『映像の世紀バタフライエフェクト』にて、2026年12月21日（月）22時より“アニメーション 夢を追い続けた130年”と題した特集が、1時間の拡大版として放送される。</description>
     </item>
   </channel>
 </rss>
