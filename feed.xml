@@ -231,18 +231,18 @@
       <description>SNKは対戦格闘ゲーム『餓狼伝説 City of the Wolves』（餓狼伝説 CotW）への参戦キャラクターを決める総選挙“SNK LEGACY FATAL FURY Revive your legacy”を開始した。投票期間は2027年1月4日まで。</description>
     </item>
     <item>
-      <title>『日本バスシミュレーター』Steam版が本日（12/18）発売。路線の作成やバスの運転、運転士の雇用をしてバス会社を経営</title>
-      <link>https://www.famitsu.com/article/202612/97855</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97855</guid>
-      <pubDate>Fri, 18 Dec 2026 07:30:00 GMT</pubDate>
-      <description>路線バスの運転とバス会社の経営を組み合わせたシミュレーションゲーム『日本バスシミュレーター』Steam版が2026年12月18日に発売。プレイヤーは最大5路線の作成やバスの運転、運転士の雇用、車両の購入などを通じて、自分のバス会社を経営できる。</description>
-    </item>
-    <item>
       <title>『FF』サボテンダーとオーディンが“はにわ”姿のぬいぐるみに。40周年記念展のグッズ第3弾が公開。『黒執事』とのコラボグッズも先行販売</title>
       <link>https://www.famitsu.com/article/202612/97850</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97850</guid>
       <pubDate>Fri, 18 Dec 2026 07:30:00 GMT</pubDate>
       <description>“ファイナルファンタジー40周年記念展「終わりなきファンタジーの世界」”の会場販売グッズ第3弾が公開。サボテンダーと召喚獣オーディンがそれぞれ埴輪（はにわ）になったぬいぐるみや『黒執事』とのコラボグッズが登場する。</description>
+    </item>
+    <item>
+      <title>『日本バスシミュレーター』Steam版が本日（12/18）発売。路線の作成やバスの運転、運転士の雇用をしてバス会社を経営</title>
+      <link>https://www.famitsu.com/article/202612/97855</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97855</guid>
+      <pubDate>Fri, 18 Dec 2026 07:30:00 GMT</pubDate>
+      <description>路線バスの運転とバス会社の経営を組み合わせたシミュレーションゲーム『日本バスシミュレーター』Steam版が2026年12月18日に発売。プレイヤーは最大5路線の作成やバスの運転、運転士の雇用、車両の購入などを通じて、自分のバス会社を経営できる。</description>
     </item>
     <item>
       <title>『FF』×ケンタッキーコラボ発表。黒魔道士風のカーネル立像や限定バーレル全16種が記念展に登場、2027年2月には全国KFC店舗でキャンペーンも開催</title>
@@ -392,13 +392,6 @@
       <description>ファミ通発表の売上ランキング。今回は2026年12月7日～12月13日のゲームソフト＆ハード週間推定販売数まとめをお届け。</description>
     </item>
     <item>
-      <title>『嘘つき姫と盲目王子』と『わるい王様とりっぱな勇者』がセットになって2027年2月25日発売。Switch 2パッケージ版は小田沙耶佳氏の描き下ろしイラスト</title>
-      <link>https://www.famitsu.com/article/202612/97739</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97739</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <description>『絵本シリーズ 「嘘つき姫」の章/「わるい王様」の章』が2027年2月25日に発売決定。『嘘つき姫と盲目王子』『わるい王様とりっぱな勇者』を収録し、Switch 2パッケージ版は小田沙耶佳氏の描き下ろしイラストとなる。</description>
-    </item>
-    <item>
       <title>『魔界戦記ディスガイア7』新規DLC4種が本日配信、『ファントム・ブレイブ』『MAD RAT DEAD』『夜廻』から人気キャラが参戦。Switch2版も配信開始</title>
       <link>https://www.famitsu.com/article/202612/97715</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97715</guid>
@@ -411,6 +404,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97621</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>『カースウォーリアー』が2026年12月17日より4980円［税込］に値下げ。2027年2月4日よりSteam、Windowsでもプレイ可能になり、同日の大型アップデートで新たなキャラクターやシナリオが楽しめる新コンテンツ“エコーズインアビス”が登場。</description>
+    </item>
+    <item>
+      <title>『嘘つき姫と盲目王子』と『わるい王様とりっぱな勇者』がセットになって2027年2月25日発売。Switch 2パッケージ版は小田沙耶佳氏の描き下ろしイラスト</title>
+      <link>https://www.famitsu.com/article/202612/97739</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97739</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>『絵本シリーズ 「嘘つき姫」の章/「わるい王様」の章』が2027年2月25日に発売決定。『嘘つき姫と盲目王子』『わるい王様とりっぱな勇者』を収録し、Switch 2パッケージ版は小田沙耶佳氏の描き下ろしイラストとなる。</description>
     </item>
     <item>
       <title>『バニーガーデン』麻雀ゲーム『てつまん ばにーがーでん』発表、Switch、Steam向けに2027年発売。キャストたちと欲望全開の4人打ち麻雀。イカサマもできる</title>
