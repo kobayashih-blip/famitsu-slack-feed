@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:50:00 GMT</lastBuildDate>
+    <item>
+      <title>『グラブル』サービス再開は以前の告知通り“12月21日”の14時を予定。プレイ開始から1時間程度は動作が重く感じる可能性あり。詳細は同日12時頃に告知</title>
+      <link>https://www.famitsu.com/article/202612/98059</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98059</guid>
+      <pubDate>Sun, 20 Dec 2026 09:50:00 GMT</pubDate>
+      <description>サーバーへの不正アクセスを受け緊急メンテナンスが行われていた『グランブルーファンタジー』は、2026年12月21日14時にサービスを再開予定。</description>
+    </item>
     <item>
       <title>映画『ワンピース フィルム ゴッドバレー』の公開日が2027年8月6日に決定。ティザービジュアルも公開</title>
       <link>https://www.famitsu.com/article/202612/98056</link>
@@ -497,18 +504,18 @@
       <description>ファミ通発表の売上ランキング。今回は2026年12月7日～12月13日のゲームソフト＆ハード週間推定販売数まとめをお届け。</description>
     </item>
     <item>
-      <title>『カースウォーリアー』が12月17日より4980円に値下げ。2027年2月4日からはPC版も登場、新キャラ＆新シナリオ追加の無料大型アップデートも実施</title>
-      <link>https://www.famitsu.com/article/202612/97621</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97621</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <description>『カースウォーリアー』が2026年12月17日より4980円［税込］に値下げ。2027年2月4日よりSteam、Windowsでもプレイ可能になり、同日の大型アップデートで新たなキャラクターやシナリオが楽しめる新コンテンツ“エコーズインアビス”が登場。</description>
-    </item>
-    <item>
       <title>『魔界戦記ディスガイア7』新規DLC4種が本日配信、『ファントム・ブレイブ』『MAD RAT DEAD』『夜廻』から人気キャラが参戦。Switch2版も配信開始</title>
       <link>https://www.famitsu.com/article/202612/97715</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97715</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>2026年12月17日より、『魔界戦記ディスガイア7』にて『ファントム・ブレイブ』や『MAD RAT DEAD』、『夜廻』のキャラクターが登場する新規DLC4種が配信される。あわせて、同作のNintendo Switch 2版も配信開始され、Steam版の無料アップデートも実施された。</description>
+    </item>
+    <item>
+      <title>『カースウォーリアー』が12月17日より4980円に値下げ。2027年2月4日からはPC版も登場、新キャラ＆新シナリオ追加の無料大型アップデートも実施</title>
+      <link>https://www.famitsu.com/article/202612/97621</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97621</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>『カースウォーリアー』が2026年12月17日より4980円［税込］に値下げ。2027年2月4日よりSteam、Windowsでもプレイ可能になり、同日の大型アップデートで新たなキャラクターやシナリオが楽しめる新コンテンツ“エコーズインアビス”が登場。</description>
     </item>
     <item>
       <title>『嘘つき姫と盲目王子』と『わるい王様とりっぱな勇者』がセットになって2027年2月25日発売。Switch 2パッケージ版は小田沙耶佳氏の描き下ろしイラスト</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97690</guid>
       <pubDate>Thu, 17 Dec 2026 04:57:00 GMT</pubDate>
       <description>figma 綾波レイ ロングヘアver.がGOOD SMILE STORE 楽天市場店で予約受付開始。価格は11660円（税込・送料無料）で、2027年11月発売予定。真顔と笑顔の表情パーツ、人形、専用台座が付属する。</description>
-    </item>
-    <item>
-      <title>『ミルキー☆サブウェイ』×東京ジョイポリスのコラボ詳細公開。音ゲーコースターが“ミルサブ”仕様に、チハルやマキナの録り下ろしナビゲートボイスも流れる</title>
-      <link>https://www.famitsu.com/article/202612/97669</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97669</guid>
-      <pubDate>Thu, 17 Dec 2026 04:38:00 GMT</pubDate>
-      <description>『銀河特急 ミルキー☆サブウェイ』と東京ジョイポリスのコラボイベントの詳細が公開。“撃音 ライブ コースター”がミルサブ仕様になるほか、コラボカフェや描き下ろしグッズも展開。12月28日から2月23日まで開催。</description>
     </item>
   </channel>
 </rss>
