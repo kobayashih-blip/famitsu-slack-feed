@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:30:00 GMT</lastBuildDate>
+    <item>
+      <title>『ペルソナ5X』に『ペルソナ3R』エリザベスが登場。12月24日より1.5周年記念コラボイベントがスタート</title>
+      <link>https://www.famitsu.com/article/202612/98113</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98113</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 GMT</pubDate>
+      <description>『P5X』に『P3R』よりエリザベスが登場。12月24日（木）に実施予定のアップデートで登場し、それに合わせて『P3R』とのコラボイベントも開催される。詳細は12月22日（火）20:00公開の公式番組“Persona X-Stream Ver5.1＆5.2”にて発表。</description>
+    </item>
     <item>
       <title>『ペルソナ3 リロード』や『P5R』『真・女神転生VV』が最大70％オフになるホリデーセールが開催中。『P3R』は全世界累計販売本数400万本突破</title>
       <link>https://www.famitsu.com/article/202612/98110</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97704</guid>
       <pubDate>Thu, 17 Dec 2026 07:55:00 GMT</pubDate>
       <description>2026年12月17日、ハムスターは『アーケードアーカイブス2』（アケアカ2）シリーズにて『アーケードアーカイブス2 XX MISSION』をNintendo Switch 2に向けて配信を開始した。同作はプレイステーション5（PS5）、XBOX Series X|S、PC向けにはすでに配信済み。</description>
-    </item>
-    <item>
-      <title>『アンパッサン！』通行人に紛れて得点を稼ぐオンラインかくれんぼがSteamに登場。目立てば加点、見つかれば撃たれるスリリングな駆け引き</title>
-      <link>https://www.famitsu.com/article/202612/97700</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97700</guid>
-      <pubDate>Thu, 17 Dec 2026 07:33:00 GMT</pubDate>
-      <description>PC（Steam）向けソフト『アンパッサン！ / EnPASSANT!』のストアページが公開。群衆に紛れて得点を稼ぐ“DECOY”と、紛れ込んだプレイヤーを見つけ出す“SNIPER”に分かれて対戦するオンラインかくれんぼゲーム。</description>
     </item>
   </channel>
 </rss>
