@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:32:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <item>
+      <title>アニメ『幻想水滸伝』2027年1月5日より第2クールに突入。マイクロトフを前野智昭、カミューを⼩野⼤輔が演じ、新OPはFictionJunction</title>
+      <link>https://www.famitsu.com/article/202612/98286</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98286</guid>
+      <pubDate>Wed, 23 Dec 2026 03:00:00 GMT</pubDate>
+      <description>テレビアニメ『幻想⽔滸伝』が、2027年1⽉5⽇より2クール目に突入する。マイクロトフを前野智昭さん、カミューを⼩野⼤輔さん、レオン・シルバーバーグを村治学さんが演じる。</description>
+    </item>
     <item>
       <title>『マイクラ』くら寿司コラボが2027年1月8日より開催。ネザーの灼熱マグマサーモンや草ブロック風チョコケーキなどが登場</title>
       <link>https://www.famitsu.com/article/202612/98302</link>
@@ -357,6 +364,13 @@
       <description>早期アクセス版が配信中のPC（Steam）用ソフト『キル・ザ・クロック』正式版が2026年12月15日に発売。犯人を突き止めても時間が巻き戻り、別の犯人によって同じ人物が異なる方法で殺害されてしまう不可解な事件に挑む、ループ型ミステリーアドベンチャーゲーム。</description>
     </item>
     <item>
+      <title>『ワンピース』尾田栄一郎先生のメッセージに今後の展開を匂わす一文が。「エルバフを出たら連載初期から決まっていた“最後の展開”をいよいよ描いていく」</title>
+      <link>https://www.famitsu.com/article/202612/98065</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98065</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <description>2026年12月20日に実施されたジャンプフェスタ 2027の『ONE PIECE』ステージにて、作者の尾田栄一郎氏のコメントが公開された。</description>
+    </item>
+    <item>
       <title>『グラブル』サービス再開は以前の告知通り“12月21日”の14時を予定。プレイ開始から1時間程度は動作が重く感じる可能性あり。詳細は同日12時頃に告知</title>
       <link>https://www.famitsu.com/article/202612/98059</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98059</guid>
@@ -691,20 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/97864</guid>
       <pubDate>Fri, 18 Dec 2026 08:06:00 GMT</pubDate>
       <description>SNKは対戦格闘ゲーム『餓狼伝説 City of the Wolves』（餓狼伝説 CotW）への参戦キャラクターを決める総選挙“SNK LEGACY FATAL FURY Revive your legacy”を開始した。投票期間は2027年1月4日まで。</description>
-    </item>
-    <item>
-      <title>『日本バスシミュレーター』Steam版が本日（12/18）発売。路線の作成やバスの運転、運転士の雇用をしてバス会社を経営</title>
-      <link>https://www.famitsu.com/article/202612/97855</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97855</guid>
-      <pubDate>Fri, 18 Dec 2026 07:30:00 GMT</pubDate>
-      <description>路線バスの運転とバス会社の経営を組み合わせたシミュレーションゲーム『日本バスシミュレーター』Steam版が2026年12月18日に発売。プレイヤーは最大5路線の作成やバスの運転、運転士の雇用、車両の購入などを通じて、自分のバス会社を経営できる。</description>
-    </item>
-    <item>
-      <title>『FF』サボテンダーとオーディンが“はにわ”姿のぬいぐるみに。40周年記念展のグッズ第3弾が公開。『黒執事』とのコラボグッズも先行販売</title>
-      <link>https://www.famitsu.com/article/202612/97850</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/97850</guid>
-      <pubDate>Fri, 18 Dec 2026 07:30:00 GMT</pubDate>
-      <description>“ファイナルファンタジー40周年記念展「終わりなきファンタジーの世界」”の会場販売グッズ第3弾が公開。サボテンダーと召喚獣オーディンがそれぞれ埴輪（はにわ）になったぬいぐるみや『黒執事』とのコラボグッズが登場する。</description>
     </item>
   </channel>
 </rss>
