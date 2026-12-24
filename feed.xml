@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <item>
+      <title>“家庭科のドラゴン”と“瞬足”が夢のコラボ。平成男児御用達のふたつがまさかの合体、走ると稲妻が出る“瞬足のドラゴン”がVRChatに登場</title>
+      <link>https://www.famitsu.com/article/202612/98466</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98466</guid>
+      <pubDate>Thu, 24 Dec 2026 07:30:00 GMT</pubDate>
+      <description>“家庭科のドラゴン”と“瞬足”がコラボした『コーナーで差をつけろ！瞬足のドラゴン』が発売。ドラゴンをデザインに取り入れた靴の3Dアイテムで、走ると稲妻が出て、コーナーを検知するとエフェクトが変化する。</description>
+    </item>
     <item>
       <title>『P5X』エリザベスのアクリルスタンド、スライドキーホルダー、スクエア缶バッジが登場。アトラスDショップにて本日（12/24）予約開始</title>
       <link>https://www.famitsu.com/article/202612/98451</link>
@@ -595,18 +602,18 @@
       <description>『ファイナルファンタジーVII リバース』『Ghost of Yōtei Complete Edition』『ACE COMBAT 8: WINGS OF THEVE』などがお得な“BIG WINTER SALE”が、PlayStation Store（PS Store）にて開催されている。</description>
     </item>
     <item>
-      <title>『大戦略』『戦極姫』シリーズなどが最大50％オフに。じっくり遊べる戦略シミュレーションがお得に買える年末年始セールが実施【1月8日まで】</title>
-      <link>https://www.famitsu.com/article/202612/98019</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98019</guid>
-      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
-      <description>『大戦略』シリーズや『戦極姫』シリーズがお得に購入できるシステムソフト・ベータ年末年始セールが開催中。対象13タイトルが最大50オフに。</description>
-    </item>
-    <item>
       <title>アニメ『PUI PUI モルカー』新作エピソードが2027年1月10日に放送決定。第1期とスピンオフの一挙配信もYouTubeで実施</title>
       <link>https://www.famitsu.com/article/202612/98083</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98083</guid>
       <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
       <description>『PUI PUI モルカー』の特別エピソード“「スペシャルケーキはどこ？”が2027年1月10日7時より、テレ東系列6局ネット“アニもり！”にて放送。ARフォトフレームの配布もスタートし、2026年12月30日からYouTubeにては第1期とスピンオフ作品が期間限定で配信。</description>
+    </item>
+    <item>
+      <title>『大戦略』『戦極姫』シリーズなどが最大50％オフに。じっくり遊べる戦略シミュレーションがお得に買える年末年始セールが実施【1月8日まで】</title>
+      <link>https://www.famitsu.com/article/202612/98019</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98019</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <description>『大戦略』シリーズや『戦極姫』シリーズがお得に購入できるシステムソフト・ベータ年末年始セールが開催中。対象13タイトルが最大50オフに。</description>
     </item>
     <item>
       <title>『シャニマス』10-1thライブが2027年4月17日、18日に東京体育館で開催決定。チケットのアソビストアプレミアム会員先行や公式グッズ事前販売も開始【リフラクションズ1stライブDay2最新情報まとめ】</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98029</guid>
       <pubDate>Sun, 20 Dec 2026 03:40:00 GMT</pubDate>
       <description>ジャンプフェスタ2027にて、アニメ『チェンソーマン 刺客篇』の新情報が解禁。2027年夏の放送が発表され、あわせて最新ティザーPV＆新キャストが公開された。</description>
-    </item>
-    <item>
-      <title>『エースコンバット8』サントラCDが2027年4月28日発売。ジャケットには印象的な“希望の手”が描かれる。製品版にデータが引き継げる体験版も配信開始</title>
-      <link>https://www.famitsu.com/article/202612/98021</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98021</guid>
-      <pubDate>Sun, 20 Dec 2026 03:30:00 GMT</pubDate>
-      <description>『ACE COMBAT 8: WINGS OF THEVE』のオリジナルサウンドトラックCDが2027年4月28日に発売されることが決定した。</description>
     </item>
   </channel>
 </rss>
