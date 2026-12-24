@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:30:00 GMT</lastBuildDate>
+    <item>
+      <title>『ポケモン』30周年記念一番くじが本日（12/25）再発売。パートナーポケモン3匹ぬい、ビッグサイズのピカチュウ（メス）ぬいぐるみ再び</title>
+      <link>https://www.famitsu.com/article/202612/98501</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98501</guid>
+      <pubDate>Thu, 24 Dec 2026 21:30:00 GMT</pubDate>
+      <description>“一番くじ Pokémon 30th ANNIVERSARY vol.2”が2026年12月25日に、書店、ホビーショップ、一部のドラッグストア、一番くじ公式ショップなどで再販売される。価格は1回750円［税込］。</description>
+    </item>
     <item>
       <title>『ニャンタムジャンプ』ジャンプの軌道もパズルの一部。キュートでユニークな猫アクションパズルの体験版が配信中。分身能力などを駆使してエリアを探索</title>
       <link>https://www.famitsu.com/article/202612/98506</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98083</guid>
       <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
       <description>『PUI PUI モルカー』の特別エピソード“「スペシャルケーキはどこ？”が2027年1月10日7時より、テレ東系列6局ネット“アニもり！”にて放送。ARフォトフレームの配布もスタートし、2026年12月30日からYouTubeにては第1期とスピンオフ作品が期間限定で配信。</description>
-    </item>
-    <item>
-      <title>『シャニマス』10-1thライブが2027年4月17日、18日に東京体育館で開催決定。チケットのアソビストアプレミアム会員先行や公式グッズ事前販売も開始【リフラクションズ1stライブDay2最新情報まとめ】</title>
-      <link>https://www.famitsu.com/article/202612/98068</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98068</guid>
-      <pubDate>Sun, 20 Dec 2026 14:00:00 GMT</pubDate>
-      <description>2026年12月20日、東京・国立代々木競技場 第一体育館にて開催された『アイドルマスター シャイニーカラーズ』（シャニマス）のライブイベント“shiny, the first REFRAC7IONS &quot; Still blue &quot;”DAY2で公開された同作の新情報をまとめてお届け。</description>
     </item>
   </channel>
 </rss>
