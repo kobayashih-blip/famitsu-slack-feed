@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>【アマプラ1月配信作品】『ザ・スーパーマリオギャラクシー・ムービー』が見放題配信。懐かしコメディ『フルハウス』や『フォールアウト』のリアリティ番組なども登場</title>
+      <link>https://www.famitsu.com/article/202612/98492</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98492</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
+      <description></description>
+    </item>
     <item>
       <title>『ポケモン』30周年記念一番くじが本日（12/25）再発売。パートナーポケモン3匹ぬい、ビッグサイズのピカチュウ（メス）ぬいぐるみ再び</title>
       <link>https://www.famitsu.com/article/202612/98501</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98019</guid>
       <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
       <description>『大戦略』シリーズや『戦極姫』シリーズがお得に購入できるシステムソフト・ベータ年末年始セールが開催中。対象13タイトルが最大50オフに。</description>
-    </item>
-    <item>
-      <title>アニメ『PUI PUI モルカー』新作エピソードが2027年1月10日に放送決定。第1期とスピンオフの一挙配信もYouTubeで実施</title>
-      <link>https://www.famitsu.com/article/202612/98083</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98083</guid>
-      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
-      <description>『PUI PUI モルカー』の特別エピソード“「スペシャルケーキはどこ？”が2027年1月10日7時より、テレ東系列6局ネット“アニもり！”にて放送。ARフォトフレームの配布もスタートし、2026年12月30日からYouTubeにては第1期とスピンオフ作品が期間限定で配信。</description>
     </item>
   </channel>
 </rss>
