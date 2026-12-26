@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:30:00 GMT</lastBuildDate>
+    <item>
+      <title>『私立クロノス学園』アーチェリー、剣道など各部活生徒による学園ものヒーローシューター。2027年1月にアーリーアクセス開始。5vs5の拠点争奪戦をくり広げる</title>
+      <link>https://www.famitsu.com/article/202612/98679</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98679</guid>
+      <pubDate>Sat, 26 Dec 2026 22:30:00 GMT</pubDate>
+      <description>『私立クロノス学園』（Chronos Private Academy）が2027年1月よりアーリーアクセスが開始される。基本プレイ無料。韓国を拠点とするゲーム開発スタジオが手がけるPC向け新作ヒーローシューター。</description>
+    </item>
     <item>
       <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
       <link>https://www.famitsu.com/article/202612/98601</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98203</guid>
       <pubDate>Tue, 22 Dec 2026 10:51:00 GMT</pubDate>
       <description>ホラーローグライトゲーム『FFFF: Fatal Five Finger Fillet』が2027年1月5日23時にSteamにて発売。</description>
-    </item>
-    <item>
-      <title>【テニプリ】アニメ『テニスの王子様』計268話が本日（12/22）よりABEMAで無料放送。映画『二人のサムライ The First Game』も対象に</title>
-      <link>https://www.famitsu.com/article/202612/98259</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98259</guid>
-      <pubDate>Tue, 22 Dec 2026 10:15:00 GMT</pubDate>
-      <description>ABEMAにて、アニメ『テニスの王子様』公式無料チャンネルが本日2026年12月22日より期間限定で開設。テレビアニメシリーズ・OVAの計268話に加えて、映画『テニスの王子様 二人のサムライ The First Game』が視聴可能に。</description>
     </item>
   </channel>
 </rss>
