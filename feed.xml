@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>【プリコネR】“プリコネフェス2027”が2月13日にオンライン開催。KVペコリーヌ単独イラストを独占公開、新キャラ3人や無料140連など最新情報が明らかに</title>
+      <link>https://www.famitsu.com/article/202612/98613</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98613</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description>アニメRPG『プリンセスコネクト！Re:Dive』（プリコネR）のイベント“プリコネフェス2027”が2027年2月13日（土）にオンライン開催される。ファミ通.comではキービジュアルにも描かれているペコリーヌの単独イラストを独占公開。</description>
+    </item>
     <item>
       <title>『ほの暮しの庭』がふるさと納税の返礼品に追加。『夜廻』スタッフの新作が岐阜県（各務原市）への寄附でもらえる</title>
       <link>https://www.famitsu.com/article/202612/98675</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98244</guid>
       <pubDate>Tue, 22 Dec 2026 09:05:00 GMT</pubDate>
       <description>飲みサバイバルゲーム『PUKEY GODDESS SHOT TRICK』より、地獄のバーをイメージしたグッズが予約開始。ファム・スールの乙女心と深い愛情をモチーフにしたカクテルクラフトコーラ2種と、ショットグラス、カウンターマット、ジガーカップがラインアップしている。</description>
-    </item>
-    <item>
-      <title>気持ちいい瞬間だけを集めた、70種以上のドパれるゲーム集『ドパガキファイナルフラッシュ』。本日（12/22）17時よりSteamで発売</title>
-      <link>https://www.famitsu.com/article/202612/98224</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98224</guid>
-      <pubDate>Tue, 22 Dec 2026 08:24:00 GMT</pubDate>
-      <description>“ドパガキの子守唄”をテーマにしたPC（Steam）用ソフト『ドパガキファイナルフラッシュ』が本日2026年12月22日17時に発売。ショート動画などが見られるスマホを片手に気持ちいい瞬間だけを集めた70種以上のゲームモードを楽しめる。</description>
     </item>
   </channel>
 </rss>
