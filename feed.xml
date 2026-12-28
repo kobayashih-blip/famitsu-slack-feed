@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:50:00 GMT</lastBuildDate>
+    <item>
+      <title>『歴史の終わり』PS5、XBOX版とともに2027年1月11日に正式リリース。盗賊にも王にもなれる中世風サンドボックスシミュレーション</title>
+      <link>https://www.famitsu.com/article/202612/98810</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98810</guid>
+      <pubDate>Mon, 28 Dec 2026 09:50:00 GMT</pubDate>
+      <description>中世封建風サンドボックス『歴史の終わり（The End of History）』PS5、Xbox Series X|S、Steam正式リリース版が2027年1月11日に発売される。</description>
+    </item>
     <item>
       <title>アニメ『金田一少年の事件簿』全話が12月31日よりABEMAで一挙放送。金田一一（はじめ）が数々の難事件を解決する人気ミステリー</title>
       <link>https://www.famitsu.com/article/202612/98773</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98309</guid>
       <pubDate>Wed, 23 Dec 2026 03:40:00 GMT</pubDate>
       <description>『ブレイク・ア・ランス（Break a Lance）』の無料体験版がSteamで配信開始。物理演算で騎士どうしの馬上槍試合を再現するゲームで、槍の威力や命中位置によって相手を落馬させる。</description>
-    </item>
-    <item>
-      <title>『パワプロ2026』アプデで大山悠輔（阪神）、髙橋宏斗（中日）らの選手データを更新。栄冠ナインやマイライフでの不具合も修正</title>
-      <link>https://www.famitsu.com/article/202612/98300</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98300</guid>
-      <pubDate>Wed, 23 Dec 2026 03:29:00 GMT</pubDate>
-      <description>『パワフルプロ野球2026-2027』にて最新の選手データを反映する無料アップデートが実施された。</description>
     </item>
   </channel>
 </rss>
