@@ -63,18 +63,18 @@
       <description>『私立クロノス学園』（Chronos Private Academy）が2027年1月よりアーリーアクセスが開始される。基本プレイ無料。韓国を拠点とするゲーム開発スタジオが手がけるPC向け新作ヒーローシューター。</description>
     </item>
     <item>
-      <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
-      <link>https://www.famitsu.com/article/202612/98601</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98601</guid>
-      <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
-      <description>サンライズ50周年を記念した特別番組“跳べ飛べ翔べ サンライズ！スペシャル”が2027年2月1日20時よりサンライズチャンネル、ガンダムチャンネル、バンダイチャンネルにて配信。置鮎龍太郎、阪口大助らが出演。サンライズの誕生秘話から最新作の情報まで紹介される。</description>
-    </item>
-    <item>
       <title>アニメ『ガンダムRG アレックスゼロ』中村悠一が超一流のMSパイロットを演じる。新キャラやモビルスーツ情報が公開【2027年4月放送】</title>
       <link>https://www.famitsu.com/article/202612/98668</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98668</guid>
       <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
       <description>『機動戦士ガンダムRG XARX-ZERO』が2027年4月にフジテレビ系で放送開始。中村悠一ら新キャストやプロモーション映像第2弾が解禁。</description>
+    </item>
+    <item>
+      <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
+      <link>https://www.famitsu.com/article/202612/98601</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98601</guid>
+      <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
+      <description>サンライズ50周年を記念した特別番組“跳べ飛べ翔べ サンライズ！スペシャル”が2027年2月1日20時よりサンライズチャンネル、ガンダムチャンネル、バンダイチャンネルにて配信。置鮎龍太郎、阪口大助らが出演。サンライズの誕生秘話から最新作の情報まで紹介される。</description>
     </item>
     <item>
       <title>『超かぐやメシ！』アニメ化決定。『超かぐや姫！』10年後を舞台にかぐやたちが美味しいものを食べまくるグルメコメディ</title>
@@ -355,13 +355,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98457</guid>
       <pubDate>Thu, 24 Dec 2026 13:00:00 GMT</pubDate>
       <description>ファミ通発表の売上ランキング。今回は2026年12月14日～12月20日のゲームソフト＆ハード週間推定販売数まとめをお届け。</description>
-    </item>
-    <item>
-      <title>『紙の家』高評価ビジュアルノベルのSwitch版が2027年1月21日に発売決定。中国の女子高生の視点で、淡い恋心や人間関係のもつれを描く。重苦しくも心に残る物語</title>
-      <link>https://www.famitsu.com/article/202612/98511</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98511</guid>
-      <pubDate>Thu, 24 Dec 2026 13:00:00 GMT</pubDate>
-      <description>『紙の家』のNintendo Switch版が2027年1月21日に発売することが決定。本作は、中国の高校生活を描くビジュアルノベル。Steamでは、これを記念したセールが開催され、2027年1月5日まで30％オフの896円［税込］で購入可能。</description>
     </item>
     <item>
       <title>任天堂、PUXの連結子会社化を発表。AI画像認識技術に強みを持つパナソニック発のソフトウェア開発会社</title>
@@ -705,6 +698,13 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98302</guid>
       <pubDate>Wed, 23 Dec 2026 02:32:00 GMT</pubDate>
       <description>全国のくら寿司にて『マインクラフト』とのコラボキャンペーンが2027年1月8日～2月3日に実施される。ネザーの灼熱マグマサーモン、地底湖のヒカリイカ風、作業台のクラフトポテト、草ブロック風チョコケーキの限定メニュー4種が登場。</description>
+    </item>
+    <item>
+      <title>アニメ『チー付与』半グレ編が製作決定。ファンから高い人気を誇る続きのエピソードを映像化</title>
+      <link>https://www.famitsu.com/article/202612/98257</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98257</guid>
+      <pubDate>Tue, 22 Dec 2026 15:30:00 GMT</pubDate>
+      <description>『チー付与』こと『追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。』“半グレ編”が製作決定。記念ビジュアルや業務用餅氏のイラストも解禁。</description>
     </item>
   </channel>
 </rss>
