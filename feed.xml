@@ -5,14 +5,7 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:56:00 GMT</lastBuildDate>
-    <item>
-      <title>【無料】『ルックバック』ABEMAで初放送、本日（12/30）22時から。放送後1週間の無料配信も実施</title>
-      <link>https://www.famitsu.com/article/202612/98914</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98914</guid>
-      <pubDate>Wed, 30 Dec 2026 03:56:00 GMT</pubDate>
-      <description>藤本タツキ氏原作のアニメ映画『ルックバック』がABEMAで放送決定した。</description>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 02:24:00 GMT</lastBuildDate>
     <item>
       <title>『FF14』サントラ計11作品が配信、YouTubeで本日（12/30）12時より約176時間。『新生エオルゼア』～『黄金のレガシー』までの楽曲を振り返ろう</title>
       <link>https://www.famitsu.com/article/202612/98904</link>
@@ -217,18 +210,18 @@
       <description>『私立クロノス学園』（Chronos Private Academy）が2027年1月よりアーリーアクセスが開始される。基本プレイ無料。韓国を拠点とするゲーム開発スタジオが手がけるPC向け新作ヒーローシューター。</description>
     </item>
     <item>
-      <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
-      <link>https://www.famitsu.com/article/202612/98601</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98601</guid>
-      <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
-      <description>サンライズ50周年を記念した特別番組“跳べ飛べ翔べ サンライズ！スペシャル”が2027年2月1日20時よりサンライズチャンネル、ガンダムチャンネル、バンダイチャンネルにて配信。置鮎龍太郎、阪口大助らが出演。サンライズの誕生秘話から最新作の情報まで紹介される。</description>
-    </item>
-    <item>
       <title>アニメ『ガンダムRG アレックスゼロ』中村悠一が超一流のMSパイロットを演じる。新キャラやモビルスーツ情報が公開【2027年4月放送】</title>
       <link>https://www.famitsu.com/article/202612/98668</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98668</guid>
       <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
       <description>『機動戦士ガンダムRG XARX-ZERO』が2027年4月にフジテレビ系で放送開始。中村悠一ら新キャストやプロモーション映像第2弾が解禁。</description>
+    </item>
+    <item>
+      <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
+      <link>https://www.famitsu.com/article/202612/98601</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98601</guid>
+      <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
+      <description>サンライズ50周年を記念した特別番組“跳べ飛べ翔べ サンライズ！スペシャル”が2027年2月1日20時よりサンライズチャンネル、ガンダムチャンネル、バンダイチャンネルにて配信。置鮎龍太郎、阪口大助らが出演。サンライズの誕生秘話から最新作の情報まで紹介される。</description>
     </item>
     <item>
       <title>『超かぐやメシ！』アニメ化決定。『超かぐや姫！』10年後を舞台にかぐやたちが美味しいものを食べまくるグルメコメディ</title>
@@ -693,6 +686,13 @@
       <description>YouTubeの初音ミク公式チャンネルにて、“恋のミクル伝説 / 朝比奈みくる”を初音ミクがカバーした動画が公開。2026年12月25日から開催される“「涼宮ハルヒの憂鬱」100版突破記念POP UP STORE”で登場する描き下ろしイラストを使用したコラボグッズも発表。</description>
     </item>
     <item>
+      <title>アニメ『SEKIRO』2027年1月6日より放送・配信開始。OP主題歌はオカモトレイジのソロプロジェクト・KITAMIが担当、楽曲を使用したメインPVも公開</title>
+      <link>https://www.famitsu.com/article/202612/98372</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98372</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <description>アニメ『SEKIRO: NO DEFEAT』2027年1月6日放送開始。メインPV公開＆OP主題歌がオカモトレイジによるKITAMI『KIN-GYO』に決定。</description>
+    </item>
+    <item>
       <title>【コンアカ】『雷電DX』12月24日配信。1997年にセイブ開発から発売された縦スクロールシューティング</title>
       <link>https://www.famitsu.com/article/202612/98377</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98377</guid>
@@ -700,11 +700,11 @@
       <description>Nintendo Switch 2、PS5向けゲーム『コンソールアーカイブス 雷電DX』が2026年12月24日に配信決定した。</description>
     </item>
     <item>
-      <title>アニメ『SEKIRO』2027年1月6日より放送・配信開始。OP主題歌はオカモトレイジのソロプロジェクト・KITAMIが担当、楽曲を使用したメインPVも公開</title>
-      <link>https://www.famitsu.com/article/202612/98372</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98372</guid>
-      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
-      <description>アニメ『SEKIRO: NO DEFEAT』2027年1月6日放送開始。メインPV公開＆OP主題歌がオカモトレイジによるKITAMI『KIN-GYO』に決定。</description>
+      <title>『ポケモン』紅白歌合戦に出演決定。きゅーすと＆ILLIT『キュートなキューたい』披露、DJピカチュウによる30周年スペシャルミックスも</title>
+      <link>https://www.famitsu.com/article/202612/98385</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98385</guid>
+      <pubDate>Wed, 23 Dec 2026 09:59:00 GMT</pubDate>
+      <description>『第77回NHK紅白歌合戦』にて特別企画“世界が夢中！紅白ドリームエンタメショー”を実施。『スーパーマリオ』『ポケモン』『ONE PIECE（ワンピース）』『美少女戦士セーラームーン』のスペシャルステージを披露する。</description>
     </item>
   </channel>
 </rss>
