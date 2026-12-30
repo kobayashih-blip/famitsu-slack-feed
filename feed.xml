@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:46:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <item>
+      <title>『虹彩都市』死んだはずの幼馴染と再会するKeyのサイバークライムサスペンス、Steam版が発売。イラストは初音ミクのデザインで知られるKEI</title>
+      <link>https://www.famitsu.com/article/202612/98767</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98767</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
+      <description>『虹彩都市』は、セキュリティを無効化する“チートPlant”の事件に巻き込まれた捜査官が、死んだはずの百花と出会うキネティックノベル。シナリオは松山剛氏。Steam版は英語と簡体字中国語にも対応する。</description>
+    </item>
     <item>
       <title>『つるぎ姫』発売延期、早期アクセス版は2027年中にリリース予定。現在はオフラインイベント出展に向けたデモ版の開発を進めている状況</title>
       <link>https://www.famitsu.com/article/202612/98948</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98384</guid>
       <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
       <description>『エイリアン：ファイアーチーム エリート2』Switch2版の発売日が2027年3月9日に決定。新武器や特性に加え、2027年初頭アップデートも実装予定</description>
-    </item>
-    <item>
-      <title>『Tiny Tea Tin』レトロな茶葉缶を小さな生きものたちのおうちに。自分だけのミニチュア空間を作るジオラマゲームが開発中</title>
-      <link>https://www.famitsu.com/article/202612/98395</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98395</guid>
-      <pubDate>Wed, 23 Dec 2026 11:38:00 GMT</pubDate>
-      <description>Korgi Gamesは、PC（Steam）向けソフト『Tiny Tea Tin』のストアページを公開している。本作は、レトロな茶葉缶を小さな生きものたちが暮らす家に仕立てるジオラマづくりゲーム。届いた荷物から茶葉缶を取り出し、家具や飾りを自由に配置して、ミニチュアの部屋を作り上げていく。</description>
     </item>
   </channel>
 </rss>
