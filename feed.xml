@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>【ポケモン】1月1日の早朝、NHK Eテレでルカリオが観れる。午前6時25分放送の『2027新春テレビ体操』にゲスト出演、気合いのこもった体操を披露</title>
+      <link>https://www.famitsu.com/article/202612/98992</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98992</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <description>2027年1月1日午前6時25分よりNHK Eテレにて放送される『2027新春テレビ体操』に、『ポケットモンスター』のルカリオがゲスト出演する。</description>
+    </item>
     <item>
       <title>『FGO』などTYPE-MOON作品の大晦日特番が今夜22時より生放送。『Fate/EXTRA Record』『メルブラ』のトークも。23時55分からは年越し生配信</title>
       <link>https://www.famitsu.com/article/202612/98989</link>
@@ -420,18 +427,18 @@
       <description>実践的社会人育成支援プログラム“Global Game Growth Gateway（G4）”とSteamの共同展示イベント“JAPAN INDIE GAME 祭”が2027年3月12日から3月19日にかけて開催。イベントに出展するタイトルの応募受付が1月25日まで実施。</description>
     </item>
     <item>
-      <title>アニメ『妖狐×僕SS』原作者・藤原ここあが脚本を手掛けた「OVA第13話」が初配信。2027年1月8日からの再放送に向けたクリスマスプレゼント</title>
-      <link>https://www.famitsu.com/article/202612/98616</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98616</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-      <description>アニメ『妖狐×僕SS』について、OVA第13話のエピソード『御狐神くん変化』『スイッチ』『おままごと』が各種配信サービスにて初配信開始となった。</description>
-    </item>
-    <item>
       <title>『廃棄神譚』“敵にダメージを与えられない”主人公を操る2DベルスクアクションのSteamページが公開。その身を挺してヒロインたちを護り抜け</title>
       <link>https://www.famitsu.com/article/202612/98087</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98087</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
       <description>プレイヤーが“自分でダメージを与えられない”というシステムが特徴の2Dベルトスクロールアクション『廃棄神譚』のSteamストアページが公開。共に闘うヒロインたちの攻撃のみが敵を倒す手段となるため、プレイヤーは身を挺して敵の攻撃を引き受け、ヒロインたちを護り抜くことで戦っていく。</description>
+    </item>
+    <item>
+      <title>アニメ『妖狐×僕SS』原作者・藤原ここあが脚本を手掛けた「OVA第13話」が初配信。2027年1月8日からの再放送に向けたクリスマスプレゼント</title>
+      <link>https://www.famitsu.com/article/202612/98616</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98616</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <description>アニメ『妖狐×僕SS』について、OVA第13話のエピソード『御狐神くん変化』『スイッチ』『おままごと』が各種配信サービスにて初配信開始となった。</description>
     </item>
     <item>
       <title>『ロックマン: デュアル オーバーライド』の試遊会が1月9日のオケコン会場で実施決定。事前抽選制で“トゥインクルガール”ステージ1～3を体験できる</title>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98437</guid>
       <pubDate>Thu, 24 Dec 2026 05:30:00 GMT</pubDate>
       <description>『RPGツクールU2U』に収録されるグラフィックやサウンドの新素材と、発売時に配信予定のDLCマップの一部が公開。BGMは30曲以上、効果音は60種類以上を収録する。新素材を使ったショート動画も公開された。</description>
-    </item>
-    <item>
-      <title>『シャニマス』流行語大賞で『デュエプレ』ジョラゴンの「智代子さん……！　ありがとう……！　オレ、やるよ……！」がまさかの大賞に</title>
-      <link>https://www.famitsu.com/article/202612/98440</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98440</guid>
-      <pubDate>Thu, 24 Dec 2026 04:50:00 GMT</pubDate>
-      <description>『アイドルマスター シャイニーカラーズ』の“シャニマス流行語大賞”にて、『デュエル・マスターズプレイス』のジョラゴンのセリフ「智代子さん……！　ありがとう……！　オレ、やるよ……！」が大賞を受賞。</description>
     </item>
   </channel>
 </rss>
