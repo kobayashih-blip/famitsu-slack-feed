@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>【超かぐや姫！】かぐや&amp;ヤチヨが歌う『ハッピーシンセサイザ』デュエットバージョンのMVがフルサイズで解禁。オリジナル版を手掛けたキキによる描き下ろしイラストも公開</title>
+      <link>https://www.famitsu.com/article/202701/98628</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202701/98628</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>人気長編アニメ『超かぐや姫！』よりかぐや&amp;月見ヤチヨによるカバー『ハッピーシンセサイザ(COVER)[かぐや&amp;月見ヤチヨ ver.]』のミュージックビデオが、デュエットバージョンかつフルサイズで公開された。</description>
+    </item>
     <item>
       <title>『無職転生』アニメ3期・第2クールが2027年7月より放送決定。ルーデウスが戦いを挑む、龍神オルステッドが描かれたティザービジュアル公開</title>
       <link>https://www.famitsu.com/article/202701/98843</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98505</guid>
       <pubDate>Thu, 24 Dec 2026 12:30:00 GMT</pubDate>
       <description>『Sorted in the Stars』は、散らかったクリスタルショップを一人称視点で片付けるゲーム。全52種類の鉱物を星座ごとに仕分けると夜空に星座が輝き、力も手に入る。2027年第1四半期にSteamで発売予定。</description>
-    </item>
-    <item>
-      <title>『WonderPaws』動物キャラと暮らす大都市ライフシミュレーション。ベータテスト参加者募集が開始。ルームシェアして甘えられる</title>
-      <link>https://www.famitsu.com/article/202612/98495</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98495</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>『WonderPaws』初のクローズドベータテスト“ぴょんっとテスト”の参加者募集が開始。人間と動物が暮らす街を舞台にしたライフシミュレーションで、Steamユーザーが対象。募集は2027年1月16日まで。</description>
     </item>
   </channel>
 </rss>
