@@ -5,21 +5,7 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:30:00 GMT</lastBuildDate>
-    <item>
-      <title>『デザイン＆コンジャラー』魔法で部屋を自由にアレンジ。1000種類以上の装飾で理想の空間を作れるデコレーションゲームが2027年4月23日発売</title>
-      <link>https://www.famitsu.com/article/202701/98780</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202701/98780</guid>
-      <pubDate>Sat, 02 Jan 2027 08:30:00 GMT</pubDate>
-      <description>デコレーションパズルゲーム『デザイン＆コンジャラー：自分だけの部屋作り』が2027年4月23日に発売。本作は、若き自然の魔法使いダリアが主人公。片付けや部屋のデコレーション、謎解きを通じて、謎の腐敗によって荒廃した故郷に再び温もりを取り戻していく。</description>
-    </item>
-    <item>
-      <title>『スパイダーマン』テラリウムが2027年1月にガチャで登場。ピーター、マイルス、ゴースト・スパイダー、ヴェノムが印象的な姿で立体化</title>
-      <link>https://www.famitsu.com/article/202701/98063</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202701/98063</guid>
-      <pubDate>Sat, 02 Jan 2027 06:00:00 GMT</pubDate>
-      <description>タカラトミーアーツは、『スパイダーマン』のカプセルトイ“スパイダーマン テラリウム”が2027年1月上旬よりカプセル自販機にて発売する。価格は1回400円［税込］。</description>
-    </item>
+    <lastBuildDate>Sat, 02 Jan 2027 03:30:00 GMT</lastBuildDate>
     <item>
       <title>高評価VRゲーム『バットマン：アーカム・シャドウ』開発元のカモフラージュがMetaから独立して再始動。第1弾タイトルはMQ3版『ルミネス アライズ』</title>
       <link>https://www.famitsu.com/article/202701/98813</link>
@@ -427,18 +413,18 @@
       <description>『私立クロノス学園』（Chronos Private Academy）が2027年1月よりアーリーアクセスが開始される。基本プレイ無料。韓国を拠点とするゲーム開発スタジオが手がけるPC向け新作ヒーローシューター。</description>
     </item>
     <item>
-      <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
-      <link>https://www.famitsu.com/article/202612/98601</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98601</guid>
-      <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
-      <description>サンライズ50周年を記念した特別番組“跳べ飛べ翔べ サンライズ！スペシャル”が2027年2月1日20時よりサンライズチャンネル、ガンダムチャンネル、バンダイチャンネルにて配信。置鮎龍太郎、阪口大助らが出演。サンライズの誕生秘話から最新作の情報まで紹介される。</description>
-    </item>
-    <item>
       <title>アニメ『ガンダムRG アレックスゼロ』中村悠一が超一流のMSパイロットを演じる。新キャラやモビルスーツ情報が公開【2027年4月放送】</title>
       <link>https://www.famitsu.com/article/202612/98668</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98668</guid>
       <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
       <description>『機動戦士ガンダムRG XARX-ZERO』が2027年4月にフジテレビ系で放送開始。中村悠一ら新キャストやプロモーション映像第2弾が解禁。</description>
+    </item>
+    <item>
+      <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
+      <link>https://www.famitsu.com/article/202612/98601</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98601</guid>
+      <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
+      <description>サンライズ50周年を記念した特別番組“跳べ飛べ翔べ サンライズ！スペシャル”が2027年2月1日20時よりサンライズチャンネル、ガンダムチャンネル、バンダイチャンネルにて配信。置鮎龍太郎、阪口大助らが出演。サンライズの誕生秘話から最新作の情報まで紹介される。</description>
     </item>
     <item>
       <title>『超かぐやメシ！』アニメ化決定。『超かぐや姫！』10年後を舞台にかぐやたちが美味しいものを食べまくるグルメコメディ</title>
@@ -705,6 +691,20 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98501</guid>
       <pubDate>Thu, 24 Dec 2026 21:30:00 GMT</pubDate>
       <description>“一番くじ Pokémon 30th ANNIVERSARY vol.2”が2026年12月25日に、書店、ホビーショップ、一部のドラッグストア、一番くじ公式ショップなどで再販売される。価格は1回750円［税込］。</description>
+    </item>
+    <item>
+      <title>『ニャンタムジャンプ』ジャンプの軌道もパズルの一部。キュートでユニークな猫アクションパズルの体験版が配信中。分身能力などを駆使してエリアを探索</title>
+      <link>https://www.famitsu.com/article/202612/98506</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98506</guid>
+      <pubDate>Thu, 24 Dec 2026 13:30:00 GMT</pubDate>
+      <description>Steamにて、『ニャンタムジャンプ』の体験版が公開中。本作は、箱を押して所定の位置に動かす“倉庫番”と、真横視点で足場から足場へと飛び移るプラットフォーマーの要素を組み合わせたアクションパズル。発売日は未発表。</description>
+    </item>
+    <item>
+      <title>【ソフト＆ハード週間販売数】年末年始にみんなで遊べる『リズム天国 ミラクルスターズ』が首位に！ 『モンハンワイルズ』『レイトン教授』『ドラクエモンスターズ4』なども引き続きランクイン【12/14～12/20】</title>
+      <link>https://www.famitsu.com/article/202612/98457</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98457</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 GMT</pubDate>
+      <description>ファミ通発表の売上ランキング。今回は2026年12月14日～12月20日のゲームソフト＆ハード週間推定販売数まとめをお届け。</description>
     </item>
   </channel>
 </rss>
