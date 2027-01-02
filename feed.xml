@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:30:00 GMT</lastBuildDate>
+    <item>
+      <title>高評価VRゲーム『バットマン：アーカム・シャドウ』開発元のカモフラージュがMetaから独立して再始動。第1弾タイトルはMQ3版『ルミネス アライズ』</title>
+      <link>https://www.famitsu.com/article/202701/98813</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202701/98813</guid>
+      <pubDate>Sat, 02 Jan 2027 03:30:00 GMT</pubDate>
+      <description>『バットマン：アーカム・シャドウ』のカモフラージュが独立系スタジオとして再始動。創業者がMetaからスタジオ名と主要技術を取り戻し、30名超の体制で既存IPとオリジナルIPの複数タイトルを開発している。</description>
+    </item>
     <item>
       <title>映画『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』本日（1/2）19時より地上波初放送&amp;無料配信。1/10より放送のTVアニメ版へと続く物語</title>
       <link>https://www.famitsu.com/article/202701/99045</link>
@@ -350,13 +357,6 @@
       <description>映画レーベル・NOTHING NEW初となるゲームタイトル『REACH 1000』が2027年春に発売。精神世界にそびえ立つビルを舞台に足元から迫る水とクリーチャーから逃げながら、ビルの1000階を目指すサバイバルホラーゲーム。対応機種は、PC（Steam）。</description>
     </item>
     <item>
-      <title>『MAJOR』『結界師』『からくりサーカス』『史上最強の弟子ケンイチ』などサンデーの名作漫画が2027年1月1日より日替わりで“1日1作品”全話無料</title>
-      <link>https://www.famitsu.com/article/202612/98761</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98761</guid>
-      <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
-      <description>and factoryと小学館は、マンガアプリ“サンデーうぇぶり”にて、“サンデー漫画駅伝”を2027年も開催。</description>
-    </item>
-    <item>
       <title>名越稔洋氏、名越スタジオ解散後、映像媒体に初登場。『GANG OF DRAGON』への名残惜しさをにじませるも、元気に頑張っていると笑顔</title>
       <link>https://www.famitsu.com/article/202612/98738</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98738</guid>
@@ -406,18 +406,18 @@
       <description>『私立クロノス学園』（Chronos Private Academy）が2027年1月よりアーリーアクセスが開始される。基本プレイ無料。韓国を拠点とするゲーム開発スタジオが手がけるPC向け新作ヒーローシューター。</description>
     </item>
     <item>
-      <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
-      <link>https://www.famitsu.com/article/202612/98601</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98601</guid>
-      <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
-      <description>サンライズ50周年を記念した特別番組“跳べ飛べ翔べ サンライズ！スペシャル”が2027年2月1日20時よりサンライズチャンネル、ガンダムチャンネル、バンダイチャンネルにて配信。置鮎龍太郎、阪口大助らが出演。サンライズの誕生秘話から最新作の情報まで紹介される。</description>
-    </item>
-    <item>
       <title>アニメ『ガンダムRG アレックスゼロ』中村悠一が超一流のMSパイロットを演じる。新キャラやモビルスーツ情報が公開【2027年4月放送】</title>
       <link>https://www.famitsu.com/article/202612/98668</link>
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98668</guid>
       <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
       <description>『機動戦士ガンダムRG XARX-ZERO』が2027年4月にフジテレビ系で放送開始。中村悠一ら新キャストやプロモーション映像第2弾が解禁。</description>
+    </item>
+    <item>
+      <title>サンライズ50周年特番が2027年2月1日20時より配信。最新作の情報や矢立肇の秘密も。置鮎龍太郎、阪口大助らが出演</title>
+      <link>https://www.famitsu.com/article/202612/98601</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98601</guid>
+      <pubDate>Sat, 26 Dec 2026 13:30:00 GMT</pubDate>
+      <description>サンライズ50周年を記念した特別番組“跳べ飛べ翔べ サンライズ！スペシャル”が2027年2月1日20時よりサンライズチャンネル、ガンダムチャンネル、バンダイチャンネルにて配信。置鮎龍太郎、阪口大助らが出演。サンライズの誕生秘話から最新作の情報まで紹介される。</description>
     </item>
     <item>
       <title>『超かぐやメシ！』アニメ化決定。『超かぐや姫！』10年後を舞台にかぐやたちが美味しいものを食べまくるグルメコメディ</title>
