@@ -5,7 +5,14 @@
     <link>https://www.famitsu.com/category/news/page/1</link>
     <description>ファミ通.com /news カテゴリの非公式フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:00:00 GMT</lastBuildDate>
+    <item>
+      <title>映画『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』本日（1/2）19時より地上波初放送&amp;無料配信。1/10より放送のTVアニメ版へと続く物語</title>
+      <link>https://www.famitsu.com/article/202701/99045</link>
+      <guid isPermaLink="true">https://www.famitsu.com/article/202701/99045</guid>
+      <pubDate>Fri, 01 Jan 2027 23:00:00 GMT</pubDate>
+      <description>『映画ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party』が、本日2027年1月2日（土祝）19時よりTOKYO MXにて地上波初放送される。</description>
+    </item>
     <item>
       <title>映画『国宝』プレミアム拡大版が本日（1/2）21時より2夜連続放送。歌舞伎の世界に身を投じたふたりの“才能”と“血筋”を巡る壮大な一代記</title>
       <link>https://www.famitsu.com/article/202701/98995</link>
@@ -698,13 +705,6 @@
       <guid isPermaLink="true">https://www.famitsu.com/article/202612/98511</guid>
       <pubDate>Thu, 24 Dec 2026 13:00:00 GMT</pubDate>
       <description>『紙の家』のNintendo Switch版が2027年1月21日に発売することが決定。本作は、中国の高校生活を描くビジュアルノベル。Steamでは、これを記念したセールが開催され、2027年1月5日まで30％オフの896円［税込］で購入可能。</description>
-    </item>
-    <item>
-      <title>任天堂、PUXの連結子会社化を発表。AI画像認識技術に強みを持つパナソニック発のソフトウェア開発会社</title>
-      <link>https://www.famitsu.com/article/202612/98509</link>
-      <guid isPermaLink="true">https://www.famitsu.com/article/202612/98509</guid>
-      <pubDate>Thu, 24 Dec 2026 12:43:00 GMT</pubDate>
-      <description>任天堂はPUX株式会社の連結子会社化を発表した。2027年4月1日に実行予定。任天堂の技術パートナーとして、ゲーム開発に関連するシステムやソフトウェアの開発・検証業務を担ってきた。</description>
     </item>
   </channel>
 </rss>
